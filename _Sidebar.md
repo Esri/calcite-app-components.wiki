@@ -9,4 +9,4 @@
 - [TipManager](TipManager)
 
 # Notes
-- [Notes from Map Maker 2019](Notes-from-Map-Maker-2019)
+- [2019 Weekly Meeting](2019 Weekly Meeting)
