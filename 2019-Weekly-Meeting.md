@@ -1,0 +1,140 @@
+# 2019-05-29
+
+- Prioritize `calcite-components` we will use that we can contribute to
+- New repo on [GitHub ArcGIS](https://github.com/ArcGIS/calcite-app-components). 
+  - Need to port this wiki
+  - Need to assign issues
+  - Setup i18n
+- Stencil.js issues?
+
+# 2019-05-24
+
+- "automated" style guide? (alan)
+- i18n research status (Ganesh + Harry)
+
+From last week:
+* @supports
+  - CAN HAS? ლ(=ↀωↀ=)ლ
+* > esri-ui-component gets set by all components
+  - We are aware of this, and others are also becoming aware.
+
+# 2019-05-17
+* Web Components (next steps)
+  * prototype
+  **In progress! Will contribute to `calcite-components`.**
+* Package versioning
+  * Using semver would be ideal, but hard to associate across different projects. 
+  **Franco will look into this more.**
+* Kumar installed the demo auto runner 🎉 
+* Need to explore options for consume component CSS. 
+  **Requires research.**
+
+👇 Ran out of time, pushing to next week
+* @supports
+  - CAN HAS? ლ(=ↀωↀ=)ლ
+* > esri-ui-component gets set by all components
+  - We are aware of this, and others are also becoming aware.
+
+# 2019-05-10
+* Block (Alan)
+  - suggest a headless block : @driscoll says "Why yes, old bean!" ಠ _ರೃ
+  - ~can dev pass in their own node for a Block header?~
+    - at the moment, no.
+    - making the head optional lets you write something that sits on top and talks to Block.
+
+  **Header can be used separately if needed and Block will make content required.**
+
+* README entry about consuming components (Franco)
+
+  **Franco will update README with instructions on bringing ui-components as NPM package instead of a submodule. Also need to add info on how to set up in parent project if `ui-component` changes are planned**
+
+* Process
+  - design requirements
+  
+  **Alan will draft a document on the design requirements before handing off to devs**
+
+  - better ways to identify in designs
+    - existing component
+    - enhancements to existing components
+    - proposed components
+    - component options/variations
+
+  **Look at charting component repo to use as an example for a component demo page.**
+
+* **Katy added component documentation on a branch - Matt will review**
+  - In the future, TSDoc can be used to automate doc generation (needs issue).
+
+* **Will ui-components stay React or move as WC?**
+  - [Base Web](https://baseweb.design) brought up as example.
+  - Need to identify main consumers of `ui-components`
+  - Will bring up in next week's dedicated discussion for this topic.
+
+# 2019-05-03
+* FeatureFilter
+  - Matt, Alan : meeting to try to use Block?
+* Testing framework research [37](https://devtopia.esri.com/WebGIS/ui-components-js/issues/37)
+  - Discuss findings
+  - Decide what needs to be added/removed
+  - Assign tasks (divvy up if necessary)
+  - **enzyme** is likely the best candidate
+  - concern about what if we change to something like stencyl.js, what will migration look like?
+    - in this case, likely that we'd need to rewrite all the tests
+  - desire to have good agnostic components
+  - **For now**: keep testing to a minimum
+  - **Next steps**
+    - research other testing plugins
+    - higher volume testing (Harry do it!)
+    - alts for enzyme to test with stencyl
+
+# 2019-04-19
+* FloatingPanel vs. This other thing
+  - ? use a positioning "interface" that can be use by both FloatingPanel and ActionPad
+  - review current design needs for this
+* React move status (Franco)
+  - components now on React 🎉 
+  - next steps:
+    - build tweaks (shared React bundle?)
+    - fix outstanding animation quirk [#62](../../issues/62)
+* `FilterList` status
+  - converted to React
+  - PR coming soon
+  - demo
+* `UIIcon` (SVGIcon) status
+  - demo
+  - PR coming soon
+* Review [`i18n` replacement criteria](https://devtopia.esri.com/WebGIS/ui-components-js/issues/47#issuecomment-1641846) (Franco) - ✅ 
+* Chart components - React plans?
+  - Kumar w/ comment on de-reduxification concerns ([#54](../../issues/54))
+  - Will work on React move once 10.7.1 work is done
+
+# 2019-04-12
+* Block
+  - maybe switch what can be null, i.e. make the Header null?
+* Localization [#47](https://devtopia.esri.com/WebGIS/ui-components-js/issues/47)
+  - use patterns for Intl that will work with/similar to Dojo
+  - react.i18next
+* React move status (Franco)
+  - Branch w/ all `ui-components` on React almost done (PR by F or M) - will assign to Matt, Praveen & Ganesh
+  - Working on codemods to automate conversion (as much as possible)
+    - Pending:
+      - Optimizing bundle size
+      - i18n switch
+  - Styleguide (e.g. AirBnB)?
+* FilterList status (Franco)
+  - remaining
+    - tweak API a bit more PR coming
+
+# 2019-04-05
+* Add: Russ and Katy to meeting
+* Switch - create
+* List of things
+  - default list item
+  - Franco & Alan `meeting`
+  - "complex" selects <- could be solution for this.
+* Actually use React?
+  - we could maybe do this.
+  - pros/cons?
+  - bundle sizes may be bigger but need to look at optimization
+  - upshot: promising!
+* liaison Franco and Paul or Albers
+* Blocks! Should be merged soon
