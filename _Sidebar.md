@@ -9,4 +9,4 @@
 - [TipManager](TipManager)
 
 # Notes
-- [2019 Weekly Meeting](2019 Weekly Meeting)
+- [2019-Weekly-Meeting](2019 Weekly Meeting)
