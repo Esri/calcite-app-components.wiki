@@ -1,5 +1,31 @@
 # 2019-06-07
 
+### Discussion topics
+
+- `ui-comps-js` is deprecated ☠️ 
+- Moved over to the StencilJS-based `calcite-app-comps` (thanks Matt! 🙇)
+  - Making progress: setting up some infrastructure and porting on components
+  - Use issues/labels to explore upcoming components, progress, etc.
+  - Need to figure out pattern for theming
+    - Will create issue to sync-up w/ `calcite-components` to define how to do theming
+- Online Charts project is not using app-components at the moment
+  - would use block and list filter?
+
+### Status
+ 
+- Matt is done with `ActionBar`, `ActionPad` and working on `FlowManager`. `ActionPad` will require specific-positioning props.
+- Franco started working on `Block`
+- Harry is working on `Tip` & `TipManager`
+
+### Questions
+	
+- How to avoid name conflicts between `calcite-components` and  `calcite-app-components`?
+  - Design team will coordinate components.
+  - We could automate testing having both side-by-side and catch errors early.
+- When a component's theme is changed, does it only affect color?
+  
+  Yes
+
 # 2019-05-31
 
 - Prioritize `calcite-components` we will use that we can contribute to
