@@ -1,4 +1,6 @@
-# 2019-05-29
+# 2019-06-07
+
+# 2019-05-31
 
 - Prioritize `calcite-components` we will use that we can contribute to
 - New repo on [GitHub ArcGIS](https://github.com/ArcGIS/calcite-app-components). 
