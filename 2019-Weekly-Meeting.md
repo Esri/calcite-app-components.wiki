@@ -3,6 +3,9 @@
   - specs from design
   - May not work for layerlist nesting
 * Theming strategy (alan)
+  - concerns a little different than calcite-components
+  - dont have to do same as them
+  - Alan will start working this coming week
 - Release schedule - when to target and minship?  https://github.com/ArcGIS/calcite-app-components/issues/19
  - Want to create milestones with dates and sort issues to milestones
 - Shell - https://github.com/ArcGIS/calcite-app-components/issues/3
