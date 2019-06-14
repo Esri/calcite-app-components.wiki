@@ -6,7 +6,7 @@
  - Want to create milestones with dates and sort issues to milestones
 - Shell - https://github.com/ArcGIS/calcite-app-components/issues/3
 - Naming of flow panel/item
-- Component Boilerplate
+- Component Boilerplate - https://github.com/ArcGIS/calcite-app-components/issues/31#event-2412077198
 - Stencil tidbits wiki - https://github.com/ArcGIS/calcite-app-components/wiki/Stencil-Tidbits
 
 # 2019-06-07
