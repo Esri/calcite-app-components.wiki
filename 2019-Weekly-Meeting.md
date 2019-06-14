@@ -1,6 +1,7 @@
 # 2019-06-15
 * List component (alan)
   - specs from design
+  - May not work for layerlist nesting
 * Theming strategy (alan)
 - Release schedule - when to target and minship?  https://github.com/ArcGIS/calcite-app-components/issues/19
  - Want to create milestones with dates and sort issues to milestones
