@@ -7,3 +7,8 @@
 * [Testing] What does `getProperty` return when the property is an element?
 
   > I’m trying to do some assertions on a component property that references a child element. It doesn’t seem to be an `E2EElement`. I posted on the Stencil’s `testing` Slack channel. https://stencil-worldwide.slack.com/archives/CG0TNT3EH/p1560468252013000
+
+### Resources
+
+* [Unit Testing StencilJS (1.0 +)
+](https://medium.com/@tally_b/unit-testing-stenciljs-1-0-c4e902a4e63c)
