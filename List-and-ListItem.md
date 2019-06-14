@@ -13,6 +13,7 @@
 * list style: [ card | compact ]
   - _handled at ListItem level?_
 * dragAndDropEnabled: BOOL
+* editEnabled: BOOL
 
 ### States
 * isEditing
@@ -31,4 +32,16 @@ The whole thing is a button that results in the primary action. Generally this w
 * dragAndDropEnabled: BOOL
   - when enabled, item shows dnd handle
   - _maybe offer option to override the default handle later?_
+
+### States
+* idle
+* hover
+* current
+* selected
+  - multi
+  - single
+* editing
+  - disable actions
+  - replace end side action with trashcan to allow removing item
+* dragging
 
