@@ -1,3 +1,8 @@
+# 2019-06-15
+* List component (alan)
+  - specs from design
+* Theming strategy (alan)
+
 # 2019-06-07
 
 ### Discussion topics
