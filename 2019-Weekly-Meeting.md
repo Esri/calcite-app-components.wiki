@@ -1,5 +1,7 @@
 # 2019-06-07
 
+### Discussion topics
+
 - Release schedule - when to target and minship?  https://github.com/ArcGIS/calcite-app-components/issues/19
  - Want to create milestones with dates and sort issues to milestones
 - Shell - https://github.com/ArcGIS/calcite-app-components/issues/3
