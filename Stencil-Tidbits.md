@@ -1,0 +1,9 @@
+### Gotchas
+
+* [Testing] There are discrepancies between Puppeteer and what Stencil's testing tooling gives you. See https://github.com/ionic-team/stencil/tree/master/src/testing/puppeteer
+
+### Questions
+
+* [Testing] What does `getProperty` return when the property is an element?
+
+  > I’m trying to do some assertions on a component property that references a child element. It doesn’t seem to be an `E2EElement`. I posted on the Stencil’s `testing` Slack channel. https://stencil-worldwide.slack.com/archives/CG0TNT3EH/p1560468252013000
