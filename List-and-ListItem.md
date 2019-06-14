@@ -1,0 +1,34 @@
+## List
+### Has
+* ListHeader
+  - Heading
+  - [ Filter input | null ]
+* Content
+  - New ListItem action
+  - Edit mode toggle
+  - ListGroup
+    - ListItem
+
+### Options
+* list style: [ card | compact ]
+  - _handled at ListItem level?_
+* dragAndDropEnabled: BOOL
+
+### States
+* isEditing
+  - updates ListItems to be in edit mode
+
+## ListItem
+The whole thing is a button that results in the primary action. Generally this would be to select and possibly input the thing into some other part of the interface, e.g. selecting fields to show in the Popup.
+### Has
+* Heading
+* Description
+* [ Action | graphic | HTML ] Secondary (because Primary is the item itself)
+* [ Action | graphic | HTML ] Tertiary
+
+### Options
+* item style [ card | compact ]
+* dragAndDropEnabled: BOOL
+  - when enabled, item shows dnd handle
+  - _maybe offer option to override the default handle later?_
+
