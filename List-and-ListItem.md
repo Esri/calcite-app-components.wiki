@@ -22,6 +22,7 @@ This component enables finding and selecting one or many items as part of a work
 ### States
 * isEditing
   - updates ListItems to be in edit mode
+* isDragging
 
 ## ListItem
 The whole thing is a button that results in the primary action. Generally this would be to select and possibly input the thing into some other part of the interface, e.g. selecting fields to show in the Popup.
