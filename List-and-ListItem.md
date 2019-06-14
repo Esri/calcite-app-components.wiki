@@ -46,3 +46,8 @@ The whole thing is a button that results in the primary action. Generally this w
   - replace end side action with trashcan to allow removing item
 * dragging
 
+
+---
+[[/images/List-and-ListItem/List-UI.png]]
+[[/images/List-and-ListItem/List-skeleton.png]]
+[[/images/List-and-ListItem/ListItem-skeleton.png]]
