@@ -3,15 +3,39 @@
   - specs from design
   - May not work for layerlist nesting
 * Theming strategy (alan)
-  - concerns a little different than calcite-components
-  - dont have to do same as them
+  - Concerns a little different than calcite-components
+  - Don't have to do same as them as long as we don't conflict
+  - App-comps will need a global approach to theming compared to calcite-comps (e.g., set on parent, and forget it)
   - Alan will start working this coming week
 - Release schedule - when to target and minship?  https://github.com/ArcGIS/calcite-app-components/issues/19
- - Want to create milestones with dates and sort issues to milestones
+  - Want to create milestones with dates and sort issues to milestones
+  - Will follow online product quarterly releases (targeting a bit sooner for API)
+  - Need to determine minship (use project pages for this)
+  - Patches could be released earlier
+  - Versioning could follow [`calcite-components`](https://github.com/ArcGIS/calcite-components/tags)
 - Shell - https://github.com/ArcGIS/calcite-app-components/issues/3
+  - It's there, it's square. Get used to it!
+  - No kickoff (Alan is main stakeholder) 🥩
 - Naming of flow panel/item
+  - `FlowItem`
 - Component Boilerplate - https://github.com/ArcGIS/calcite-app-components/issues/31#event-2412077198
+  - Will move element to private section
+  - Will move rendering to its own section
 - Stencil tidbits wiki - https://github.com/ArcGIS/calcite-app-components/wiki/Stencil-Tidbits
+
+### Questions
+
+* How to 'steal' an issue?
+
+  If unassigned, grab and happy coding! If assigned with `0 - New` or `1 - Assigned` label. Ping assignee to relinquish issue.
+
+* Setting up GH pages?
+  
+  Harry is on it!
+
+* Issue priority process
+
+  Depends on projects/milestones and whether it affects an external project.
 
 # 2019-06-07
 
