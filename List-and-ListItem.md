@@ -1,4 +1,6 @@
 ## List
+This component enables finding and selecting one or many items as part of a workflow. The ListItems in the list should update based on the type of selection to be done (direct, single, multiple) without requiring the developer to tell the item to use e.g. a radio or checkbox.
+
 ### Has
 * ListHeader
   - Heading
@@ -13,6 +15,7 @@
 ### Options
 * list style: [ card | compact ]
   - _handled at ListItem level?_
+* selectionMode: [ direct | single | multiple ]
 * dragAndDropEnabled: BOOL
 * editEnabled: BOOL
 
@@ -26,7 +29,6 @@ The whole thing is a button that results in the primary action. Generally this w
 * Heading
 * Description
 * [ Action | graphic | HTML ] Secondary (because Primary is the item itself)
-* [ Action | graphic | HTML ] Tertiary
 
 ### Options
 * item style [ card | compact ]
