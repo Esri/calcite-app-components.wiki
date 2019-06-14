@@ -5,7 +5,7 @@
 - Shell - https://github.com/ArcGIS/calcite-app-components/issues/3
 - Naming of flow panel/item
 - Component Boilerplate
-- Stencil gotchas wiki
+- Stencil tidbits wiki - https://github.com/ArcGIS/calcite-app-components/wiki/Stencil-Tidbits
 
 # 2019-06-07
 
