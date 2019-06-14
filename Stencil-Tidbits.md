@@ -1,6 +1,7 @@
 ### Gotchas
 
 * [Testing] There are discrepancies between Puppeteer and what Stencil's testing tooling gives you. See https://github.com/ionic-team/stencil/tree/master/src/testing/puppeteer
+* [TypeScript] [Typing issue in `stencil/postcss`](https://github.com/ArcGIS/calcite-app-components/issues/23).
 
 ### Questions
 
