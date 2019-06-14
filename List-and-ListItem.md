@@ -7,7 +7,8 @@
   - New ListItem action
   - Edit mode toggle
   - ListGroup
-    - ListItem
+    - heading
+    - ListItems
 
 ### Options
 * list style: [ card | compact ]
