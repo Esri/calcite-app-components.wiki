@@ -2,6 +2,7 @@
 
 * [Testing] There are discrepancies between Puppeteer and what Stencil's testing tooling gives you. See https://github.com/ionic-team/stencil/tree/master/src/testing/puppeteer
 * [TypeScript] [Typing issue in `stencil/postcss`](https://github.com/ArcGIS/calcite-app-components/issues/23).
+* [CSS] `host-context` is not supported (because of Safari): https://stencil-worldwide.slack.com/archives/C78FYDJH3/p1560600367044800
 
 ### Questions
 
@@ -13,3 +14,7 @@
 
 * [Unit Testing StencilJS (1.0 +)
 ](https://medium.com/@tally_b/unit-testing-stenciljs-1-0-c4e902a4e63c)
+
+### Web Components
+
+[CSS] Shadow DOM spec only allows compound selectors for `host`, `host-context` and `slotted`.
