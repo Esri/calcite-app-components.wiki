@@ -35,7 +35,7 @@ The whole thing is a button that results in the primary action. Generally this w
 * item style [ card | compact ]
 * dragAndDropEnabled: BOOL
   - when enabled, item shows dnd handle
-  - _maybe offer option to override the default handle later?_
+  - offer option to override the default handle graphic
 
 ### States
 * idle
