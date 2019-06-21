@@ -4,6 +4,8 @@
   - In order to prevent writing brittle tests, we may need to export things like default values. This creates the need for a shared dependency between a component and its test file(s). Do we want to establish a pattern for how to organize these types of files? [Example](https://github.com/ArcGIS/calcite-app-components/tree/hrobbins/tip-manager-34/src/components/calcite-tip-manager)
 * pound (#) or other symbols in branch names
   - I'm suggesting we avoid them. They appear escaped in the url and make the issue number more difficult to read. (-%2345)
+* Linting is now auto-fixed on commit
+
 # 2019-06-15
 * List component (alan)
   - specs from design
