@@ -43,4 +43,4 @@ We're assuming that the author is using the Stencil.js library as a framework fo
 - Pro: Only one event is fired on initial load, and only one event is fired when a change is made.
 - Pro: [Has good browser support](https://developer.mozilla.org/en-US/docs/Web/API/MutationObserver)
 - Pro: The argument provided to the callback contains [details](https://developer.mozilla.org/en-US/docs/Web/API/MutationRecord) about nodes that were added or deleted.
-- Con: API is somewhat complex relative to a slotchange.
+- Con: API is more complex and would require more boilerplate.
