@@ -1,5 +1,5 @@
 # 2019-06-21
-# Theming: https://github.com/ArcGIS/calcite-components/issues/39, https://github.com/ionic-team/stencil-state-tunnel
+* Theming: https://github.com/ArcGIS/calcite-components/issues/39, https://github.com/ionic-team/stencil-state-tunnel
 * Component dependency management 
   - Stencil compiler has certain [Bundling Restrictions](https://stenciljs.com/docs/module-bundling)
   - In order to prevent writing brittle tests, we may need to export things like default values. This creates the need for a shared dependency between a component and its test file(s). Do we want to establish a pattern for how to organize these types of files? [Example](https://github.com/ArcGIS/calcite-app-components/tree/hrobbins/tip-manager-34/src/components/calcite-tip-manager)
