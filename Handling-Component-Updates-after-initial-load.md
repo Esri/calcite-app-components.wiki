@@ -11,15 +11,12 @@ We're assuming that the author is using the Stencil.js library as a framework fo
 1. Effectiveness
 
 # Methods
-1. Stencil Custom Events
+1. [Stencil Custom Events](https://stenciljs.com/docs/events)
     - Setup an event emitter in a child component and a companion event listener in the wrapping/parent component.
-    - https://stenciljs.com/docs/events
-2. SlotChange Event
+2. [Native SlotChange Event](https://developer.mozilla.org/en-US/docs/Web/API/HTMLSlotElement/slotchange_event)
     - Setup an event listener on one or more slot elements in a component that expects children.
-    - https://developer.mozilla.org/en-US/docs/Web/API/HTMLSlotElement/slotchange_event
-3. MutationObserver API
+3. [MutationObserver API](https://developer.mozilla.org/en-US/docs/Web/API/MutationObserver)
     - Setup a mutation observer in a component that expects children
-    - https://developer.mozilla.org/en-US/docs/Web/API/MutationObserver
 
 # Comparison
 ## Stencil Custom Events
