@@ -13,7 +13,12 @@ Design hopes include offering more designed list views such as 2-up cards and th
 
 ### Related example
 Here is an example from YouTube Studio beta: [⬇️ DOWNLOAD](/ArcGIS/calcite-app-components/wiki/video/ListBrowser-YouTube-Studio.mp4)
-<video src="/ArcGIS/calcite-app-components/wiki/video/ListBrowser-YouTube-Studio.mp4" width="320" height="200" controls preload></video>
+
+<figure class="video_container">
+  <video controls="true" allowfullscreen="true" >
+    <source src="/ArcGIS/calcite-app-components/wiki/video/ListBrowser-YouTube-Studio.mp4" type="video/mp4">
+  </video>
+</figure>
 
 
 ### Has
