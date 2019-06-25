@@ -11,6 +11,10 @@ Also, unlike a `select`, this component will provide an area for additional info
 
 Design hopes include offering more designed list views such as 2-up cards and the like.
 
+### Related example
+Here is an example from YouTube Studio beta: 
+<video src="/video/ListBrowser-YouTube-Studio.mp4" width="320" height="200" controls preload></video>
+
 ### Has
 * Header
   - Heading
