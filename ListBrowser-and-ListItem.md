@@ -1,6 +1,8 @@
 ## ListBrowser
 This component enables finding and selecting one or many items as part of a workflow. The ListItems in the list should update based on the type of selection to be done (direct, single, multiple) without requiring the developer to tell the item to use e.g. a radio or checkbox.
 
+Long term goal would be to build the ItemBrowser and similar workflows using this component.
+
 ## Not a select
 [calcite-components super-select](https://github.com/ArcGIS/calcite-components/issues/61)<br/>
 This component would not be tied to a `select` input. While it might update the value of a select, its main goal is to provide a rich but compact browsing experience for adding elements to another list. For instance, adding popup elements during popup configuration or when selecting a field.
