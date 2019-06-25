@@ -1,6 +1,8 @@
 # 2019-06-28
 
-* Theming: https://github.com/ArcGIS/calcite-components/issues/39, https://github.com/ionic-team/stencil-state-tunnel
+* Theming
+  - https://github.com/ArcGIS/calcite-components/issues/39
+  - https://github.com/ionic-team/stencil-state-tunnel
 
 # 2019-06-21
 * Component dependency management 
