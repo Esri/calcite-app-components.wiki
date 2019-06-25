@@ -30,7 +30,8 @@ We're assuming that the author is using the Stencil.js library as a framework fo
 - Pro: Works with native elements. 
 - Pro: Does not require event emitters exist on a child component to properly detect changes.
 - Pro: Very simple API.
-- Pro: Only one event is fired on initial load, and only one event is fired when a change is made.
+- Con: An event is fired on initial load, which requires conditional wrapping to short circuit.
+- Pro: Only one event is fired when a change is made, including on initial load.
 - Con: [Browser support is poor in Edge and IE11](https://developer.mozilla.org/en-US/docs/Web/API/HTMLSlotElement/slotchange_event#Browser_compatibility). A polyfill would be required.
 - Con: [There may be other browser inconsistencies for when the event fires.](https://github.com/whatwg/dom/issues/447)
 - Con: The event object doesn't contain enough info to know what changed - comparing old and new light dom or shadow dom will have to be done manually.
@@ -40,4 +41,5 @@ We're assuming that the author is using the Stencil.js library as a framework fo
 - Pro: Only one event is fired on initial load, and only one event is fired when a change is made.
 - Pro: [Has good browser support](https://developer.mozilla.org/en-US/docs/Web/API/MutationObserver)
 - Pro: The argument provided to the callback contains [details](https://developer.mozilla.org/en-US/docs/Web/API/MutationRecord) about nodes that were added or deleted.
+- Con: An event is fired on initial load, which requires conditional wrapping to short circuit.
 - Con: API is more complex and would require more boilerplate.
