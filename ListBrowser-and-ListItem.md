@@ -2,6 +2,7 @@
 This component enables finding and selecting one or many items as part of a workflow. The ListItems in the list should update based on the type of selection to be done (direct, single, multiple) without requiring the developer to tell the item to use e.g. a radio or checkbox.
 
 ## Not a select
+[calcite-components super-select](https://github.com/ArcGIS/calcite-components/issues/61)
 This component would not be tied to a `select` input. While it might update the value of a select, its main goal is to provide a rich but compact browsing experience for adding elements to another list. For instance, adding popup elements during popup configuration or when selecting a field.
 
 Also, unlike a `select`, this component will provide an area for additional information per list item in the form of a description. Developers will also be provided with an area for one of these: icon, graphic, or action. In addition, this list will provide drag-and-drop reordering.
