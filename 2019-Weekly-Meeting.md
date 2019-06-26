@@ -5,6 +5,10 @@
   - https://github.com/ionic-team/stencil-state-tunnel
 * [ListBrowser and ListItem](https://github.com/ArcGIS/calcite-app-components/wiki/ListBrowser-and-ListItem)
   - are they different from the calcite-components [super-select](https://github.com/ArcGIS/calcite-components/issues/61)?
+* Browser Testing Plans
+  - I'm seeing some discrepancies in the polyfilled browsers (Edge, IE).
+  - Our automated tests run in puppeteer which is Chromium so they don't cover these.
+  - Do we have a plan to do some stress testing, and what we want to cover?
 
 # 2019-06-21
 * Component dependency management 
