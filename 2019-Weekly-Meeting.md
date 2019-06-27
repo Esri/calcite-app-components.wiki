@@ -9,7 +9,8 @@
   - I'm seeing some discrepancies in the polyfilled browsers (Edge, IE).
   - Our automated tests run in puppeteer which is Chromium so they don't cover these.
   - Do we have a plan to do some stress testing, and what we want to cover?
-
+* How should we prioritize and assign out Research stories?
+ 
 # 2019-06-21
 * Component dependency management 
   - Stencil compiler has certain [Bundling Restrictions](https://stenciljs.com/docs/module-bundling)
