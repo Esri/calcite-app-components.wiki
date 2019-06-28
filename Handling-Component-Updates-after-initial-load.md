@@ -26,6 +26,7 @@ We're assuming that the author is using the Stencil.js library as a framework fo
 - Con: An event is fired for each child on initial load. This leads to multiple firings of the event listener in the parent on initial load when nothing is actually changing. If the Listener is mutating state - this leads to multiple calls to the render function of the wrapper element on initial load.
 - Con: Does not work with native elements. Only works when the children are other custom elements and if those elements contain event emitters during specific lifecycle events. 
 - Con: The order the events fire in is inconsistent, requiring ordering of children be handled manually in order to be done properly in events where order is important.
+- Con: At the time of writing, [there's a bug with event emitters called in cleanup lifecycle functions](https://github.com/ionic-team/stencil/issues/1218). This prevents us from being alerted when child Nodes are removed, such as via `<element>.removeChild(childNode)`.
 ## SlotChange Event
 - Pro: Works with native elements. 
 - Pro: Does not require event emitters exist on a child component to properly detect changes.
