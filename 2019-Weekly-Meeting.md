@@ -11,6 +11,7 @@
   - Do we have a plan to do some stress testing, and what we want to cover?
 * How should we prioritize and assign out Research stories?
 * v1 release date: July 31st
+* Having the test hooks and the styling depend on the same classname creates a tight-coupling and makes our tests brittle. Can we explore some alternate options? The data-attribute isn't well liked, other ideas? (id attributes? custom classnames only for tests?)
  
 # 2019-06-21
 * Component dependency management 
