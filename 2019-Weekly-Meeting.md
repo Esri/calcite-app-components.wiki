@@ -20,7 +20,7 @@
 * pound (#) or other symbols in branch names
   - I'm suggesting we avoid them. They appear escaped in the url and make the issue number more difficult to read. (-%2345)
   **Agreed to drop `#` usage in Slack convo**
-* Linting is now auto-fixed on commit
+* Linting is now auto-fixed on commit (run `npm i` on the latest `master`)
 
 # 2019-06-15
 * List component (alan)
