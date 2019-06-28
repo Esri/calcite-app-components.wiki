@@ -3,16 +3,71 @@
 * Theming
   - https://github.com/ArcGIS/calcite-components/issues/39
   - https://github.com/ionic-team/stencil-state-tunnel
+
+  **Just to keep #39 on our radar. The issue is still active, but we could adopt the pattern once it's finalized.**
+
+  **Pattern is similar to React context, where a context can be shared across components without having to pass objects down a hierarchy.**
+
+  **Not needed for v1.**
+
+  **We will discuss `stencil-state-tunnel` next week.**
+
 * [ListBrowser and ListItem](https://github.com/ArcGIS/calcite-app-components/wiki/ListBrowser-and-ListItem)
   - are they different from the calcite-components [super-select](https://github.com/ArcGIS/calcite-components/issues/61)?
+
+  **Answer :point_up:, "yes they are different".**
+
+  **ListBrowser and ListItem have more complex concerns.**
+
+  **Franco will set up kickoff meeting (include Harry)**
+    **PE is needed, Katy?**
+
+  **Needed for v1 since MapMaker will use them.**
+
 * Browser Testing Plans
   - I'm seeing some discrepancies in the polyfilled browsers (Edge, IE).
-  - Our automated tests run in puppeteer which is Chromium so they don't cover these.
+   - Our automated tests run in puppeteer which is Chromium so they don't cover these.
   - Do we have a plan to do some stress testing, and what we want to cover?
+
+  **Edge active development for Custom Elements and Shadow DOM - https://developer.microsoft.com/en-us/microsoft-edge/platform/status**
+
+    **- No exact timeframe. :sob:**
+
+  **Until the polyfill isn't needed anymore, we'll need to test in Edge**
+
+    **- demo pages will have to include all workflows to make testing easier**
+
+    **- happy path workflows are fine unless we find special cases**
+
+  **PEs can help test in Edge.**
+
+  **How is `calcite-components` testing them? 🤔**
+
+  **Will add bullet to PR template to remind devs to test in Edge**
+
 * How should we prioritize and assign out Research stories?
+
+  **Prioritization based on need and assignment by volunteer or subject expert.**
+
 * v1 release date: July 31st
+
+  **Code freeze 2 weeks prior.**
+  
+* [From last week's agenda] Component dependency management
+  - Stencil compiler has certain [Bundling Restrictions](https://stenciljs.com/docs/module-bundling)
+  - In order to prevent writing brittle tests, we may need to export things like default values. This creates the need for a shared dependency between a component and its test file(s). Do we want to establish a pattern for how to organize these types of files? [Example](https://github.com/ArcGIS/calcite-app-components/tree/hrobbins/tip-manager-34/src/components/calcite-tip-manager)
+
+  **Let's use separate module for component exports.**
+
+  **Harry will create research issue about Stencil bug where doc generation doesn't pick up values set from an imported module.**
+  **Harry will submit PR to update example component with this pattern.**
+
 * Having the test hooks and the styling depend on the same classname creates a tight-coupling and makes our tests brittle. Can we explore some alternate options? The data-attribute pattern isn't well liked, other ideas? (id attributes? custom classnames only for tests?)
- 
+
+  **Exporting CSS object as a lookup for tests is a good middle-ground.**
+
+  **Will need to be wary of potential UI changes affecting tests**
+
 # 2019-06-21
 * Component dependency management 
   - Stencil compiler has certain [Bundling Restrictions](https://stenciljs.com/docs/module-bundling)
