@@ -16,3 +16,13 @@
 - Produce preliminary wireframes/designs [UI]
 - Designs should approach a broader epic story (which may not yet be defined) and should also be modular enough to accommodate release planning
 
+## 7/2 Kickoff/Wireframe Review Meeting Notes
+- difference between icon select and border select
+- prioritize v1 vs v2 
+- drag and drop and the checkbox & radio button select are mutually exclusive 
+- update issue with relevant details
+- consider custom list item v2 at best
+- research issue for drag and drop 
+- attach wireframes to issue 
+- drag and drop for v2?? or nice to have 
+- sync on Friday
