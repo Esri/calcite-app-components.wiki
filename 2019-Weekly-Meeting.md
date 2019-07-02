@@ -1,3 +1,8 @@
+# 2019-07-05
+
+* Thoughts on making squash and merge the default? I keep forgetting.
+  - Seems the only way to do this might require [disabling the other PR merge options](https://help.github.com/en/articles/configuring-commit-squashing-for-pull-requests).
+
 # 2019-06-28
 
 * Theming
