@@ -2,6 +2,7 @@
 
 * Thoughts on making squash and merge the default? I keep forgetting.
   - Seems the only way to do this might require [disabling the other PR merge options](https://help.github.com/en/articles/configuring-commit-squashing-for-pull-requests).
+* CHANGELOG.md and/or BREAKING_CHANGES.md - should we start keeping a log of changes - similar to [how Ionic team does in Stencil repo](https://github.com/ionic-team/stencil)?
 
 # 2019-06-28
 
