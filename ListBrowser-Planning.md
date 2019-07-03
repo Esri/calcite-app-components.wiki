@@ -26,3 +26,12 @@
 - attach wireframes to issue 
 - drag and drop for v2?? or nice to have 
 - sync on Friday
+
+---
+
+Reference designs and wireframes
+---
+[[/images/List-and-ListItem/List-UI.png]]
+[[/images/List-and-ListItem/List-skeleton.png]]
+[[/images/List-and-ListItem/ListItem-selection-skeleton.png]]
+[[/images/List-and-ListItem/ListItem-config-skeleton.png]]
