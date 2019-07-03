@@ -80,7 +80,7 @@ The whole thing is a button that results in the primary action. Generally this w
 * idle
 * hover
 * current
-* selected | toggled
+* selected
 * editing
   - disable actions
   - replace end side action with trashcan to allow removing item
