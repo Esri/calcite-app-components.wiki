@@ -1,5 +1,6 @@
 # 2019-07-12
 * Keeping track of Stencil Bugs. Wiki or Issues? I'm inclined to keep issues open for actionable tasks and would rather use a Wiki page for tracking important info to keep our issue list clutter-free. Thoughts?
+* To Rename or not to Rename. That is the question. #39
 
 # 2019-07-05
 
