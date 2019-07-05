@@ -4,7 +4,6 @@
   - Seems the only way to do this might require [disabling the other PR merge options](https://help.github.com/en/articles/configuring-commit-squashing-for-pull-requests).
 * CHANGELOG.md and/or BREAKING_CHANGES.md - should we start keeping a log of changes - similar to [how Ionic team does in Stencil repo](https://github.com/ionic-team/stencil)?
 * Resolving Conversations in PRs. Who should resolve?
-* Github Notifications - Any way to link it to our work email?
 
 # 2019-06-28
 
