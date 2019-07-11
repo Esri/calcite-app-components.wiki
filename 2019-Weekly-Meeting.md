@@ -2,6 +2,8 @@
 * Keeping track of Stencil Bugs. Wiki or Issues? I'm inclined to keep issues open for actionable tasks and would rather use a Wiki page for tracking important info to keep our issue list clutter-free. Thoughts?
 * To Rename or not to Rename. That is the question. [#39](https://github.com/ArcGIS/calcite-app-components/issues/39)
 * Is anyone else interested in reviewing PRs? I've been assigning Matt and Franco primarily. I'm happy to be more inclusive if there's interest.
+* Package version. Do we want to start incrementing it as we add new components, even while we stay on major version 0?
+  - 0.0.0-alpha.1
 
 # 2019-07-05
 
