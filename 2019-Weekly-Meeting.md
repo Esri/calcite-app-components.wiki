@@ -14,6 +14,7 @@
   - enabling `no-any` rule to warn against `any`?
   - require return type?
 * [Franco] Should unstyled components be marked as installed?
+* [Matt] Grouping of tips vs using a shared label: [more info](https://github.com/ArcGIS/calcite-app-components/issues/75#issuecomment-510687440)
 
 # 2019-07-05
 
