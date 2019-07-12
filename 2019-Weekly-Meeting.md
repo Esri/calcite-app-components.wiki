@@ -4,6 +4,16 @@
 * Is anyone else interested in reviewing PRs? I've been assigning Matt and Franco primarily. I'm happy to be more inclusive if there's interest.
 * Package version. Do we want to start incrementing it as we add new components, even while we stay on major version 0?
   - 0.0.0-alpha.1
+* [Franco] Code freeze next week (7/17) pending:
+  - #8 Block
+  - #26 Define component theming pattern
+  - #2 Positioning interface for FloatingPanel & ActionPad
+  - What else do we need to move to v1 column?
+  - Doc?
+* [Franco] Potential TS tweaks
+  - enabling `no-any` rule to warn against `any`?
+  - require return type?
+* [Franco] Should unstyled components be marked as installed?
 
 # 2019-07-05
 
