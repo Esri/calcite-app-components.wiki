@@ -1,20 +1,56 @@
+# 2019-07-19
+
+* Cover 2019-07-05 items.
+* [Franco] Should unstyled components be marked as installed?
+
 # 2019-07-12
 * Keeping track of Stencil Bugs. Wiki or Issues? I'm inclined to keep issues open for actionable tasks and would rather use a Wiki page for tracking important info to keep our issue list clutter-free. Thoughts?
+
+  **Unless directly actionable, add a note to related Stencil issues wiki (will be created by Harry). Wiki should be reviewed before every sync-up meeting.**
+
 * To Rename or not to Rename. That is the question. [#39](https://github.com/ArcGIS/calcite-app-components/issues/39)
+
+  **Unsure what name would be better and fully descriptive. Closing for now.**
+
 * Is anyone else interested in reviewing PRs? I've been assigning Matt and Franco primarily. I'm happy to be more inclusive if there's interest.
+
+  **Harry will send email for further reviewers (Ganesh, Kumar, Maneet).**
+
 * Package version. Do we want to start incrementing it as we add new components, even while we stay on major version 0?
   - 0.0.0-alpha.1
+
+  **Franco will send email out to `calcite-components` to figure out their versioning strategy, hold off until we get resolution.**
+  **Tentatively, we can update the PR template to include a note on bumping the package version accordingly. Optionally, use the release script after merging to set up tag and download.**
+
 * [Franco] Code freeze next week (7/17) pending:
   - #8 Block
   - #26 Define component theming pattern
   - #2 Positioning interface for FloatingPanel & ActionPad
   - What else do we need to move to v1 column?
+    Nothing
   - Doc?
-* [Franco] Potential TS tweaks
-  - enabling `no-any` rule to warn against `any`?
+    **Katy will help flesh out doc.**
+  - Testing passes
+    **Need PEs to help test**
+      **Katy will reach out to get info during the weekly PE meeting**
+
+* Release branching @ code freeze
+
+* [Franco] TS suggestions (`tsconfig.json`)
+  - disallowing `any`
   - require return type?
+
+  **Franco will test locally with the suggested changes and will report back. Some things to look out for:**
+    - **Any friction WRT Stencil build workflow.**
+    - **Any unnecessary extra work/friction if flags enabled**
+
 * [Franco] Should unstyled components be marked as installed?
+
+  **Moved to next week.**
+
 * [Matt] Grouping of tips vs using a shared label: [more info](https://github.com/ArcGIS/calcite-app-components/issues/75#issuecomment-510687440)
+  
+  **Harry will schedule meeting for next week to include Alan in conversation.**
 
 # 2019-07-05
 
