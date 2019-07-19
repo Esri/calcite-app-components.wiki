@@ -10,5 +10,5 @@ If an @State() prop is defined with a default value, any attempt to overwrite th
 1. Jest Setup Script causing test errors. - https://github.com/ionic-team/stencil/issues/1634
 
 | Summary | Link | Description | Status
-| --- | ----------- |
+| --- | ----------- | ---- | --- |
 | Edge WC Polyfill not working | https://github.com/ionic-team/stencil/issues/1686 | In Edge, updates to the light dom via JS doesn't properly trigger a new flattened dom rendering. | Open
