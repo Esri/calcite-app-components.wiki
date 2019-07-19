@@ -1,14 +1,35 @@
 # 2019-07-19
 
 * Cover 2019-07-05 items.
+
 * [Franco] Should unstyled components be marked as installed?
+
+  **No, mark as installed once feature-complete and styled. PR styling into feature branches. Reassign accordingly, then submit PR to master branch.**
+
 * Should we sync with stakeholders before our demo to get insight into what API design would benefit them the most?
+
+  **Yes, with initial stakeholders (NewMapViewer) and involve more teams to get feedback**
+
 * ListBrowser > Picker. ListItem > PickerRow. FYI and open to better suggestions.
-* [Franco] Moved code freeze to next week (7/24/2019)
+
+  **Use [Issue #9](https://github.com/ArcGIS/calcite-app-components/issues/9) to post suggestions.**
+
+* [Franco] Moved code freeze to next week (~~7/24/2019~~7/26/2019)
+
 * [Franco] Are `Shell` & `ShellPanel` still planned for v1? [They're labeled so](https://github.com/ArcGIS/calcite-app-components/issues/3).
+
+  **Need to sync next week**
+
 * [Franco] Sass linting? Example use case, prevent using undesired/unsupported selectors (e.g., `host-context` since it isn't fully supported)
 * [Franco] [Block PR](https://github.com/ArcGIS/calcite-app-components/pull/78) submitted this week.
 * [Franco] [Stencil bugs wiki](https://github.com/ArcGIS/calcite-app-components/wiki/Stencil-Bugs-Tracking-Progress) to keep track of known issues. 🐛🐞🔍
+
+### Action Items
+
+* [ ] Do not mark installed until implemented and style
+* [ ] Alan will schedule stakeholder meeting (Map Viewer) to get API thoughts/concerns.   
+* [ ] Franco will sync w/ Matt about Shell status for v1.
+* [ ] Franco will share Sass linting branch and instructions for test driving.
 
 # 2019-07-12
 * Keeping track of Stencil Bugs. Wiki or Issues? I'm inclined to keep issues open for actionable tasks and would rather use a Wiki page for tracking important info to keep our issue list clutter-free. Thoughts?
