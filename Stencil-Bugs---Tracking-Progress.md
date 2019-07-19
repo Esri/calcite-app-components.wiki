@@ -10,3 +10,4 @@ This page tracks the progress on bug issues this team has opened against Ionic's
 | page.setContent didn't respect second argument | https://github.com/ionic-team/stencil/issues/1633 | Stencil custom e2e API different than Puppeteer API | Fixed - retest
 | Headed mode erroring | https://github.com/ionic-team/stencil/issues/1621 | Fixed - retest
 | auto-docs don't parse variables | https://github.com/ionic-team/stencil/issues/1709 | Default values point to a variable and not to the value | Closed - marked as by design
+| getProperty('children') not working in E2E tests | https://github.com/ionic-team/stencil/issues/1734 | element.children should contain an elements light dom but is empty/null | Open
