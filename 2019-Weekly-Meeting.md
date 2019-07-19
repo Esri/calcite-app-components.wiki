@@ -1,9 +1,3 @@
-##### Helpful links
-
-https://github.com/ArcGIS/calcite-app-components/wiki/Stencil-Bugs-Tracking-Progress
-
----
-
 # 2019-07-19
 
 * Cover 2019-07-05 items.
@@ -14,6 +8,7 @@ https://github.com/ArcGIS/calcite-app-components/wiki/Stencil-Bugs-Tracking-Prog
 * [Franco] Are `Shell` & `ShellPanel` still planned for v1? [They're labeled so](https://github.com/ArcGIS/calcite-app-components/issues/3).
 * [Franco] Sass linting? Example use case, prevent using undesired/unsupported selectors (e.g., `host-context` since it isn't fully supported)
 * [Franco] [Block PR](https://github.com/ArcGIS/calcite-app-components/pull/78) submitted this week.
+* [Franco] [Stencil bugs wiki](https://github.com/ArcGIS/calcite-app-components/wiki/Stencil-Bugs-Tracking-Progress) to keep track of known issues. 🐛🐞🔍
 
 # 2019-07-12
 * Keeping track of Stencil Bugs. Wiki or Issues? I'm inclined to keep issues open for actionable tasks and would rather use a Wiki page for tracking important info to keep our issue list clutter-free. Thoughts?
