@@ -97,7 +97,7 @@
 
 ### Action Items
 
-- [ ] Franco will create a research issue at ways to set this up automagically™.
+- [x] Franco will create a research issue at ways to set this up automagically™. (see https://github.com/ArcGIS/calcite-app-components/issues/82)
 
 # 2019-06-28
 
