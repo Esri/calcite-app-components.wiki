@@ -9,4 +9,3 @@ If a component .tsx file imports a dependency from node_modules, the unit test f
 | Overriding default state in the constructor fails | https://github.com/ionic-team/stencil/issues/1664 |
 If an @State() prop is defined with a default value, any attempt to overwrite that property via assignment operator in the constructor function does not change the value. | Open
 | Jest Setup Script causing test errors. | https://github.com/ionic-team/stencil/issues/1634 | setupTestFrameworkScriptFile, setupFilesAfterEnv | Retest
-| 
