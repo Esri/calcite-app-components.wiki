@@ -11,8 +11,9 @@ https://github.com/ArcGIS/calcite-app-components/wiki/Stencil-Bugs-Tracking-Prog
 * Should we sync with stakeholders before our demo to get insight into what API design would benefit them the most?
 * ListBrowser > Picker. ListItem > PickerRow. FYI and open to better suggestions.
 * [Franco] Moved code freeze to next week (7/24/2019)
-* [Franco] Are `Shell` & `ShellPanel` still planned for v1? They're labeled so.
+* [Franco] Are `Shell` & `ShellPanel` still planned for v1? [They're labeled so](https://github.com/ArcGIS/calcite-app-components/issues/3).
 * [Franco] Sass linting? Example use case, prevent using undesired/unsupported selectors (e.g., `host-context` since it isn't fully supported)
+* [Franco] [Block PR](https://github.com/ArcGIS/calcite-app-components/pull/78) submitted this week.
 
 # 2019-07-12
 * Keeping track of Stencil Bugs. Wiki or Issues? I'm inclined to keep issues open for actionable tasks and would rather use a Wiki page for tracking important info to keep our issue list clutter-free. Thoughts?
