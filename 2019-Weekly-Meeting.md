@@ -1,6 +1,8 @@
 # 2019-07-26
 
 * [Franco] `calcite-components` sync-up on 29th
+* [Alan] Shell component
+  - proposal: in smaller views, map view goes under panels.
 * [Alan] ~Selector for empty slot?~
 * [Alan] `::slotted()` limitation
   - selector can only access the top most element, e.g. `::slotted(*)`
