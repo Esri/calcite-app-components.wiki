@@ -1,6 +1,7 @@
 # 2019-07-26
 
 * [Franco] `calcite-components` sync-up on 29th
+* [Alan] Selector for empty slot?
 * [Alan] `::slotted()` limitation
   - selector can only access the top most element, e.g. `::slotted(*)`
   - In the case of `<slot name="footer-actions" />`
