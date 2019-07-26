@@ -1,7 +1,5 @@
 # 2019-07-26
 
-# 2019-07-26
-
 * [Franco] `calcite-components` sync-up on 29th
 * [Alan] `::slotted()` limitation
 * [Franco] `calcite-components` versioning
