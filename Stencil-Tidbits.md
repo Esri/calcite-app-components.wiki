@@ -5,6 +5,7 @@
 * [CSS] `host-context` is not supported (because of Safari): https://stencil-worldwide.slack.com/archives/C78FYDJH3/p1560600367044800
 * [Doc] Auto-generated doc is only updated when running `npm start`.
 * [Browser APIs] `KeyboardEvent#key` not normalized: https://github.com/ionic-team/stencil/issues/1752
+* [CSS] `::slotted()`selector can only access the topmost element, so use per slotted element. See https://github.com/ArcGIS/calcite-app-components/wiki/2019-Weekly-Meeting#2019-07-26
 
 ### Questions
 
