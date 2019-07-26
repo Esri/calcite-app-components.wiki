@@ -11,4 +11,5 @@ This page tracks the progress on bug issues this team has opened against Ionic's
 | Headed mode erroring | https://github.com/ionic-team/stencil/issues/1621 | Fixed - retest
 | auto-docs don't parse variables | https://github.com/ionic-team/stencil/issues/1709 | Default values point to a variable and not to the value | Closed - marked as by design
 | getProperty('children') not working in E2E tests | https://github.com/ionic-team/stencil/issues/1734 | element.children should contain an elements light dom but is empty/null | Open
-| `KeyboardEvent#key` not normalized in IE & Edge (<76) | https://github.com/ArcGIS/calcite-app-components/wiki/Stencil-Bugs-Tracking-Progress | Some key values are different in these browsers (see https://github.com/shvaikalesh/shim-keyboard-event-key) | Open
+| `KeyboardEvent#key` not normalized in IE & Edge (<76) | https://github.com/ionic-team/stencil/issues/1752 | Some key values are different in these browsers (see https://github.com/shvaikalesh/shim-keyboard-event-key) | Open
+| No helpers for testing functional components | https://github.com/ionic-team/stencil/issues/1600 |  | Open
