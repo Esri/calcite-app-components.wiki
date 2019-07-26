@@ -1,3 +1,12 @@
+# 2019-07-26
+
+# 2019-07-26
+
+* [Franco] `calcite-components` sync-up on 29th
+* [Alan] `::slotted()` limitation
+* [Franco] `calcite-components` versioning
+* [Franco] Sass linting feedback
+
 # 2019-07-19
 
 * Cover 2019-07-05 items.
@@ -26,7 +35,6 @@
 
 ### Action Items
 
-* [ ] Do not mark installed until implemented and style
 * [ ] Alan will schedule stakeholder meeting (Map Viewer) to get API thoughts/concerns.   
 * [x] Franco will sync w/ Matt about Shell status for v1. **confirmed for V1**
 * [x] Franco will share Sass linting branch and instructions for test driving. (see https://esri-webgis.slack.com/archives/GLD1LL8MP/p1563580393001400)
