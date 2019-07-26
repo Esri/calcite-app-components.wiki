@@ -2,8 +2,8 @@
 
 * [Franco] `calcite-components` sync-up on 29th
 * [Alan] `::slotted()` limitation
-* [Franco] `calcite-components` versioning
-* [Franco] Sass linting feedback
+* [Franco] `calcite-components` versions using `release` script whenever a major change is installed (no strict rules)
+* [Franco] Requesting Sass linting feedback – (see https://esri-webgis.slack.com/archives/GLD1LL8MP/p1563580393001400)
 
 # 2019-07-19
 
