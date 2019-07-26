@@ -2,6 +2,11 @@
 
 * [Franco] `calcite-components` sync-up on 29th
 * [Alan] `::slotted()` limitation
+  - selector can only access the top most element, e.g. `::slotted(*)`
+  - In the case of `<slot name="footer-actions" />`
+    - If you had two `button` elements in side of, `slot[name="footer-actions"]::slotted(*)` can't reach the buttons.
+    - But you can use the slot name twice this: `<button slot="footer-actions">Save</button><button slot="footer-actions">Cancel</button>`
+    - Then `slot[name="footer-actions"]::slotted(*)` or `slot[name="footer-actions"]::slotted(button)` would access the buttons.
 * [Franco] `calcite-components` versions using `release` script whenever a major change is installed (no strict rules)
 * [Franco] Requesting Sass linting feedback – (see https://esri-webgis.slack.com/archives/GLD1LL8MP/p1563580393001400)
 
