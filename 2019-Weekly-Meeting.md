@@ -2,11 +2,25 @@
 
 * [Franco] `calcite-app-components` going in alpha after last PRs are merged.
 * [Franco] `calcite-components` going in beta.1 soon.
+
 * [Alan] toggle / switch component
   - Will calcite-components deliver?
   - Will they deliver soon enough?
   - Will Lassie come home?
+
+  Already available and will ship in beta.
+
+  How to integrate? We'll learn more about this as we start integration work next week. Stuff to consider:
+
+  * peer dependencies (`calcite-app-components` + `calcite-components`)
+    * consumers pinning versions if needed
+  * build vs source in testing 
+
 * [Alan] Custom focus style?
+
+  No objections, it'd be cool as long as users can override and styling is accessible.
+  Alan will repurpose his work from the JS API and prototype at some point (see https://github.com/ArcGIS/calcite-app-components/issues/111)
+
 
 # 2019-07-26
 
