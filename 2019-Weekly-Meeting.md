@@ -1,3 +1,8 @@
+# 2019-08-02
+
+* [Franco] `calcite-app-components` going in alpha after last PRs are merged.
+* [Franco] `calcite-components` going in beta.1 soon.
+
 # 2019-07-26
 
 * [Franco] `calcite-components` sync-up on 29th
