@@ -2,6 +2,11 @@
 
 * [Franco] `calcite-app-components` going in alpha after last PRs are merged.
 * [Franco] `calcite-components` going in beta.1 soon.
+* [Alan] toggle / switch component
+  - Will calcite-components deliver?
+  - Will they deliver soon enough?
+  - Will Lassie come home?
+* [Alan] Custom focus style?
 
 # 2019-07-26
 
