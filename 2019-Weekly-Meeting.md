@@ -1,3 +1,6 @@
+# 2019-08-09
+* [Harry] Milestones - seems we're immediately jumping to v2, but some of the issues assigned to me seem like a 1.x. Basically a discussion of versioning semantics.
+
 # 2019-08-02
 
 * [Franco] `calcite-app-components` going in alpha after last PRs are merged.
