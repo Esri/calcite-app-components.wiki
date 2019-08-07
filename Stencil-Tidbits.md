@@ -5,6 +5,7 @@
 * [CSS] `host-context` is not supported (because of Safari): https://stencil-worldwide.slack.com/archives/C78FYDJH3/p1560600367044800
 * [Doc] Auto-generated doc is only updated when running `npm start`.
 * [Browser APIs] `KeyboardEvent#key` not normalized: https://github.com/ionic-team/stencil/issues/1752
+* [CSS] `:root` must be used separately to work in Edge https://github.com/ArcGIS/calcite-app-components/pull/144
 
 ### Questions
 
