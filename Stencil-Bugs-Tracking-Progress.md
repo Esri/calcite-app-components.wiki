@@ -6,13 +6,13 @@ This page tracks the progress on bug issues this team has opened against Ionic's
 | Summary | Link | Description | Status
 | --- | ----------- | ---- | --- |
 | Edge WC Polyfill not working | https://github.com/ionic-team/stencil/issues/1686 | In Edge, updates to the light dom via JS doesn't properly trigger a new flattened dom rendering. | Open
-| Toggling Attributes doesn't work in Edge | https://github.com/ionic-team/stencil/issues/1791 | Wrapping components sometimes exercise control over their shadowdom or slotted nodes by modifying attributes. The most common case is hide/show via the hidden attribute. This behavior is broken in Edge | Open
 
 
 ### Minor
 
 | Summary | Link | Description | Status
 | --- | ----------- | ---- | --- |
+| Toggling Attributes doesn't work in Edge | https://github.com/ionic-team/stencil/issues/1791 | Wrapping components sometimes exercise control over their shadowdom or slotted nodes by modifying attributes. The most common case is hide/show via the hidden attribute. This behavior is broken in Edge | Open
 | Unit Tests fail with imported Depdendencies | https://github.com/ionic-team/stencil/issues/1669 | If a component .tsx file imports a dependency from node_modules, the unit test fails during pre-compilation. | Open
 | Overriding default state in the constructor fails | https://github.com/ionic-team/stencil/issues/1664 | If an @State() prop is defined with a default value, any attempt to overwrite that property via assignment operator in the constructor function does not change the value. | Open
 | Jest Setup Script causing test errors. | https://github.com/ionic-team/stencil/issues/1634 | setupTestFrameworkScriptFile, setupFilesAfterEnv | Jest updated - Retest 
