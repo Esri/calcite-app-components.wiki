@@ -16,6 +16,7 @@
   - https://github.com/orgs/Esri/teams/calcite-components
   - https://github.com/orgs/Esri/teams/calcite-design-system
 * [Matt] Is there a library to import `readme.md` files into HTML markup for demo pages?
+* [Matt] Mimic built-in elements as closely as possible? [source](https://www.webcomponents.org/community/articles/web-components-best-practices). Custom elements extend HTMLElement.
 
 # 2019-08-02
 
