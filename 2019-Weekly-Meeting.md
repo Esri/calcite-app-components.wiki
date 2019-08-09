@@ -7,6 +7,7 @@
 * [Franco] Can `components/_support` and `components/utils` be merged?
   - murg
 * [Matt] Mimic built-in elements as closely as possible? [source](https://www.webcomponents.org/community/articles/web-components-best-practices). Custom elements extend HTMLElement.
+  - Set up another meeting to discuss.
 * [Matt] Need to be on one of these teams to be able to commit.
   - https://github.com/orgs/Esri/teams/arcgis-javascript-team
   - https://github.com/orgs/Esri/teams/calcite-components
