@@ -11,6 +11,10 @@
   - ```:host([theme="light"]), :root {```
 * [Matt] Picker/Filter API design?
   - One subnote is what to call the `secondaryAction` slot. Alan pointed out it might be just a graphic sometimes, and other times have an action. What about `graphic` or `icon`, it can be an icon with an action or without.
+* [Matt] Need to be on one of these teams to be able to commit.
+  - https://github.com/orgs/Esri/teams/arcgis-javascript-team
+  - https://github.com/orgs/Esri/teams/calcite-components
+  - https://github.com/orgs/Esri/teams/calcite-design-system
 
 # 2019-08-02
 
