@@ -8,17 +8,22 @@
   - murg
 * [Matt] Mimic built-in elements as closely as possible? [source](https://www.webcomponents.org/community/articles/web-components-best-practices). Custom elements extend HTMLElement.
   - Set up another meeting to discuss.
+
 * [Matt] Need to be on one of these teams to be able to commit.
   - https://github.com/orgs/Esri/teams/arcgis-javascript-team
   - https://github.com/orgs/Esri/teams/calcite-components
   - https://github.com/orgs/Esri/teams/calcite-design-system
 * [Matt] Is there a library to import `readme.md` files into HTML markup for demo pages?
+  - create issue for this
+
 * [Matt] Picker/Filter API design?
   - One subnote is what to call the `secondaryAction` slot. Alan pointed out it might be just a graphic sometimes, and other times have an action. What about `graphic` or `icon`, it can be an icon with an action or without.
+  - follow up meeting
+
 * [Alan] Good element for the title of something without it being a heading? E.g. title of a picker item.
   - It can still be a heading (`h4`), but would get its own style inside **picker-row** or we update our heading stylings.
 
-- Create issue for researching the last point. include kelly and tao maybe
+- Create issue for researching the last point. include kelly and tao maybe meeting?
 
 # 2019-08-02
 
