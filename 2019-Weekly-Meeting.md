@@ -6,6 +6,7 @@
   - Can leverage Travis CI 💯  
   - Possible contributions
   - Better exposure through NPM (vs having a private repo)
+* [Franco] Can `components/_support` and `components/utils` be merged?
 
 # 2019-08-02
 
