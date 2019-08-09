@@ -15,6 +15,8 @@
 * [Matt] Is there a library to import `readme.md` files into HTML markup for demo pages?
 * [Matt] Picker/Filter API design?
   - One subnote is what to call the `secondaryAction` slot. Alan pointed out it might be just a graphic sometimes, and other times have an action. What about `graphic` or `icon`, it can be an icon with an action or without.
+* [Alan] Good element for the title of something without it being a heading? E.g. title of a picker item.
+  - It can still be a heading (`h4`), but would get its own style inside **picker-row** or we update our heading stylings.
 
 # 2019-08-02
 
