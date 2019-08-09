@@ -8,8 +8,7 @@
   - Better exposure through NPM (vs having a private repo)
 * [Franco] Can `components/_support` and `components/utils` be merged?
 * [Matt] Issue with sass compiling on edge. This does not work on edge:
-  - ```:host([theme="light"]),
-:root {```
+  - ```:host([theme="light"]), :root {```
 * [Matt] Picker/Filter API design?
   - One subnote is what to call the `secondaryAction` slot. Alan pointed out it might be just a graphic sometimes, and other times have an action. What about `graphic` or `icon`, it can be an icon with an action or without.
 
