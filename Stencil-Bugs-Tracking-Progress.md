@@ -24,3 +24,4 @@ This page tracks the progress on bug issues this team has opened against Ionic's
 | No helpers for testing functional components | https://github.com/ionic-team/stencil/issues/1600 |  | Open
 | Duplicate TS helpers are generated in bundles | https://github.com/ionic-team/stencil/issues/253 |  | Open
 | Custom d.ts files are not included in build | https://github.com/ionic-team/stencil/issues/1797 |  | Open
+| Edge is finicky about combined selectors when it does not support one of them. | https://github.com/ionic-team/stencil/issues/1801 | | Open
