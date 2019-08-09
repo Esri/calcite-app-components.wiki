@@ -2,7 +2,7 @@
 * [Harry] Milestones - seems we're immediately jumping to v2, but some of the issues assigned to me seem like a 1.x. Basically a discussion of versioning semantics.
 * [Franco] Related to ☝️ Start using `beta` tag or stable enough for v1? Then semver for any subsequent updates?
 * [Franco] Review installation notes (https://github.com/ArcGIS/calcite-app-components/#installation)
-* [Franco] Repo is moving to Esri org
+* [Franco] Repo is now on Esri GitHub org! 🎉 
   - Can leverage Travis CI 💯  
   - Possible contributions
   - Better exposure through NPM (vs having a private repo)
