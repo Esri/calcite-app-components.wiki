@@ -8,6 +8,7 @@
   - Better exposure through NPM (vs having a private repo)
 * [Franco] Can `components/_support` and `components/utils` be merged?
 * [Matt] Picker/Filter API design?
+  - One subnote is what to call the `secondaryAction` slot. Alan pointed out it might be just a graphic sometimes, and other times have an action. What about `graphic` or `icon`, it can be an icon with an action or without.
 
 # 2019-08-02
 
