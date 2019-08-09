@@ -3,9 +3,6 @@
 * [Franco] Related to ☝️ Start using `beta` tag or stable enough for v1? Then semver for any subsequent updates?
 * [Franco] Review installation notes (https://github.com/ArcGIS/calcite-app-components/#installation)
 * [Franco] Repo is now on Esri GitHub org! 🎉 
-  - Can leverage Travis CI 💯  
-  - Possible contributions
-  - Better exposure through NPM (vs having a private repo)
 * [Franco] Can `components/_support` and `components/utils` be merged?
 * [Matt] Mimic built-in elements as closely as possible? [source](https://www.webcomponents.org/community/articles/web-components-best-practices). Custom elements extend HTMLElement.
 * [Matt] Need to be on one of these teams to be able to commit.
