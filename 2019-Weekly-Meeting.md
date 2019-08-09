@@ -7,8 +7,6 @@
   - Possible contributions
   - Better exposure through NPM (vs having a private repo)
 * [Franco] Can `components/_support` and `components/utils` be merged?
-* [Matt] Issue with sass compiling on edge. This does not work on edge:
-  - ```:host([theme="light"]), :root {```
 * [Matt] Mimic built-in elements as closely as possible? [source](https://www.webcomponents.org/community/articles/web-components-best-practices). Custom elements extend HTMLElement.
 * [Matt] Need to be on one of these teams to be able to commit.
   - https://github.com/orgs/Esri/teams/arcgis-javascript-team
