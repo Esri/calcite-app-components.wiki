@@ -18,6 +18,8 @@
 * [Alan] Good element for the title of something without it being a heading? E.g. title of a picker item.
   - It can still be a heading (`h4`), but would get its own style inside **picker-row** or we update our heading stylings.
 
+- Create issue for researching the last point. include kelly and tao maybe
+
 # 2019-08-02
 
 * [Franco] `calcite-app-components` going in alpha after last PRs are merged.
