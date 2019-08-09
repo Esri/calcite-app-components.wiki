@@ -7,7 +7,7 @@
   - Possible contributions
   - Better exposure through NPM (vs having a private repo)
 * [Franco] Can `components/_support` and `components/utils` be merged?
-* Picker/Filter API design?
+* [Matt] Picker/Filter API design?
 
 # 2019-08-02
 
