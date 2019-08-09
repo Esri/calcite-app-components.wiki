@@ -9,14 +9,14 @@
 * [Franco] Can `components/_support` and `components/utils` be merged?
 * [Matt] Issue with sass compiling on edge. This does not work on edge:
   - ```:host([theme="light"]), :root {```
-* [Matt] Picker/Filter API design?
-  - One subnote is what to call the `secondaryAction` slot. Alan pointed out it might be just a graphic sometimes, and other times have an action. What about `graphic` or `icon`, it can be an icon with an action or without.
+* [Matt] Mimic built-in elements as closely as possible? [source](https://www.webcomponents.org/community/articles/web-components-best-practices). Custom elements extend HTMLElement.
 * [Matt] Need to be on one of these teams to be able to commit.
   - https://github.com/orgs/Esri/teams/arcgis-javascript-team
   - https://github.com/orgs/Esri/teams/calcite-components
   - https://github.com/orgs/Esri/teams/calcite-design-system
 * [Matt] Is there a library to import `readme.md` files into HTML markup for demo pages?
-* [Matt] Mimic built-in elements as closely as possible? [source](https://www.webcomponents.org/community/articles/web-components-best-practices). Custom elements extend HTMLElement.
+* [Matt] Picker/Filter API design?
+  - One subnote is what to call the `secondaryAction` slot. Alan pointed out it might be just a graphic sometimes, and other times have an action. What about `graphic` or `icon`, it can be an icon with an action or without.
 
 # 2019-08-02
 
