@@ -16,13 +16,13 @@ interface CalciteFilterInput {
 
 ## Pros
 
-- 
+- Accepts JSON as input
 
 ## Cons
 
 - Inconsistent with HTMLElement API
 - Data can only be defined by setting the `data` property. So if you want to change one item, you would have to set the whole `data` property again with updated JSON.
-- Users would not have public access to the elements created by the JSON.
+- Users would not have access to the elements created by the JSON without going through the shadow DOM.
 - Would not render efficiently because any modifications to data would cause a full re-render
 - DOM apis already exist for defining content, things like `appendChild()`, `removeChild()`, `innerHTML`. Why define something custom and be inconsistent?
 - Filtering requires an input to be displayed and only certain parts of the input can be customized. Why is an input a mandatory part of this?
