@@ -4,6 +4,7 @@
     - Then semver!
     - Need to prioritize 1.x issues.
   * [Franco] Scheduling brown bag or sync up on how to use these comps?
+  * [Franco] Documenting patterns (e.g., binding event handlers methods, const naming)? Guidelines.md? Wiki? Example file? 
 
 # 2019-08-09
 * [Harry] Milestones - seems we're immediately jumping to v2, but some of the issues assigned to me seem like a 1.x. Basically a discussion of versioning semantics.
