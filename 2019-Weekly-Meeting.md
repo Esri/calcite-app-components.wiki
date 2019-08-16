@@ -17,7 +17,7 @@
 - Drop beta label once #139 is done.
 - [x] Franco will drop v from existing milestones (independent from package version)
 - [ ] Franco will start wiki to doc patterns/guidelines
-  - sync w/ Stencil's new guidelines
+  - refer to Stencil's style guide - https://github.com/ionic-team/stencil/blob/master/STYLE_GUIDE.md
 - [ ] Katy will schedule 2x during week sync-ups
 - [ ] Katy will setup app-jams for testing before dropping beta
 - [ ] Franco will add more content to README for consumers
