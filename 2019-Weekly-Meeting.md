@@ -1,10 +1,26 @@
- # 2019-08-16
- 
-  * [Franco] Out of beta now or until https://github.com/Esri/calcite-app-components/issues/139 is resolved?
-    - Then semver!
-    - Need to prioritize 1.x issues.
-  * [Franco] Scheduling brown bag or sync up on how to use these comps?
-  * [Franco] Documenting patterns (e.g., binding event handlers methods, const naming)? Guidelines.md? Wiki? Example file? 
+# 2019-08-12
+
+* [Franco] Out of beta now or until https://github.com/Esri/calcite-app-components/issues/139 is resolved?
+  - Then semver!
+  - Need to prioritize 1.x issues.
+    - prioritize using labels
+    - not tie milestones to versions
+    - bump package per updates/installs
+* [Franco] Scheduling brown bag or sync up on how to use these comps?
+* [Franco] Documenting patterns (e.g., binding event handlers methods, const naming)? `GUIDELINES.md`? Wiki? Example file?
+* [Harry] Using standing meetings to stay on track
+* [Matt] Development process for components
+* [Matt] Testing before leaving beta status.
+
+## Action Items
+
+- [x] Franco will drop v from existing milestones (independent from package version)
+- [ ] Franco will start wiki to doc patterns/guidelines
+  - sync w/ Stencil's new guidelines
+- [ ] Katy will schedule 2x during week sync-ups
+- [ ] Katy will setup app-jams for testing before dropping beta
+- [ ] Franco will add more content to README for consumers
+- Team will use dev process for new components, case-by-case for enhancements
 
 # 2019-08-09
 * [Harry] Milestones - seems we're immediately jumping to v2, but some of the issues assigned to me seem like a 1.x. Basically a discussion of versioning semantics.
