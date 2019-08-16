@@ -1,3 +1,10 @@
+ # 2019-08-16
+ 
+  * [Franco] Out of beta now or until https://github.com/Esri/calcite-app-components/issues/139 is resolved?
+    - Then semver!
+    - Need to prioritize 1.x issues.
+  * [Franco] Scheduling brown bag or sync up on how to use these comps?
+
 # 2019-08-09
 * [Harry] Milestones - seems we're immediately jumping to v2, but some of the issues assigned to me seem like a 1.x. Basically a discussion of versioning semantics.
   - yes
