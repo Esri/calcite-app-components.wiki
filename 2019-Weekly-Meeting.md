@@ -14,6 +14,7 @@
 
 ## Action Items
 
+- Drop beta label once #139 is done.
 - [x] Franco will drop v from existing milestones (independent from package version)
 - [ ] Franco will start wiki to doc patterns/guidelines
   - sync w/ Stencil's new guidelines
