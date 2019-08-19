@@ -19,7 +19,7 @@
 - [ ] Franco will start wiki to doc patterns/guidelines
   - refer to Stencil's style guide - https://github.com/ionic-team/stencil/blob/master/STYLE_GUIDE.md
 - [x] Katy will schedule 2x during week sync-ups
-- [ ] Katy will setup app-jams for testing before dropping beta
+- [x] Katy will setup app-jams for testing before dropping beta
 - Franco will create issue to add more content to README for consumers
 - Team will use dev process for new components, case-by-case for enhancements
 
