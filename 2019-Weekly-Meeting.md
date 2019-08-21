@@ -1,3 +1,7 @@
+# 2019-08-23
+
+* [Harry] [TSLint rule for nested ternaries](https://palantir.github.io/tslint/rules/prefer-conditional-expression/). This is coming from extending [Ionic TSLint Config](https://github.com/ionic-team/tslint-ionic-rules/blob/master/tslint.js#L70). 
+
 # 2019-08-12
 
 * [Franco] Out of beta now or until https://github.com/Esri/calcite-app-components/issues/139 is resolved?
