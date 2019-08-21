@@ -26,3 +26,4 @@ This page tracks the progress on bug issues this team has opened against Ionic's
 | Custom d.ts files are not included in build | https://github.com/ionic-team/stencil/issues/1797 |  | Open
 | Edge is finicky about combined selectors when it does not support one of them. | https://github.com/ionic-team/stencil/issues/1801 | thinking maybe it has to do with this: https://medium.com/@jonathanabrams/be-wary-of-the-css-comma-selector-and-pseudo-classes-688c02320e7f | Open
 | Edge sibling slots rendering issues | https://github.com/ionic-team/stencil/issues/1811 | Default slot with fallback content not rendered if sibling named slot has content | Open
+| Imported partials without underscore don't get picked up after compilation | https://github.com/ionic-team/stencil-sass/issues/8 | This only affects dev workflow; has workaround (see https://github.com/Esri/calcite-app-components/issues/191) | Open
