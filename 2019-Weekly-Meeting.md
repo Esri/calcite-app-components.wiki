@@ -5,9 +5,31 @@
 # 2019-08-23
 
 * [Matt] Positioning of floating panels/action pad. [issue](https://github.com/Esri/calcite-app-components/issues/206)
+
+  * Positioning handled by component (i.e., avoid exposing positioning utilities)
+  * 3rd party component emits event, app figures out positioning
+
 * [Matt] Center content under panels. Alan, can you take this? [issue](https://github.com/Esri/calcite-app-components/issues/184)
+
+  * Yes. Map shown on bottom.
+
 * [Alan] How mobile do we need to get?
-* [Alan] Does TipManager need the add/remove? [issue](https://github.com/Esri/calcite-app-components/issues/204)
+
+* [Alan] ~~Does TipManager need the add/remove? [issue](https://github.com/Esri/calcite-app-components/issues/204)~~
+
+  * Invalid; there's no add/remove APIs
+
+* [Katy] How to determine due dates for milestones?
+
+  * Abracadaniel is closed!
+
+## Action Items
+
+* [ ] Alan will check whether one or two action pads will be supported at the shell-level.
+* [ ] Alan will review designs to determine whether we need anchor position
+* [ ] Matt will add events to calcite-panel to notify users on width changes (to adjust view padding).
+* [ ] Katy will add note to README about supported/recommended screen size.
+* [ ] Katy will reach out to Jeremy to determine our milestone due dates
 
 # 2019-08-12
 
