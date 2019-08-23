@@ -4,6 +4,7 @@
 * [Matt] Positioning of floating panels/action pad. [issue](https://github.com/Esri/calcite-app-components/issues/206)
 * [Matt] Center content under panels. Alan, can you take this? [issue](https://github.com/Esri/calcite-app-components/issues/184)
 * [Alan] How mobile do we need to get?
+* [Alan] Does TipManager need the add/remove? [issue](https://github.com/Esri/calcite-app-components/issues/204)
 
 # 2019-08-12
 
