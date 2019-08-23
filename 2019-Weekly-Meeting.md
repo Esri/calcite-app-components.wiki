@@ -3,6 +3,7 @@
 * [Harry] [TSLint rule for nested ternaries](https://palantir.github.io/tslint/rules/prefer-conditional-expression/). This is coming from extending [Ionic TSLint Config](https://github.com/ionic-team/tslint-ionic-rules/blob/master/tslint.js#L70).
 * [Matt] Positioning of floating panels/action pad. [issue](https://github.com/Esri/calcite-app-components/issues/206)
 * [Matt] Center content under panels. Alan, can you take this? [issue](https://github.com/Esri/calcite-app-components/issues/184)
+* [Alan] How mobile do we need to get?
 
 # 2019-08-12
 
