@@ -1,10 +1,12 @@
-# 2019-08-30
+# 2019-09-6
 
 * [Harry] [TSLint rule for nested ternaries](https://palantir.github.io/tslint/rules/prefer-conditional-expression/). This is coming from extending [Ionic TSLint Config](https://github.com/ionic-team/tslint-ionic-rules/blob/master/tslint.js#L70).
 * [Franco] Design and development process
   * doc own or follow JSAPI's?
   * adhering to it
 * [Franco] Upcoming components/priorities?
+
+# 2019-08-30 - pushed
 
 # 2019-08-23
 
