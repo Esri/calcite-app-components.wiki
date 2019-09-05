@@ -5,6 +5,8 @@
   * doc own or follow JSAPI's?
   * adhering to it
 * [Franco] Upcoming components/priorities?
+  * Dovetailing off this, could we also do a "quick" review of all our open issues to see if anything needs to be assigned or is stagnating?
+* [Harry] Stand-ups. If we're going to do a virtual meeting, could we jump on a video call? Our conversations feel rather unorganized. Alternatively, we can take turns bringing up topics and "yield the floor", but if we do this in Slack - it's going to take longer than 1-2 mins each.
 
 # 2019-08-30 - pushed
 
