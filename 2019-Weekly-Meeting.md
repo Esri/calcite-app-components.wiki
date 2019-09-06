@@ -1,14 +1,32 @@
 # 2019-09-6
 
 * [Harry] [TSLint rule for nested ternaries](https://palantir.github.io/tslint/rules/prefer-conditional-expression/). This is coming from extending [Ionic TSLint Config](https://github.com/ionic-team/tslint-ionic-rules/blob/master/tslint.js#L70).
+
 * [Franco] Design and development process
   * doc own or follow JSAPI's?
   * adhering to it
+
 * [Franco] Upcoming components/priorities?
   * Dovetailing off this, could we also do a "quick" review of all our open issues to see if anything needs to be assigned or is stagnating?
+
 * [Harry] Stand-ups. If we're going to do a virtual meeting, could we jump on a video call? Our conversations feel rather unorganized. Alternatively, we can take turns bringing up topics and "yield the floor", but if we do this in Slack - it's going to take longer than 1-2 mins each.
+
 * [Harry] Suggestion: Add a label for "in code review". I find that this would help me with managing my own tasks in seeing whether I still need to do dev work on it, or rather follow up on a review. Could either make it an official step in the SDLC (#3 pushing installed and verified up a notch) or just a yellow info-label.
-* [Franco] can haz mockup? https://github.com/Esri/calcite-app-components/issues/205 🙇 
+  
+  **Let's avoid personal labels on repo, GitHub projects should be used instead.**
+  
+* [Franco] can haz mockup? https://github.com/Esri/calcite-app-components/issues/205 🙇
+
+
+## Action Items
+
+- [ ] Franco will switch to prefer-conditional-expression warning for readability purposes.
+- [ ] Franco will bring over dev process draft. Team will tweak as needed.
+- Katy will take a look at comps/prios/assignments
+- Team will start using video in sync-ups.
+- [ ] Alan will provide mockup for #205 
+
+ 
 
 # 2019-08-30 - pushed
 
