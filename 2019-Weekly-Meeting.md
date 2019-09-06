@@ -20,7 +20,7 @@
 
 ## Action Items
 
-- [ ] Franco will switch to prefer-conditional-expression warning for readability purposes.
+- [x] Franco will switch to prefer-conditional-expression warning for readability purposes.
 - [ ] Franco will bring over dev process draft. Team will tweak as needed.
 - Katy will take a look at comps/prios/assignments
 - Team will start using video in sync-ups.
