@@ -21,7 +21,7 @@
 ## Action Items
 
 - [x] Franco will switch to prefer-conditional-expression warning for readability purposes.
-- [ ] Franco will bring over dev process draft. Team will tweak as needed.
+- [x] Franco will bring over dev process draft. Team will tweak as needed.
 - Katy will take a look at comps/prios/assignments
 - Team will start using video in sync-ups.
 - [ ] Alan will provide mockup for #205 
