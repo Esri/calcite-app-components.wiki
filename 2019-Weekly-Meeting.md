@@ -25,7 +25,6 @@
 - Katy will take a look at comps/prios/assignments
 - Team will start using video in sync-ups.
 - [ ] Alan will provide mockup for #205 
-
  
 
 # 2019-08-30 - pushed
