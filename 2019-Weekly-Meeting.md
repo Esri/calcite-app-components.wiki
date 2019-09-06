@@ -8,6 +8,7 @@
   * Dovetailing off this, could we also do a "quick" review of all our open issues to see if anything needs to be assigned or is stagnating?
 * [Harry] Stand-ups. If we're going to do a virtual meeting, could we jump on a video call? Our conversations feel rather unorganized. Alternatively, we can take turns bringing up topics and "yield the floor", but if we do this in Slack - it's going to take longer than 1-2 mins each.
 * [Harry] Suggestion: Add a label for "in code review". I find that this would help me with managing my own tasks in seeing whether I still need to do dev work on it, or rather follow up on a review. Could either make it an official step in the SDLC (#3 pushing installed and verified up a notch) or just a yellow info-label.
+* [Franco] can haz mockup? https://github.com/Esri/calcite-app-components/issues/205 🙇 
 
 # 2019-08-30 - pushed
 
