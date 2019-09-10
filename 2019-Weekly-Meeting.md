@@ -1,3 +1,7 @@
+# 2019-09-13
+
+* [Harry] [Commit message standards](https://www.conventionalcommits.org/en/v1.0.0-beta.4/#specification)
+
 # 2019-09-6
 
 * [Harry] [TSLint rule for nested ternaries](https://palantir.github.io/tslint/rules/prefer-conditional-expression/). This is coming from extending [Ionic TSLint Config](https://github.com/ionic-team/tslint-ionic-rules/blob/master/tslint.js#L70).
