@@ -5,6 +5,7 @@
   - Feedback cycles
 * [Matt] Delete `calcite-floating-panel`?
 * [Matt] Don't have props for native attributes?
+* [Matt] Outgrowing nav-bar? Do we need sub menus and pages for more examples.
 
 # 2019-09-6
 
