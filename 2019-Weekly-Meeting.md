@@ -4,7 +4,7 @@
 * [Franco] Design and Dev (DnD) process fine-tuning? 🎲 
   - Feedback cycles
 * [Matt] Delete `calcite-floating-panel`?
-* [Matt] Don't have props for native attributes
+* [Matt] Don't have props for native attributes?
 
 # 2019-09-6
 
