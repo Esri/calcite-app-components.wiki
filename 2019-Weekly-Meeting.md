@@ -1,6 +1,8 @@
 # 2019-09-13
 
 * [Harry] [Commit message standards](https://www.conventionalcommits.org/en/v1.0.0-beta.4/#specification)
+* [Franco] Design and Dev (DnD) process fine-tuning? 🎲 
+  - Feedback cycles
 
 # 2019-09-6
 
