@@ -1,12 +1,34 @@
+# 2019-09-20
+
+* [Franco] Design and Dev (DnD) process fine-tuning? 🎲
+  - Feedback cycles
+
 # 2019-09-13
 
 * [Harry] [Commit message standards](https://www.conventionalcommits.org/en/v1.0.0-beta.4/#specification)
-* [Franco] Design and Dev (DnD) process fine-tuning? 🎲 
-  - Feedback cycles
+
+  **Team will adopt commit message standards.**
+
 * [Matt] Delete `calcite-floating-panel`?
+
 * [Matt] Don't have props for native attributes?
+
+  **No native attribute props (Stencil compiler warns against this)**
+
 * [Matt] Outgrowing nav-bar? Do we need sub menus and pages for more examples.
+
+  **Need something else to support more complete examples (`calcite-components` may have something in the works)**
+
 * [Matt] Are we on choose goose now?
+
+  **Seems that way, but need Katy to confirm.**
+
+## Action Items
+
+- [ ] Franco will look into changelog/commit format standardization options as part of (#82)
+- [ ] `calcite-floating-panel` will be renamed to `dismissable-panel`
+  - hold off :point_up: until we can confirm this doesn't belong in `calcite-components`
+
 
 # 2019-09-6
 
