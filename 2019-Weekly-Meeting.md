@@ -2,6 +2,8 @@
 
 * [Franco] Design and Dev (DnD) process fine-tuning? 🎲
   - Feedback cycles
+* [Harry] Review Open Issues - Kick the tires on any stale
+* [Harry] Idea - Code review comment tiers.
 
 # 2019-09-13
 
