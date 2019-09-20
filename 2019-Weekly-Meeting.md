@@ -2,10 +2,13 @@
 
 * [Franco] Design and Dev (DnD) process fine-tuning? 🎲
   - Feedback cycles
+  - STRIKE THROUGH!!!!!
 * [Harry] Review Open Issues - Kick the tires on any stale
 * [Harry] Idea - Code review comment tiers.
 * [Matt] Bump to v3?
 * [Matt] calcite-components as a dependency?
+* [aLAN] update npm tasks something something
+* [Katy] moved BMO to choose goose with high p for some issues
 
 # 2019-09-13
 
