@@ -5,6 +5,7 @@
 * [Harry] Review Open Issues - Kick the tires on any stale
 * [Harry] Idea - Code review comment tiers.
 * [Matt] Bump to v3?
+* [Matt] calcite-components as a dependency?
 
 # 2019-09-13
 
