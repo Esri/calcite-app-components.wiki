@@ -4,6 +4,7 @@
   - Feedback cycles
 * [Harry] Review Open Issues - Kick the tires on any stale
 * [Harry] Idea - Code review comment tiers.
+* [Matt] Major vs minor releases. Where is the line?
 
 # 2019-09-13
 
