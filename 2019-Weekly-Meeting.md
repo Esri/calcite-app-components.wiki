@@ -5,9 +5,13 @@
   - STRIKE THROUGH!!!!!
 * [Harry] Review Open Issues - Kick the tires on any stale
 * [Harry] Idea - Code review comment tiers.
+  - Think of analogies!
 * [Matt] Bump to v3?
+  - YARP && unpublish 2.4
 * [Matt] calcite-components as a dependency?
+  - Franco takin' it 
 * [aLAN] update npm tasks something something
+  - create issue for watching sass files and demo files where changes can't be detected
 * [Katy] moved BMO to choose goose with high p for some issues
 
 # 2019-09-13
