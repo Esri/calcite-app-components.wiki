@@ -2,17 +2,25 @@
 
 * [Franco] Design and Dev (DnD) process fine-tuning? 🎲
   - Feedback cycles
-  - STRIKE THROUGH!!!!!
+
 * [Harry] Review Open Issues - Kick the tires on any stale
-* [Harry] Idea - Code review comment tiers.
-  - Think of analogies!
-* [Matt] Bump to v3?
-  - YARP && unpublish 2.4
+
+* [Harry] Idea - Code review comment tiers. :+1:
+
+* [Matt] Bump to v3? :+1:
+
 * [Matt] calcite-components as a dependency?
-  - Franco takin' it 
-* [aLAN] update npm tasks something something
-  - create issue for watching sass files and demo files where changes can't be detected
+
+  **Yes. It will be introduced as a dependency by #205 (switch + block section).**
+
+* [Alan] update npm tasks something something
+
 * [Katy] moved BMO to choose goose with high p for some issues
+
+## Action Items
+
+- [ ] Franco will tentatively strikethrough items on DnD wiki and share w/ group for feedback.
+- [ ] Team will adopt tiered PR comments.
 
 # 2019-09-13
 
