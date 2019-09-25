@@ -1,3 +1,8 @@
+# 2019-09-27
+
+- Does `pebble` prevent PR from merging?
+- Mutable prop best practices?
+
 # 2019-09-20
 
 * [Franco] Design and Dev (DnD) process fine-tuning? 🎲
