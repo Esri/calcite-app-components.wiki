@@ -4,7 +4,7 @@
 - [Franco] extending :point_up: Decide on PR comment tier categories and meaning?
 - [Matt] ~~Mutable prop best practices?~~
 - [Matt] Action "auto text expand" mode 
-- [Matt] Sticky action [codepen](https://codepen.io/elad2412/pen/MZZVjw) [demo?](http://driskull.esri.com:3333/demos/calcite-action.html)
+- [Matt] Sticky action [codepen](https://codepen.io/elad2412/pen/MZZVjw) | [demo?](http://driskull.esri.com:3333/demos/calcite-action.html)
 
 
 # 2019-09-20
