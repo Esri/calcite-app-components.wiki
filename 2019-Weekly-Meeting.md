@@ -26,7 +26,7 @@
 
 ## Action Items
 
-- [ ] Franco will tentatively strikethrough items on DnD wiki and share w/ group for feedback.
+- [x] Franco will tentatively strikethrough items on DnD wiki and share w/ group for feedback.
 - [ ] Team will adopt tiered PR comments.
 
 # 2019-09-13
