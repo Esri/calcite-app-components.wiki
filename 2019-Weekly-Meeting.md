@@ -1,8 +1,10 @@
 # 2019-09-27
 
-- Does `pebble` prevent PR from merging?
+- [Matt] Does `pebble` prevent PR from merging?
 - [Franco] extending :point_up: Decide on PR comment tier categories and meaning?
-- Mutable prop best practices?
+- [Matt] ~~Mutable prop best practices?~~
+- [Matt] Action "auto text expand" mode 
+- [Matt] Sticky action
 
 
 # 2019-09-20
