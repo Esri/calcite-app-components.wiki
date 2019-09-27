@@ -20,22 +20,22 @@ Document and define some formalized processes for the design and development pro
   - **Meeting Organizer:** [PE]
   - **Goal:**
     - give key contributors a good idea of what the broad story is.
-    - ensure design has enough to start ideating and to produce wire-frame(s).
+    - ~~ensure design has enough to start ideating and to produce~~ :sparkles: if available, walk through initial design/wire-frame(s).
   - **Activities:**
-    - Intro - people meet. Tell people about component.
-    - Knowledge transfer - from SMEs (optional)
-    - Brainstorming - Ideas for component features brew.
+    - ~~Intro - people meet.~~ Tell people about component.
+    ~~- Knowledge transfer - from SMEs (optional)~~
+    - Brainstorming ~~- Ideas for component features brew.~~
     - Identify source information to inform user stories
   - **Tasks to be assigned:**
-    - Comparative Research [PE & UI]
-    - Research user stories  [PE & UI]
+    ~~- Comparative Research [PE & UI]~~
+    ~~- Research user stories  [PE & UI]~~
     - Write user stories : [PE & UI] _meeting_
     - Document requirements and user stories in planning issue [PE]
     - Gather any additional requirements and add to planning issue. [PE]
     - Any necessary dev Research [DEV]
     - Create new issues  [PE]
     - A TypeScript interface rough draft should be produced. [DEV]
-    - Produce preliminary wireframes/designs [UI]
+    - :sparkles: If no initial design/wireframe was presented, produce preliminary wireframes/designs [UI]
       - Designs should approach a broader epic story (which may not yet be defined) and should also be modular enough to accommodate release planning.
 
 ### 2. Wire-frame Review
@@ -49,9 +49,9 @@ Document and define some formalized processes for the design and development pro
   - **Tasks to be assigned:**
     - Update wireframes with feedback [UI]
     - Submit API Design rough draft for review in separate issue to be reviewed by component devs. [DEV]
-    - Issues are divided into logical tasks. [PE and DEV]
+      - :sparkles: Simpler API changes can be submitted via the origin issue or its respective PR.
+    - ~~Issues are divided into logical tasks.~~ [PE and DEV]
     - Issues are fully fleshed out and assigned to dev when ready [PE]
-
 
 ### 3. Status Updates
    - **Goal**
