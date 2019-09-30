@@ -1,3 +1,7 @@
+# 2019-10-04
+
+- [Harry] Should we commit `optional:true` changes to package-lock? Any other known workarounds for this cross-OS behavior?
+
 # 2019-09-27
 
 - [Matt] Does `pebble` prevent PR from merging?
