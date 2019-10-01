@@ -3,6 +3,7 @@
 - [Harry] Should we commit `optional:true` changes to package-lock? Any other known workarounds for this cross-OS behavior?
 - [Matt] Should we have attributes that only alter presentation of a component? [Issue comment](https://github.com/Esri/calcite-app-components/issues/262#issuecomment-537156713)
   - discussion around why calcite-components have attributes like scale, color? Things that could be altered by the user adding a class to control sizing or appearance. I'm wondering where we draw the line on attributes vs user applying a class. Seems like attributes should be more for configuration or altering behavior and not appearance. Thoughts?
+-  
 
 # 2019-09-27
 
