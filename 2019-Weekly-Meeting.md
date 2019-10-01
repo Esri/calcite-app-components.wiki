@@ -1,6 +1,7 @@
 # 2019-10-04
 
 - [Harry] Should we commit `optional:true` changes to package-lock? Any other known workarounds for this cross-OS behavior?
+- [Matt] Should we have attributes that only alter presentation of a component? [Issue comment](https://github.com/Esri/calcite-app-components/issues/262#issuecomment-537156713)
 
 # 2019-09-27
 
