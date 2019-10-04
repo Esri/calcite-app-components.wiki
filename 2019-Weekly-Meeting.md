@@ -8,6 +8,7 @@
      - Travis
      - At least 1 approval
      - ?
+- Maybe: Tooltips vs Popovers [issue](https://github.com/Esri/calcite-components/pull/164#discussion_r331674874)
 
 # 2019-09-27
 
