@@ -1,6 +1,7 @@
 # 2019-10-11
 
 - [Harry] Retro item - Stencil regression made it into a live release - how to prevent going forward?
+- [Harry] Need both simple UI demos and advanced implementation demos. 
 
 # 2019-10-04
 
