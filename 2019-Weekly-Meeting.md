@@ -1,3 +1,7 @@
+# 2019-10-11
+
+- [Harry] Retro item - Stencil regression made it into a live release - how to prevent going forward?
+
 # 2019-10-04
 
 - [Harry] Should we commit `optional:true` changes to package-lock? Any other known workarounds for this cross-OS behavior?
