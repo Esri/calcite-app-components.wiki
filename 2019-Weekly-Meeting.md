@@ -2,6 +2,7 @@
 
 - [Harry] Retro item - Stencil regression made it into a live release - how to prevent going forward?
 - [Harry] Need both simple UI demos and advanced implementation demos. 
+- [Franco] `BREAKING_CHANGES.md` 
 
 # 2019-10-04
 
