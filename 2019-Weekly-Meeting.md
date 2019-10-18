@@ -7,7 +7,7 @@
   - [Matt] My opinion is we shouldn't allow much customization but if we want some, we should have CSS vars on the host and document them for the user.
 - [Harry] Should user styling needs be a part of the requirements gathering process for new web components going forward?
   - [Matt] Possibly, CSS vars needed on the host if necessary?
-  -
+- [Matt] - Storybook for docs? [sample](https://esri.github.io/calcite-components)
 
 # 2019-10-11 - canceled (TSConf)
 
