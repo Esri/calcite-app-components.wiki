@@ -1,4 +1,9 @@
-# 2019-10-18
+# 2019-10-25 
+- [Katy] Letz talk about Dragon Dropz. Should we make a reusable Dragon Dropz component?
+    - If so, how will information get passed around?
+      - Maybe we could have our up and coming [Block slot](https://github.com/Esri/calcite-app-components/issues/404) be 'named' so the DD comp can look it up that way and render the DD icon appropriately. Thoughts? 
+
+# 2019-10-18 - cancelled 
 
 - [Harry] Retro item - Stencil regression made it into a live release - how to prevent going forward?
 - [Harry] Need both simple UI demos and advanced implementation demos. 
