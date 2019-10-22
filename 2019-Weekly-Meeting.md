@@ -8,7 +8,7 @@
 
 # 2019-10-18 - cancelled 
 
-# 2019-10-11 - canceled (TSConf)
+# 2019-10-11 - cancelled (TSConf)
 
 # 2019-10-04
 
