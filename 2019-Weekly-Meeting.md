@@ -4,6 +4,7 @@
       - Maybe we could have our up and coming [Block slot](https://github.com/Esri/calcite-app-components/issues/404) be 'named' so the DD comp can look it up that way and render the DD icon appropriately. Thoughts?
 - [Harry] Retro item - pickList was broken but all tests were passing. How to prevent in the future.
 - [Harry] Collecting feedback - should we setup preferred channels? 
+- [Matt] Anyone have the bandwidth to tackle setting up a storybook for docs? [issue](https://github.com/Esri/calcite-app-components/issues/401)
 
 # 2019-10-18 - cancelled 
 
