@@ -8,15 +8,6 @@
 
 # 2019-10-18 - cancelled 
 
-- [Harry] Retro item - Stencil regression made it into a live release - how to prevent going forward?
-- [Harry] Need both simple UI demos and advanced implementation demos. 
-- [Franco] `BREAKING_CHANGES.md` 
-- [Harry] We need to decide to what extent we want to enable our users to style items inside the shadow dom. Do we want to support this and make this easier?
-  - [Matt] My opinion is we shouldn't allow much customization but if we want some, we should have CSS vars on the host and document them for the user.
-- [Harry] Should user styling needs be a part of the requirements gathering process for new web components going forward?
-  - [Matt] Possibly, CSS vars needed on the host if necessary?
-- [Matt] - Storybook for docs? [sample](https://esri.github.io/calcite-components)
-
 # 2019-10-11 - canceled (TSConf)
 
 # 2019-10-04
