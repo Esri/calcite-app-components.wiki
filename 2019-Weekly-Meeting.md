@@ -5,6 +5,7 @@
 - [Harry] Retro item - pickList was broken but all tests were passing. How to prevent in the future.
 - [Harry] Collecting feedback - should we setup preferred channels? 
 - [Matt] Anyone have the bandwidth to tackle setting up a storybook for docs? [issue](https://github.com/Esri/calcite-app-components/issues/401)
+- [Harry] On a similar vein as to what was discussed in our Retrospective, I think we should do some Triage at the start of each Milestone, and create a backlog where things get pulled into the Milestone at the start. I'm starting to get to the point where it's doubtful I'll finish every assigned issue that's in the current Milestone, so some prioritization seems like it would be beneficial.
 
 # 2019-10-18 - cancelled 
 
