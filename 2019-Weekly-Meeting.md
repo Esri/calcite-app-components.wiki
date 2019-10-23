@@ -8,7 +8,7 @@
 - [Harry] On a similar vein as to what was discussed in our Retrospective, I think we should do some Triage at the start of each Milestone, and create a backlog where things get pulled into the Milestone at the start. I'm starting to get to the point where it's doubtful I'll finish every assigned issue that's in the current Milestone, so some prioritization seems like it would be beneficial.
   - [Matt] I think we should let the PE coordinate what can/should be done by prioritizing issues and moving them if necessary. It would be good if the PE was the gatekeeper and contact person for our users.
 - [Franco] Review lint warning rules. What should be upgraded to error? Do we want to disable the rest or leave as warnings?
-  [Matt] As long as these warnings aren't making it into the code for others to clean up I'm fine with linting client side or on the CI.
+  - [Matt] As long as these warnings aren't making it into the code for others to clean up I'm fine with linting client side or on the CI.
 - [Matt] Should we enforce using JSX attributes `tabIndex` vs native attributes `tabindex`?
 - [Matt] What to do about the build warning for mutable pick list prop?
 - [Matt] Should we have a wiki for "areas of responsibility" like the online team has?
