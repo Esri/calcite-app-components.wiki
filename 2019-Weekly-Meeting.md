@@ -13,6 +13,7 @@
 - [Matt] Should we enforce using JSX attributes `tabIndex={0}` vs native attributes `tabindex="0"`? We ran into lint warning by using `onKeydown` vs `onKeyDown` on a VNode but `Host` didn't care about either.
 - [Matt] What to do about the build warning for mutable pick list prop?
 - [Matt] Should we have a wiki for "areas of responsibility" like the online team has?
+- [Matt] Commit messages: only use `feat,fix,etc` on merge commit? A lot of redundant info in changelog if not only on merge.
 
 # 2019-10-18 - cancelled 
 
