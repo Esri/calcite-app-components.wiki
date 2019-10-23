@@ -9,7 +9,7 @@
   - [Matt] I think we should let the PE coordinate what can/should be done by prioritizing issues and moving them if necessary. It would be good if the PE was the gatekeeper and contact person for our users.
 - [Franco] Review lint warning rules. What should be upgraded to error? Do we want to disable the rest or leave as warnings?
   - [Matt] As long as these warnings aren't making it into the code for others to clean up I'm fine with linting client side or on the CI.
-- [Matt] Should we enforce using JSX attributes `tabIndex` vs native attributes `tabindex`?
+- [Matt] Should we enforce using JSX attributes `tabIndex={0}` vs native attributes `tabindex="0"`? We ran into lint warning by using `onKeydown` vs `onKeyDown` on a VNode but `Host` didn't care about either.
 - [Matt] What to do about the build warning for mutable pick list prop?
 - [Matt] Should we have a wiki for "areas of responsibility" like the online team has?
 
