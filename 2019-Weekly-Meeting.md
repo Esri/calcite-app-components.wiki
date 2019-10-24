@@ -14,6 +14,7 @@
 - [Matt] What to do about the build warning for mutable pick list prop?
 - [Matt] Should we have a wiki for "areas of responsibility" like the online team has?
 - [Matt] Commit messages: only use `feat,fix,etc` on merge commit? A lot of redundant info in changelog if not only on merge.
+- [Franco] Cleaning up demo pages.
 
 # 2019-10-18 - cancelled 
 
