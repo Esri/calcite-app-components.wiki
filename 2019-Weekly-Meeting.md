@@ -15,7 +15,6 @@
   - [Matt] I think we should let the PE coordinate what can/should be done by prioritizing issues and moving them if necessary. It would be good if the PE was the gatekeeper and contact person for our users.
 - [Franco] Review lint warning rules. What should be upgraded to error? Do we want to disable the rest or leave as warnings?
   - [Matt] As long as these warnings aren't making it into the code for others to clean up I'm fine with linting client side or on the CI.
-- [Matt] What to do about the build warning for mutable pick list prop?
 - [Matt] Commit messages: only use `feat,fix,etc` on merge commit? A lot of redundant info in changelog if not only on merge.
 - [Alan] "toggle row" that uses calcite-switch
   - could be used for block section switch mode
