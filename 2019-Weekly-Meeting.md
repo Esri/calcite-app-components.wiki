@@ -1,26 +1,27 @@
+# 2019-11-01 🌻💀🌻 
+
+- [Matt] Should we enforce using JSX attributes `tabIndex={0}` vs native attributes `tabindex="0"`? We ran into lint warning by using `onKeydown` vs `onKeyDown` on a VNode but `Host` didn't care about either.
+- [Matt] Should we have a wiki for "areas of responsibility" like the online team has?
+
 # 2019-10-25 
+
 - [Katy] Letz talk about Dragon Dropz. Should we make a reusable Dragon Dropz component?
     - If so, how will information get passed around?
       - Maybe we could have our up and coming [Block slot](https://github.com/Esri/calcite-app-components/issues/404) be 'named' so the DD comp can look it up that way and render the DD icon appropriately. Thoughts?
 - [Harry] Retro item - pickList was broken but all tests were passing. How to prevent in the future.
   - [Matt] 🤷‍♂. Can we test the event for the item being set as a HTMLElement?
 - [Harry] Collecting feedback - should we setup preferred channels? 
-- [Matt] Anyone have the bandwidth to tackle setting up a storybook for docs? [issue](https://github.com/Esri/calcite-app-components/issues/401)
 - [Harry] On a similar vein as to what was discussed in our Retrospective, I think we should do some Triage at the start of each Milestone, and create a backlog where things get pulled into the Milestone at the start. I'm starting to get to the point where it's doubtful I'll finish every assigned issue that's in the current Milestone, so some prioritization seems like it would be beneficial.
   - [Matt] I think we should let the PE coordinate what can/should be done by prioritizing issues and moving them if necessary. It would be good if the PE was the gatekeeper and contact person for our users.
 - [Franco] Review lint warning rules. What should be upgraded to error? Do we want to disable the rest or leave as warnings?
   - [Matt] As long as these warnings aren't making it into the code for others to clean up I'm fine with linting client side or on the CI.
-- [Matt] Should we enforce using JSX attributes `tabIndex={0}` vs native attributes `tabindex="0"`? We ran into lint warning by using `onKeydown` vs `onKeyDown` on a VNode but `Host` didn't care about either.
 - [Matt] What to do about the build warning for mutable pick list prop?
-- [Matt] Should we have a wiki for "areas of responsibility" like the online team has?
 - [Matt] Commit messages: only use `feat,fix,etc` on merge commit? A lot of redundant info in changelog if not only on merge.
-- [Franco] Cleaning up demo pages.
 - [Alan] "toggle row" that uses calcite-switch
   - could be used for block section switch mode
   - a layout thing
   - using calcite-switch out of the box requires adding a class and app-level styles
   - open to solutions
-
 
 # 2019-10-18 - cancelled 
 
