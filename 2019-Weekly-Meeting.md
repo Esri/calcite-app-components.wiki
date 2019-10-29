@@ -3,6 +3,7 @@
 - [Weekly Humor](https://xkcd.com/1445/)
 - [Matt] Should we enforce using JSX attributes `tabIndex={0}` vs native attributes `tabindex="0"`? We ran into lint warning by using `onKeydown` vs `onKeyDown` on a VNode but `Host` didn't care about either.
 - [Matt] Should we have a wiki for "areas of responsibility" like the online team has?
+  - I think it's a good idea, but I'd propose a different wording, such as "subject matter expert (SME)" so not to imply this person is the _only_ person that works on a component.
 - [Franco] Review lint warning rules. What should be upgraded to error? Do we want to disable the rest or leave as warnings?
   - [Matt] As long as these warnings aren't making it into the code for others to clean up I'm fine with linting client side or on the CI.
 - [Harry] Have we already decided on using storybook? If not I'd like to propose we look into using [Bit](https://github.com/teambit/bit) for the next phase of documenting components.
