@@ -4,6 +4,7 @@
 - [Matt] Should we have a wiki for "areas of responsibility" like the online team has?
 - [Franco] Review lint warning rules. What should be upgraded to error? Do we want to disable the rest or leave as warnings?
   - [Matt] As long as these warnings aren't making it into the code for others to clean up I'm fine with linting client side or on the CI.
+- [Harry] Have we already decided on using storybook? If not I'd like to propose we look into using [Bit](https://github.com/teambit/bit) for the next phase of documenting components.
 
 # 2019-10-25
 
