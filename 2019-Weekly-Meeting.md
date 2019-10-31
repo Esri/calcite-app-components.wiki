@@ -7,6 +7,7 @@
 - [Franco] Review lint warning rules. What should be upgraded to error? Do we want to disable the rest or leave as warnings?
   - [Matt] As long as these warnings aren't making it into the code for others to clean up I'm fine with linting client side or on the CI.
 - [Harry] Have we already decided on using storybook? If not I'd like to propose we look into using [Bit](https://github.com/teambit/bit) for the next phase of documenting components.
+  - other [doc notes](https://github.com/Esri/calcite-app-components/issues/486)
 - [Harry] Did the [items from 10/18](https://github.com/Esri/calcite-app-components/wiki/2019-Weekly-Meeting/01f2a5f69957e573612f3541ec139ef65f8fcd7b) accidentally get deleted? I don't recall addressing these.
 
 # 2019-10-25
