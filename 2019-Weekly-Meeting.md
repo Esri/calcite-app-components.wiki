@@ -8,6 +8,8 @@
 - [Matt] Should we have a wiki for "areas of responsibility" like the online team has?
   - I think it's a good idea, but I'd propose a different wording, such as "subject matter expert (SME)" so not to imply this person is the _only_ person that works on a component.
   - [Franco] :+1: for SME; although will this get stale? It's possible to get a sense of the SME from git commit history.
+  - *ACTION:* Katy to own this.
+  - we're gonna use the term "Captain of Rainbows"
 
 - [Harry] Have we already decided on using storybook? If not I'd like to propose we look into using [Bit](https://github.com/teambit/bit) for the next phase of documenting components.
   - other [doc notes](https://github.com/Esri/calcite-app-components/issues/486)
