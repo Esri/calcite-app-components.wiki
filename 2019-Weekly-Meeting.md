@@ -28,7 +28,7 @@
 - [Franco] Do we want/need a `BREAKING_CHANGES.md` (similar to [Stencil's](https://github.com/ionic-team/stencil/blob/master/BREAKING_CHANGES.md))
   - Pro: provide more background on breaking changes and possible workarounds
   - Con: can't be 100% auto-generated
-  - **ACTION: ** wait until we need it
+  - **ACTION:** wait until we need it
 - [Franco] Review lint warning rules. What should be upgraded to error? Do we want to disable the rest or leave as warnings?
     I believe these are the non-fixable warnings we have enabled:
 
