@@ -45,6 +45,7 @@
 - [Franco] Standardize file naming? We have kebab-cased-file names, camelCased and PascalCase. 
   - kebab-case is prevalent and consistent w/ Ionic file naming.
   - PascalCase for functional components could be made an exception.
+  - **ACTION:** K, Bob!
 
 - [Harry] Any update on the Stencil paid support? Our issues have been pretty stagnant from a triage perspective. Some have been addressed - although for all we know they were already priorities. There a way we can escalate this?
 
