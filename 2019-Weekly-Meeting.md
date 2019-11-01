@@ -37,7 +37,9 @@
     * [deprecation](https://palantir.github.io/tslint/rules/deprecation/)
     * [no-redundant-jsdoc](https://palantir.github.io/tslint/rules/no-redundant-jsdoc/)
     * [component-member-order](https://github.com/natemoo-re/tslint-stencil/blob/master/docs/component-member-order.md)
-
+  - **ACTION:** 
+    - update build to no longer do the linting (franco)
+    - vote on Slack (fraco)
   - [Matt] As long as these warnings aren't making it into the code for others to clean up I'm fine with linting client side or on the CI.
 
 - [Franco] Standardize file naming? We have kebab-cased-file names, camelCased and PascalCase. 
