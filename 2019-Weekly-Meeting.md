@@ -30,6 +30,9 @@
 
   - [Matt] As long as these warnings aren't making it into the code for others to clean up I'm fine with linting client side or on the CI.
 
+- [Franco] Standardize file naming? We have kebab-cased-file names, camelCased and PascalCase. 
+  - kebab-case is prevalent and consistent w/ Ionic file naming.
+  - PascalCase for functional components could be made an exception.
 
 # 2019-10-25
 
