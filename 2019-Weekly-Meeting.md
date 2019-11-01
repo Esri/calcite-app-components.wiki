@@ -15,7 +15,8 @@
 - [Harry] Have we already decided on using storybook? If not I'd like to propose we look into using [Bit](https://github.com/teambit/bit) for the next phase of documenting components.
   - other [doc notes](https://github.com/Esri/calcite-app-components/issues/486)
   - [Franco] If there definite gains, I think it'd be worth exploring. Otherwise, let's stay consistent w/ `calcite-components`.
-
+  - **ACTION:**
+    - Stick with StoryBoook
 - [Harry] Did the [items from 10/18](https://github.com/Esri/calcite-app-components/wiki/2019-Weekly-Meeting/01f2a5f69957e573612f3541ec139ef65f8fcd7b) accidentally get deleted? I don't recall addressing these.
 
 - [Franco] Do we want/need a `BREAKING_CHANGES.md` (similar to [Stencil's](https://github.com/ionic-team/stencil/blob/master/BREAKING_CHANGES.md))
