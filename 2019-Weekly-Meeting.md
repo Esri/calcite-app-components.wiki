@@ -1,14 +1,35 @@
-# 2019-11-01 🌻💀🌻 
+# 2019-11-01 🌻💀🌻
 
 - [Weekly Humor](https://xkcd.com/1445/)
+
 - [Matt] Should we enforce using JSX attributes `tabIndex={0}` vs native attributes `tabindex="0"`? We ran into lint warning by using `onKeydown` vs `onKeyDown` on a VNode but `Host` didn't care about either.
+  - [Franco] This is more of a preference we'll have to define. Typing-wise, [it allows both](https://github.com/ionic-team/stencil/blob/master/src/declarations/jsx.ts#L674-L675).
+
 - [Matt] Should we have a wiki for "areas of responsibility" like the online team has?
   - I think it's a good idea, but I'd propose a different wording, such as "subject matter expert (SME)" so not to imply this person is the _only_ person that works on a component.
-- [Franco] Review lint warning rules. What should be upgraded to error? Do we want to disable the rest or leave as warnings?
-  - [Matt] As long as these warnings aren't making it into the code for others to clean up I'm fine with linting client side or on the CI.
+  - [Franco] :+1: for SME; although will this get stale? It's possible to get a sense of the SME from git commit history.
+
 - [Harry] Have we already decided on using storybook? If not I'd like to propose we look into using [Bit](https://github.com/teambit/bit) for the next phase of documenting components.
   - other [doc notes](https://github.com/Esri/calcite-app-components/issues/486)
+  - [Franco] If there definite gains, I think it'd be worth exploring. Otherwise, let's stay consistent w/ `calcite-components`.
+
 - [Harry] Did the [items from 10/18](https://github.com/Esri/calcite-app-components/wiki/2019-Weekly-Meeting/01f2a5f69957e573612f3541ec139ef65f8fcd7b) accidentally get deleted? I don't recall addressing these.
+
+- [Franco] Do we want/need a `BREAKING_CHANGES.md` (similar to [Stencil's](https://github.com/ionic-team/stencil/blob/master/BREAKING_CHANGES.md))
+  - Pro: provide more background on breaking changes and possible workarounds
+  - Con: can't be 100% auto-generated
+
+- [Franco] Review lint warning rules. What should be upgraded to error? Do we want to disable the rest or leave as warnings?
+    I believe these are the non-fixable warnings we have enabled:
+
+    * [prefer-conditional-expression](https://palantir.github.io/tslint/rules/prefer-conditional-expression/)
+    * [no-shadowed-variable](https://palantir.github.io/tslint/rules/no-shadowed-variable/)
+    * [deprecation](https://palantir.github.io/tslint/rules/deprecation/)
+    * [no-redundant-jsdoc](https://palantir.github.io/tslint/rules/no-redundant-jsdoc/)
+    * [component-member-order](https://github.com/natemoo-re/tslint-stencil/blob/master/docs/component-member-order.md)
+
+  - [Matt] As long as these warnings aren't making it into the code for others to clean up I'm fine with linting client side or on the CI.
+
 
 # 2019-10-25
 
