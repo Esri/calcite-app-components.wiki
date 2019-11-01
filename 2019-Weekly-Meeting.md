@@ -49,6 +49,10 @@
 
 - [Harry] Any update on the Stencil paid support? Our issues have been pretty stagnant from a triage perspective. Some have been addressed - although for all we know they were already priorities. There a way we can escalate this?
   - **UPDATE:** ✋ Out of our hands.
+- Required props vs options
+  - **ACTION:** 
+    - [katy] doc and make a meeting
+- Style updates coming in hot! Need a release on Monday. [alan]
 
 # 2019-10-25
 
