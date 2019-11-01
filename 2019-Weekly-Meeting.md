@@ -18,11 +18,16 @@
   - **ACTION:**
     - Stick with StoryBoook
 - [Harry] Did the [items from 10/18](https://github.com/Esri/calcite-app-components/wiki/2019-Weekly-Meeting/01f2a5f69957e573612f3541ec139ef65f8fcd7b) accidentally get deleted? I don't recall addressing these.
-
+- Avoid Stencil regressions (from 10-18)
+  - **ACTION:**
+    - Stencil update freeze a week before our release
+- Advanced demos (from 10-18)
+  - **ACTION:**
+    - Harry to do it
+    - at least include long strings in simple demos
 - [Franco] Do we want/need a `BREAKING_CHANGES.md` (similar to [Stencil's](https://github.com/ionic-team/stencil/blob/master/BREAKING_CHANGES.md))
   - Pro: provide more background on breaking changes and possible workarounds
   - Con: can't be 100% auto-generated
-
 - [Franco] Review lint warning rules. What should be upgraded to error? Do we want to disable the rest or leave as warnings?
     I believe these are the non-fixable warnings we have enabled:
 
