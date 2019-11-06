@@ -1,3 +1,8 @@
+# 2019-11-05
+
+- [Alern] Expose panel CSS vars? [392](https://github.com/Esri/calcite-app-components/issues/392)
+  - other vars we wanna expose?
+
 # 2019-11-01 🌻💀🌻
 
 - [Weekly Humor](https://xkcd.com/1445/)
