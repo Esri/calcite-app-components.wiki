@@ -2,7 +2,17 @@
 
 - [Alern] Expose panel CSS vars? [392](https://github.com/Esri/calcite-app-components/issues/392)
   - other vars we wanna expose?
+
+  **Locked down! :lock: No exposing for now. Whenever the time comes, it will be for high-level CSS vars, no individual component customization options.**
+
 - [Alain] a11y : raise the priority of any accessibility issues, e.g. [#356](https://github.com/Esri/calcite-app-components/issues/356)
+
+  **Noted; a11y is everybody's job! 💪**
+
+## Action Items
+
+- [ ] Matt will add a11y issue template
+
 
 # 2019-11-01 🌻💀🌻
 
