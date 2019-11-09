@@ -1,3 +1,7 @@
+# 2019-11-12
+
+- [Harry] https://github.com/Esri/calcite-app-components/issues/87
+
 # 2019-11-05
 
 - [Alern] Expose panel CSS vars? [392](https://github.com/Esri/calcite-app-components/issues/392)
