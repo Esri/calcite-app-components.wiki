@@ -2,7 +2,9 @@
 
 - [Harry] https://github.com/Esri/calcite-app-components/issues/87
 - [Matt] Should `Flow` have the back button remove the current panel automatically or user required to handle it by default?
-
+  - CalciteComponents has a property on modal for something like this
+  - `@Prop() beforeClose: (el: HTMLElement) => Promise<void> = () =>`
+- 
 # 2019-11-08
 
 - [Alern] Expose panel CSS vars? [392](https://github.com/Esri/calcite-app-components/issues/392)
