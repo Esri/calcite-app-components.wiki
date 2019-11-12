@@ -1,6 +1,7 @@
 # 2019-11-12
 
 - [Harry] https://github.com/Esri/calcite-app-components/issues/87
+- [Matt] Should `Flow` have the back button remove the current panel automatically or user required to handle it by default?
 
 # 2019-11-05
 
