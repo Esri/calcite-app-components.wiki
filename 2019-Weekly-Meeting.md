@@ -1,9 +1,9 @@
-# 2019-11-12
+# 2019-11-15
 
 - [Harry] https://github.com/Esri/calcite-app-components/issues/87
 - [Matt] Should `Flow` have the back button remove the current panel automatically or user required to handle it by default?
 
-# 2019-11-05
+# 2019-11-08
 
 - [Alern] Expose panel CSS vars? [392](https://github.com/Esri/calcite-app-components/issues/392)
   - other vars we wanna expose?
