@@ -1,12 +1,7 @@
-# Design patterns
-- [General App Pattens](General-app-patterns)
-- [Blocks](Blocks)
-- [ActionBar](ActionBar)
-- [FlowManager](FlowManager)
-- [ActionPad](ActionPad)
-- [FloatingPanel](FloatingPanel)
-- [Tip](Tip)
-- [TipManager](TipManager)
+## Meeting Notes
 
-# Notes
-- [2019 Weekly Meeting](2019-Weekly-Meeting)
+[[2019-Weekly-Meeting]]
+
+## General
+
+[[Stencil Bugs Tracking Progress]]
