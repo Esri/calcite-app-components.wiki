@@ -4,4 +4,4 @@
 
 ## General
 
-https://github.com/ArcGIS/calcite-app-components/wiki/Stencil-Bugs-Tracking-Progress
+[Stencil Bugs Tracking Progress](Stencil Bugs Tracking Progress)
