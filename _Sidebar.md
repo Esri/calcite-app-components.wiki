@@ -1,4 +1,4 @@
-# Quick Links
+## Quick Links
 
 - [[Home]]
 - [[Weekly Meeting|2019 Weekly Meeting]]
