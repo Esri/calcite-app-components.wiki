@@ -1,7 +1,4 @@
-## Meeting Notes
+# Sidebar
 
-[[2019-Weekly-Meeting]]
-
-## General
-
-[[Stencil Bugs Tracking Progress]]
+- [[2019-Weekly-Meeting]]
+- [[Stencil Bugs Tracking Progress]]
