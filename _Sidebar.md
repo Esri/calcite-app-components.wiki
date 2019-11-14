@@ -5,3 +5,9 @@
 - [[Areas of Responsibility]]
 - [[Component Design and Development Process]]
 - [[Stencil Bugs Tracking Progress]]
+
+## Resources
+
+- [[Accessibility]]
+- [[Stencil Tidbits]]
+- [[Handling Component Updates after initial load]]
