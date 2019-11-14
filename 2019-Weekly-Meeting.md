@@ -4,7 +4,7 @@
 - [Matt] Should `Flow` have the back button remove the current panel automatically or user required to handle it by default?
   - CalciteComponents has a property on modal for something like this
   - `@Prop() beforeClose: (el: HTMLElement) => Promise<void> = () =>`
-- [Alan/Matt] Should we get rid of the `header-content` slot in Panel?
+- [Alan/Matt] Should we get rid of the `header-content` slot in Panel? Only need leading/trailing content.BREAKING CHANGE
 
 # 2019-11-08
 
