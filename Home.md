@@ -1,4 +1,12 @@
-# Quick Links
+# About
+
+See the following documents to learn more
+
+- [Readme](https://github.com/Esri/calcite-app-components/blob/master/README.md)
+- [Contributing Information](https://github.com/Esri/calcite-app-components/blob/master/CONTRIBUTING.md)
+- [Code of Conduct](https://github.com/Esri/calcite-app-components/blob/master/CODE_OF_CONDUCT.md)
+
+## Quick Links
 
 - [[Home]]
 - [[Weekly Meeting|2019 Weekly Meeting]]
