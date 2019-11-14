@@ -1,7 +1,13 @@
-## Meeting Notes
+# Quick Links
 
-[[2019-Weekly-Meeting]]
+- [[Home]]
+- [[Weekly Meeting|2019 Weekly Meeting]]
+- [[Areas of Responsibility]]
+- [[Component Design & Dev Process|Component Design and Development Process]]
 
-## General
+## Dev Resources
 
-[[Stencil Bugs Tracking Progress]]
+- [[Accessibility]]
+- [[Stencil Tidbits]]
+- [[Handling Component Updates|Handling Component Updates after initial load]]
+- [[Stencil Bugs Tracking Progress]]
