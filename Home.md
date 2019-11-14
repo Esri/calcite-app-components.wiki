@@ -5,7 +5,7 @@
 - [[Areas of Responsibility]]
 - [[Component Design & Dev Process|Component Design and Development Process]]
 
-## Dev Resources
+## Resources
 
 - [[Accessibility]]
 - [[Stencil Tidbits]]
