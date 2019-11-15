@@ -12,6 +12,7 @@
 - ~~[Matt] Block - Disabled still allows collapsing and shows icon [demo](https://esri.github.io/calcite-app-components/demos/calcite-block.html)~~
 - [Matt] `calcite-loader` not centered in panel vertically. [demo](https://esri.github.io/calcite-app-components/demos/calcite-value-list.html)
 - {katy} Alain and I met with Arjav this morning about [reqs](https://github.com/Esri/calcite-app-components/wiki/Accessibility-Reqs)
+  - katy add snippets!
 
 # 2019-11-08
 
