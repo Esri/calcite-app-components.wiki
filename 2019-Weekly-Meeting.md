@@ -19,7 +19,7 @@
 
 ## Action Items
 
-- [ ] Matt will add a11y issue template
+- [x] Matt will add a11y issue template
 
 
 # 2019-11-01 🌻💀🌻
