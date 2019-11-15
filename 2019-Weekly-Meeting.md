@@ -7,7 +7,7 @@
 - [Alan/Matt] Should we get rid of the `header-content` slot in Panel? Only need leading/trailing content.BREAKING CHANGE
 - [JC/Matt] Stencil support
 - {katy} bug Russ found. Have to show on my computer on Safari.
-- [Matt] Block - Disabled still allows collapsing and shows icon [demo](https://esri.github.io/calcite-app-components/demos/calcite-block.html)
+- ~~[Matt] Block - Disabled still allows collapsing and shows icon [demo](https://esri.github.io/calcite-app-components/demos/calcite-block.html)~~
 - [Matt] `calcite-loader` not centered in panel vertically. [demo](https://esri.github.io/calcite-app-components/demos/calcite-value-list.html)
 
 
