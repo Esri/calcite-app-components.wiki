@@ -14,7 +14,7 @@
 - [Matt] `calcite-loader` not centered in panel vertically. [demo](https://esri.github.io/calcite-app-components/demos/calcite-value-list.html)
   - alern looking in2 dis
 - {katy} Alain and I met with Arjav this morning about [reqs](https://github.com/Esri/calcite-app-components/wiki/Accessibility-Reqs)
-  - katy add snippets!
+  - katy add snippets! this is unrelated to above point!
 
 # 2019-11-08
 
