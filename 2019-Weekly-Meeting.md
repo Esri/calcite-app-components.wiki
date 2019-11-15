@@ -6,6 +6,8 @@
   - `@Prop() beforeClose: (el: HTMLElement) => Promise<void> = () =>`
 - [Alan/Matt] Should we get rid of the `header-content` slot in Panel? Only need leading/trailing content.BREAKING CHANGE
 - [JC/Matt] Stencil support
+- {katy} bug Russ found. Have to show on my computer on Safari. 
+
 
 # 2019-11-08
 
