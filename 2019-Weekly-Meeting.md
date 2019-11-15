@@ -4,6 +4,7 @@
 - [Matt] Should `Flow` have the back button remove the current panel automatically or user required to handle it by default?
   - CalciteComponents has a property on modal for something like this
   - `@Prop() beforeClose: (el: HTMLElement) => Promise<void> = () =>`
+  - **do breaking change with bundle**
 - [Alan/Matt] Should we get rid of the `header-content` slot in Panel? Only need leading/trailing content.BREAKING CHANGE
   - we can do this later and bundle with other breaking changes
 - [JC/Matt] Stencil support
@@ -11,6 +12,7 @@
   - in arc gis components tag steven albers. 
 - ~~[Matt] Block - Disabled still allows collapsing and shows icon [demo](https://esri.github.io/calcite-app-components/demos/calcite-block.html)~~
 - [Matt] `calcite-loader` not centered in panel vertically. [demo](https://esri.github.io/calcite-app-components/demos/calcite-value-list.html)
+  - alern looking in2 dis
 - {katy} Alain and I met with Arjav this morning about [reqs](https://github.com/Esri/calcite-app-components/wiki/Accessibility-Reqs)
   - katy add snippets!
 
