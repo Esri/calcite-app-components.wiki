@@ -8,7 +8,7 @@
 - [JC/Matt] Stencil support
 - {katy} bug Russ found. Have to show on my computer on Safari.
 - [Matt] Block - Disabled still allows collapsing and shows icon [demo](https://esri.github.io/calcite-app-components/demos/calcite-block.html)
-- [Matt] 'calcite-loader' not centered in panel vertically. [demo](https://esri.github.io/calcite-app-components/demos/calcite-value-list.html)
+- [Matt] `calcite-loader` not centered in panel vertically. [demo](https://esri.github.io/calcite-app-components/demos/calcite-value-list.html)
 
 
 # 2019-11-08
