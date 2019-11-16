@@ -5,8 +5,8 @@
   - CalciteComponents has a property on modal for something like this
   - `@Prop() beforeClose: (el: HTMLElement) => Promise<void> = () =>`
   - **do breaking change with bundle**
-- [Alan/Matt] Should we get rid of the `header-content` slot in Panel? Only need leading/trailing content.BREAKING CHANGE
-  - we can do this later and bundle with other breaking changes
+- ~~[Alan/Matt] Should we get rid of the `header-content` slot in Panel? Only need leading/trailing content.BREAKING CHANGE~~
+  - No change.
 - [JC/Matt] Stencil support
 - {katy} bug Russ found. Have to show on my computer on Safari.
   - in arc gis components tag steven albers. 
