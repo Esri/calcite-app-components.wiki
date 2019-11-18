@@ -1,3 +1,7 @@
+# 2019-11-22
+
+- [Alan] Started adding to aria roles doc
+
 # 2019-11-15
 
 - ~[Harry] https://github.com/Esri/calcite-app-components/issues/87~
