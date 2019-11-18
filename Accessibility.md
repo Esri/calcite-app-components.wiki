@@ -7,17 +7,25 @@
 
 ## Component Info
 
-|Component|ARIA Roles|
-|---|---|
-|[calcite-action](/src/components/calcite-action/readme.md)||
-|[calcite-action-bar](/src/components/calcite-action-bar/readme.md)||
-|[calcite-action-pad](/src/components/calcite-action-pad/readme.md)||
-|[calcite-block](/src/components/calcite-block/readme.md)||
-|[calcite-flow](/src/components/calcite-flow/readme.md)||
-|[calcite-panel](/src/components/calcite-panel/readme.md)||
-|[calcite-shell](/src/components/calcite-shell/readme.md)||
-|[calcite-shell-panel](/src/components/calcite-shell-panel/readme.md)||
-|[calcite-pick-list](/src/components/calcite-pick-list/readme.md)||
-|[calcite-tip](/src/components/calcite-tip/readme.md)||
-|[calcite-tip-manager](/src/components/calcite-tip-manager/readme.md)||
-|[calcite-value-list](/src/components/calcite-value-list/readme.md)||
+| component | aria role | notes |
+|---------------|----|----|
+| [calcite-action](/src/components/calcite-action/readme.md) | [command](https://www.digitala11y.com/command-role/) or button | when in ActionBar, [menuitem](https://www.digitala11y.com/menuitem-role/)
+| [calcite-action-bar](/src/components/calcite-action-bar/readme.md) | [menu](https://www.digitala11y.com/menu-role/) |
+| calcite-action-group | article, or [composite](https://www.digitala11y.com/composite-role/) |
+| [calcite-action-pad](/src/components/calcite-action-pad/readme.md) |  article, or [composite](https://www.digitala11y.com/composite-role/) |
+| [calcite-block](/src/components/calcite-block/readme.md) | article or [composite](https://www.digitala11y.com/composite-role/) |
+| calcite-block-section | article |
+| Filter | input  |
+| [calcite-flow](/src/components/calcite-flow/readme.md) | |
+| calcite-flow-item | |
+| [calcite-panel](/src/components/calcite-panel/readme.md) | [landmark](https://www.digitala11y.com/landmark-role/) |
+| [calcite-pick-list](/src/components/calcite-pick-list/readme.md) | [search](https://www.digitala11y.com/search-role/) when includes Filter |
+| calcite-pick-list-group | |
+| calcite-pick-list-item | |
+| [calcite-shell](/src/components/calcite-shell/readme.md) | [application](https://www.digitala11y.com/application-role/) |
+| [calcite-shell-panel](/src/components/calcite-shell-panel/readme.md) | [landmark](https://www.digitala11y.com/landmark-role/) |
+| [calcite-tip](/src/components/calcite-tip/readme.md) | article |
+| calcite-tip-group | [list](https://www.digitala11y.com/list-role/), [group](https://www.digitala11y.com/group-role/) |
+| [calcite-tip-manager](/src/components/calcite-tip-manager/readme.md) | [list](https://www.digitala11y.com/list-role/) |
+| [calcite-value-list](/src/components/calcite-value-list/readme.md) | |
+| calcite-value-list-item | |
