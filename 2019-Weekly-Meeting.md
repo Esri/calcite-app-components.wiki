@@ -1,6 +1,11 @@
 # 2019-11-22
 
 - [Alan] Started adding to aria roles doc
+  - [Matt] Are you sure about these roles?
+    - Shouldn't TipManager be [group](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/ARIA_Techniques/Using_the_group_role) role?
+    - Should ActionBar be [toolbar](https://www.digitala11y.com/toolbar-role/) role?
+    - Should Panel be [tabpanel](http://accessibility.athena-ict.com/aria/examples/tabpanel2.shtml) role?
+    - My point is that these roles need to be verified.
 - [Matt] CalcitePanel heading slots [PR](https://github.com/Esri/calcite-app-components/pull/583)
 - [Franco] Style linting is on like Donkey Kong. Need feedback (Slack channel) on which [additional](https://stylelint.io/user-guide/rules#limit-language-features) [ones](https://stylelint.io/user-guide/rules#stylistic-issues) to enable (there are several autofixable ones). 
 - [Matt] Card updates?
