@@ -42,7 +42,7 @@ Document and define some formalized processes for the design and development pro
   - **Meeting Organizer:** [PE]
   - **Goal:**
     - Ensure dev has enough info to finish (or at least begin with understood follow up) assigned issues
-    - Designer gets feedback
+    - Designer gets feedback on designs _and accessibility features_
     - Ensure developer has enough info for creating the initial API draft
       - interface
       - defaults
