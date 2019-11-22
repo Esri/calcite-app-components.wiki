@@ -1,4 +1,7 @@
-This is a two step process. 1. building accessible components (<-- that's us!) 2. considering the accessibility of the component when used in an app. We own step one and act as consultants for step two.
+This is a two step process. 
+1. building accessible components (<-- that's us!) 
+2. considering the accessibility of the component when used in an app. 
+We own step one and act as consultants for step two [for Adelheid and Kevin for MVB].
 
 [Our Testing Process](https://arcgis.github.io/interactive-design/a11y/#/Accessibility-testing-process) <br>
 [Top Five Accessibility Requirements](https://arcgis.github.io/interactive-design/a11y/#/Accessibility-top-requirements)
