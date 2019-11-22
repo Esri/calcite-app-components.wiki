@@ -7,7 +7,8 @@
     - Should Panel be [tabpanel](http://accessibility.athena-ict.com/aria/examples/tabpanel2.shtml) role?
     - My point is that these roles need to be verified 😄 
 - [Matt] CalcitePanel heading slots [PR](https://github.com/Esri/calcite-app-components/pull/583)
-- [Franco] Style linting is on like Donkey Kong. Need feedback (Slack channel) on which [additional](https://stylelint.io/user-guide/rules#limit-language-features) [ones](https://stylelint.io/user-guide/rules#stylistic-issues) to enable (there are several autofixable ones). 
+- [Franco] Style linting is on like Donkey Kong. Need feedback (Slack channel) on which [additional](https://stylelint.io/user-guide/rules#limit-language-features) [ones](https://stylelint.io/user-guide/rules#stylistic-issues) to enable (there are several autofixable ones).
+  - [Harry] unit-case: lower; property-case: lower; declaration-block-semicolon-newline-after: "always-multi-line"; declaration-colon-space-after: "always"
 - [Matt] Card updates?
 - [Matt] Scrim: should it become a component? Or can we share these classes in another npm project?
 - [Matt] CalciteIcon: ^ ditto
