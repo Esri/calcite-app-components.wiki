@@ -1,7 +1,7 @@
 This is a two step process. 1. building accessible components (<-- that's us!) 2. considering the accessibility of the component when used in an app. We own step one and act as consultants for step two.
 
-[Our Testing Process](https://arcgis.github.io/interactive-design/a11y/#/Accessibility-testing-process)
-[Top Five Accessibility Requirements](https://arcgis.github.io/interactive-design/a11y/#/Accessibility-top-requirements)
+- [Our Testing Process](https://arcgis.github.io/interactive-design/a11y/#/Accessibility-testing-process)
+- [Top Five Accessibility Requirements](https://arcgis.github.io/interactive-design/a11y/#/Accessibility-top-requirements)
 
 ## Aria Cheat Sheets
 
