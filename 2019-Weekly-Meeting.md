@@ -13,6 +13,12 @@
 - [Matt] Scrim: should it become a component? Or can we share these classes in another npm project?
 - [Matt] CalciteIcon: ^ ditto
 
+## Action Items
+
+- [ ] Franco will enable suggested rules and will wait for more feedback.
+- [ ] Katy will componetize Scrim on `calcite-components`
+- [ ] Franco will work on making a calcite icon component (`calcite-components`) 
+
 # 2019-11-15
 
 - ~[Harry] https://github.com/Esri/calcite-app-components/issues/87~
