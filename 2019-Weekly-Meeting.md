@@ -1,6 +1,7 @@
 # 2019-11-22
 
 - [Alan] Started adding to aria roles doc
+- [Matt] CalcitePanel heading slots [PR](https://github.com/Esri/calcite-app-components/pull/583)
 
 # 2019-11-15
 
