@@ -4,6 +4,7 @@ This is a two step process.
 
 We own step one and act as consultants for step two [for Adelheid and Kevin for MVB].
 
+### Helpful guidelines that Tao left with us:
 [Our Testing Process](https://arcgis.github.io/interactive-design/a11y/#/Accessibility-testing-process) <br>
 [Top Five Accessibility Requirements](https://arcgis.github.io/interactive-design/a11y/#/Accessibility-top-requirements)
 
