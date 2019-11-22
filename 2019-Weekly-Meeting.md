@@ -2,6 +2,7 @@
 
 - [Alan] Started adding to aria roles doc
 - [Matt] CalcitePanel heading slots [PR](https://github.com/Esri/calcite-app-components/pull/583)
+- [Franco] Style linting is on like Donkey Kong. Need feedback (Slack channel) on which [additional](https://stylelint.io/user-guide/rules#limit-language-features) [ones](https://stylelint.io/user-guide/rules#stylistic-issues) to enable (there are several autofixable ones). 
 
 # 2019-11-15
 
