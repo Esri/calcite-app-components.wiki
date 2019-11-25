@@ -1,3 +1,7 @@
+# 2019-12-6
+
+# 2019-11-29 🦃- no meeting 
+
 # 2019-11-22
 
 - [Alan] Started adding to aria roles doc
