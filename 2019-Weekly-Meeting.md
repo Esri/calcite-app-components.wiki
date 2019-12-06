@@ -4,6 +4,10 @@
 - Detached ([591](https://github.com/Esri/calcite-app-components/pull/591))
   - This wouldn't be a breaking change for implementation, but the CSS changes, e.g. height vs stretch, might break stuff.
 - [Matt] I have a [pull request](https://github.com/Esri/calcite-app-components/pull/608) that will trigger V5 due to breaking changes. Please review.
+- [Matt] Created Stencil support issues for the following:
+  - [Stencil: Script files not loading in Safari due to crossorigin attribute](https://ionic.zendesk.com/hc/en-us/requests/27257)
+  - [Stencil: Allow defining ShadowDOM properties](https://ionic.zendesk.com/hc/en-us/requests/27259)
+  - [Stencil.js custom elements polyfill enhancement for edge issues](https://ionic.zendesk.com/hc/en-us/requests/27237)
 
 # 2019-11-29 🦃 - no meeting 
 
