@@ -10,6 +10,7 @@
   - [Stencil.js custom elements polyfill enhancement for edge issues](https://ionic.zendesk.com/hc/en-us/requests/27237)
 - Status on Scrim/Card/Icon?
 - [Matt] toggles everywhere? https://esri.github.io/calcite-app-components/. Also can we get it to support IE11?
+- [Franco] Including style commits to CHANGELOG? 
 
 # 2019-11-29 🦃 - no meeting 
 
