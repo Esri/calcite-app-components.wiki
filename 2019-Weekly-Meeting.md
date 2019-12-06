@@ -3,6 +3,7 @@
   - I think we should consider allowing the shell to only have one panel.  Does anyone have any other components that they can think of that is map viewer specific that could be used differently by other app developers?
 - Detached ([591](https://github.com/Esri/calcite-app-components/pull/591))
   - This wouldn't be a breaking change for implementation, but the CSS changes, e.g. height vs stretch, might break stuff.
+-[Matt] I have a [pull request](https://github.com/Esri/calcite-app-components/pull/608) that will trigger V5 due to breaking changes. Please review.
 
 # 2019-11-29 🦃 - no meeting 
 
