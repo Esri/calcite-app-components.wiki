@@ -8,7 +8,7 @@
   - [Stencil: Script files not loading in Safari due to crossorigin attribute](https://ionic.zendesk.com/hc/en-us/requests/27257)
   - [Stencil: Allow defining ShadowDOM properties](https://ionic.zendesk.com/hc/en-us/requests/27259)
   - [Stencil.js custom elements polyfill enhancement for edge issues](https://ionic.zendesk.com/hc/en-us/requests/27237)
-- Status on Scrim/Card?
+- Status on Scrim/Card/Icon?
 
 # 2019-11-29 🦃 - no meeting 
 
