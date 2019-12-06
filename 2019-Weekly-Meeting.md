@@ -16,6 +16,7 @@
 - [Matt] toggles everywhere? https://esri.github.io/calcite-app-components/. Also can we get it to support IE11?
   - investigate shell panel loading/disabled
 - [Franco] Including style commits to CHANGELOG? 
+  - stick with fix, feat, doc
 
 # 2019-11-29 🦃 - no meeting 
 
