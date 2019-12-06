@@ -10,6 +10,7 @@
   - [Stencil: Script files not loading in Safari due to crossorigin attribute](https://ionic.zendesk.com/hc/en-us/requests/27257)
   - [Stencil: Allow defining ShadowDOM properties](https://ionic.zendesk.com/hc/en-us/requests/27259)
   - [Stencil.js custom elements polyfill enhancement for edge issues](https://ionic.zendesk.com/hc/en-us/requests/27237)
+  - Harry to clean up and sync with Matt
 - Status on Scrim/Card/Icon?
 - [Matt] toggles everywhere? https://esri.github.io/calcite-app-components/. Also can we get it to support IE11?
 - [Franco] Including style commits to CHANGELOG? 
