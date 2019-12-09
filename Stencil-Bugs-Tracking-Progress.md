@@ -17,13 +17,10 @@ This page tracks the progress on bug issues this team has opened against Ionic's
 | Toggling Attributes doesn't work in Edge | https://github.com/ionic-team/stencil/issues/1791 | Wrapping components sometimes exercise control over their shadowdom or slotted nodes by modifying attributes. The most common case is hide/show via the hidden attribute. This behavior is broken in Edge | Open
 | Unit Tests fail with imported Depdendencies | https://github.com/ionic-team/stencil/issues/1669 | If a component .tsx file imports a dependency from node_modules, the unit test fails during pre-compilation. | Open
 | Overriding default state in the constructor fails | https://github.com/ionic-team/stencil/issues/1664 | If an @State() prop is defined with a default value, any attempt to overwrite that property via assignment operator in the constructor function does not change the value. | Open
-| page.setContent didn't respect second argument | https://github.com/ionic-team/stencil/issues/1633 | Stencil custom e2e API different than Puppeteer API | Fixed - retest
 | Headed mode erroring | https://github.com/ionic-team/stencil/issues/1621 | Fixed - retest
-| auto-docs don't parse variables | https://github.com/ionic-team/stencil/issues/1709 | Default values point to a variable and not to the value | Closed - marked as by design
 | getProperty('children') not working in E2E tests | https://github.com/ionic-team/stencil/issues/1734 | element.children should contain an elements light dom but is empty/null | Open
 | `KeyboardEvent#key` not normalized in IE & Edge (<76) | https://github.com/ionic-team/stencil/issues/1752 | Some key values are different in these browsers (see https://github.com/shvaikalesh/shim-keyboard-event-key) | Open
 | No helpers for testing functional components | https://github.com/ionic-team/stencil/issues/1600 |  | Open
-| Duplicate TS helpers are generated in bundles | https://github.com/ionic-team/stencil/issues/253 |  | Open
 | Custom d.ts files are not included in build | https://github.com/ionic-team/stencil/issues/1797 |  | Open
 | Edge is finicky about combined selectors when it does not support one of them. | https://github.com/ionic-team/stencil/issues/1801 | thinking maybe it has to do with this: https://medium.com/@jonathanabrams/be-wary-of-the-css-comma-selector-and-pseudo-classes-688c02320e7f | Open
 | Edge sibling slots rendering issues | https://github.com/ionic-team/stencil/issues/1811 | Default slot with fallback content not rendered if sibling named slot has content | Open
@@ -35,3 +32,6 @@ This page tracks the progress on bug issues this team has opened against Ionic's
 | --- | ----------- | ---- | --- |
 | Interpolated values in siblings affecting render updates | https://github.com/ionic-team/stencil/issues/1917 | There is a weird case where siblings with interpolated values will not update the DOM properly | Fixed |
 | Jest Setup Script causing test errors. | https://github.com/ionic-team/stencil/issues/1634 | setupTestFrameworkScriptFile, setupFilesAfterEnv | Jest updated - Retest 
+| page.setContent didn't respect second argument | https://github.com/ionic-team/stencil/issues/1633 | Stencil custom e2e API different than Puppeteer API | Fixed - retest
+| auto-docs don't parse variables | https://github.com/ionic-team/stencil/issues/1709 | Default values point to a variable and not to the value | Closed - marked as by design
+| Duplicate TS helpers are generated in bundles | https://github.com/ionic-team/stencil/issues/253 |  | Open
