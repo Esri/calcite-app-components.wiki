@@ -3,9 +3,9 @@ This page tracks the progress on bug issues this team has opened against Ionic's
 
 ### Major
 
-| Summary | Github Issue | Support Issue | Description | Status
+| Summary | Github Issue | ZenDesk Issue | Description | Status
 | --- | ----------- | ----------- | ---- | --- |
-| Edge WC Polyfill not working | [GitHub](https://github.com/ionic-team/stencil/issues/1686) | [Stencil](https://ionic.zendesk.com/hc/en-us/requests/27237) | In Edge, updates to the light dom via JS doesn't properly trigger a new flattened dom rendering. | Open
+| Edge WC Polyfill not working | [#1686](https://github.com/ionic-team/stencil/issues/1686) | [#27237](https://ionic.zendesk.com/hc/en-us/requests/27237) | In Edge, updates to the light dom via JS doesn't properly trigger a new flattened dom rendering. | Open
 
 
 ### Minor
