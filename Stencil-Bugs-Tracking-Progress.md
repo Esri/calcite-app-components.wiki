@@ -26,7 +26,7 @@ This page tracks the progress on bug issues this team has opened against Ionic's
 | Edge sibling slots rendering issues | https://github.com/ionic-team/stencil/issues/1811 | Default slot with fallback content not rendered if sibling named slot has content | Open
 | Imported partials without underscore don't get picked up after compilation | https://github.com/ionic-team/stencil-sass/issues/8 | This only affects dev workflow; has workaround (see https://github.com/Esri/calcite-app-components/issues/191) | Open
 
-## Resolved
+### Resolved
 
 | Summary | Link | Description | Status
 | --- | ----------- | ---- | --- |
