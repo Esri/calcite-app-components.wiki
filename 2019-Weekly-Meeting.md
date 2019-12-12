@@ -1,6 +1,7 @@
 # 2019-12-13
 - Harry - Beta components. Thoughts are we could try out a version of a generic sortable list but mark it as beta so we only need to get it working for 1 or 2 known use-cases, which may change in the future. 
 - [Franco] Storytime!
+- IE11 - the research so far.
 
 # 2019-12-6
 - Katy - Let's talk about our app components outside of map viewer, as we want to eventually announce them publicly. Kelly's issue: https://github.com/Esri/calcite-app-components/issues/595
