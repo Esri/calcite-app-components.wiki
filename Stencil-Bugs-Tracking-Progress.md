@@ -8,6 +8,7 @@ This page tracks the progress on bug issues this team has opened against Ionic's
 | Edge WC Polyfill not working | [#1686](https://github.com/ionic-team/stencil/issues/1686) | [#27237](https://ionic.zendesk.com/hc/en-us/requests/27237) | In Edge, updates to the light dom via JS doesn't properly trigger a new flattened dom rendering. | Open
 | Allow defining ShadowDOM properties | [#1623](https://github.com/ionic-team/stencil/issues/1623) [#1008](https://github.com/ionic-team/stencil/issues/1008) | [#27259](https://ionic.zendesk.com/hc/en-us/requests/27259) | We need the ability to set `delegatesFocus` on the shadow dom of our components. | Open
 | Safari crossorigin attribute | [#1140](https://github.com/ionic-team/stencil/issues/1140) | [#27257](https://ionic.zendesk.com/hc/en-us/requests/27257) | Stencil: Script files not loading in Safari due to crossorigin attribute. | Open
+| IE11 - Error when using CSS Variable | [#2076](https://github.com/ionic-team/stencil/issues/2076) | [#27396](https://ionic.zendesk.com/hc/en-us/requests/27396) | Error when using CSS Variable inside the :host pseudo-selector. | Open
 
 
 ### Minor
