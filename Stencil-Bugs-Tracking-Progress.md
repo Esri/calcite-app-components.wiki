@@ -31,8 +31,8 @@ This page tracks the progress on bug issues this team has opened against Ionic's
 | Summary | Github Issue | ZenDesk Issue | Description | Status
 | --- | ----------- | ----------- | ---- | --- |
 | Interpolated values in siblings affecting render updates | https://github.com/ionic-team/stencil/issues/1917 | | There is a weird case where siblings with interpolated values will not update the DOM properly | Fixed |
-| Jest Setup Script causing test errors. | https://github.com/ionic-team/stencil/issues/1634| | setupTestFrameworkScriptFile, setupFilesAfterEnv | Jest updated - Retest 
-| page.setContent didn't respect second argument | https://github.com/ionic-team/stencil/issues/1633| | Stencil custom e2e API different than Puppeteer API | Fixed - retest
-| auto-docs don't parse variables | https://github.com/ionic-team/stencil/issues/1709| | Default values point to a variable and not to the value | Closed - marked as by design
-| Duplicate TS helpers are generated in bundles | https://github.com/ionic-team/stencil/issues/253| |  | Open
+| Jest Setup Script causing test errors. | https://github.com/ionic-team/stencil/issues/1634 | | setupTestFrameworkScriptFile, setupFilesAfterEnv | Jest updated - Retest 
+| page.setContent didn't respect second argument | https://github.com/ionic-team/stencil/issues/1633 | | Stencil custom e2e API different than Puppeteer API | Fixed - retest
+| auto-docs don't parse variables | https://github.com/ionic-team/stencil/issues/1709 | | Default values point to a variable and not to the value | Closed - marked as by design
+| Duplicate TS helpers are generated in bundles | https://github.com/ionic-team/stencil/issues/253 | |  | Open
 | Allow defining ShadowDOM properties | [#1623](https://github.com/ionic-team/stencil/issues/1623) [#1008](https://github.com/ionic-team/stencil/issues/1008) | [#27259](https://ionic.zendesk.com/hc/en-us/requests/27259) | We need the ability to set `delegatesFocus` on the shadow dom of our components. | Wont fix until more support
