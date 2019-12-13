@@ -1,9 +1,11 @@
 # 2019-12-13
 - Harry - Beta components. Thoughts are we could try out a version of a generic sortable list but mark it as beta so we only need to get it working for 1 or 2 known use-cases, which may change in the future. 
-- [Franco] Storytime!
 - IE11 - the research so far.
 - [Matt] Focusing a component. [Sample](https://github.com/kensodemann/test-stencil-app/blob/master/src/components/app-my-button/app-my-button.tsx)
 - [Matt] Should `calcite-flow-item` slots accept `calcite-action`, `calcite-button`, both?
+- [Franco] PSA: [all things TSified™!](https://github.com/Esri/calcite-app-components/pull/649)
+- [Franco] Future breaking change: [disabled block behavior](https://github.com/Esri/calcite-app-components/pull/652) (https://xkcd.com/1172/)
+- [Franco] [Storytime!](https://github.com/Esri/calcite-app-components/pull/631)
 
 # 2019-12-6
 - Katy - Let's talk about our app components outside of map viewer, as we want to eventually announce them publicly. Kelly's issue: https://github.com/Esri/calcite-app-components/issues/595
