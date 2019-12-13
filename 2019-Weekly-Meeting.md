@@ -3,7 +3,7 @@
 - [Franco] Storytime!
 - IE11 - the research so far.
 - [Matt] Focusing a component. [Sample](https://github.com/kensodemann/test-stencil-app/blob/master/src/components/app-my-button/app-my-button.tsx)
-- [Matt] Should flow-item slots accept calcite-action, calcite-button, both?
+- [Matt] Should `calcite-flow-item` slots accept `calcite-action`, `calcite-button`, both?
 
 # 2019-12-6
 - Katy - Let's talk about our app components outside of map viewer, as we want to eventually announce them publicly. Kelly's issue: https://github.com/Esri/calcite-app-components/issues/595
