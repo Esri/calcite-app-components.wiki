@@ -3,7 +3,7 @@ This page tracks the progress on bug issues this team has opened against Ionic's
 
 ### Major
 
-| Summary | Github Issue | ZenDesk Issue | Description | Status
+| Summary | Github | ZenDesk | Description | Status
 | --- | ----------- | ----------- | ---- | --- |
 | Edge WC Polyfill not working | [#1686](https://github.com/ionic-team/stencil/issues/1686) | [#27237](https://ionic.zendesk.com/hc/en-us/requests/27237) | In Edge, updates to the light dom via JS doesn't properly trigger a new flattened dom rendering. | Open
 | Safari crossorigin attribute | [#1140](https://github.com/ionic-team/stencil/issues/1140) | [#27257](https://ionic.zendesk.com/hc/en-us/requests/27257) | Stencil: Script files not loading in Safari due to crossorigin attribute. | Open
@@ -12,7 +12,7 @@ This page tracks the progress on bug issues this team has opened against Ionic's
 
 ### Minor
 
-| Summary | Github Issue | ZenDesk Issue | Description | Status
+| Summary | Github | ZenDesk | Description | Status
 | --- | ----------- | ----------- | ---- | --- |
 | Toggling Attributes doesn't work in Edge | [issue](https://github.com/ionic-team/stencil/issues/1791) | | Wrapping components sometimes exercise control over their shadowdom or slotted nodes by modifying attributes. The most common case is hide/show via the hidden attribute. This behavior is broken in Edge | Open
 | Unit Tests fail with imported Depdendencies | [issue](https://github.com/ionic-team/stencil/issues/1669) | | If a component .tsx file imports a dependency from node_modules, the unit test fails during pre-compilation. | Open
@@ -28,7 +28,7 @@ This page tracks the progress on bug issues this team has opened against Ionic's
 
 ### Resolved
 
-| Summary | Github Issue | ZenDesk Issue | Description | Status
+| Summary | Github | ZenDesk | Description | Status
 | --- | ----------- | ----------- | ---- | --- |
 | Interpolated values in siblings affecting render updates | [issue](https://github.com/ionic-team/stencil/issues/1917) | | There is a weird case where siblings with interpolated values will not update the DOM properly | Fixed |
 | Jest Setup Script causing test errors. | [issue](https://github.com/ionic-team/stencil/issues/1634) | | setupTestFrameworkScriptFile, setupFilesAfterEnv | Jest updated - Retest 
