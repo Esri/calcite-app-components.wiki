@@ -8,6 +8,7 @@
 - [Franco] PSA: [all things TSified™!](https://github.com/Esri/calcite-app-components/pull/649)
 - [Franco] Future breaking change: [disabled block behavior](https://github.com/Esri/calcite-app-components/pull/652) (https://xkcd.com/1172/)
 - [Franco] [Storytime!](https://github.com/Esri/calcite-app-components/pull/631)
+- [Matt] Where should `back()` live on `flow/flow-item`? https://github.com/Esri/calcite-app-components/pull/608#discussion_r357859040
 
 # 2019-12-6
 - Katy - Let's talk about our app components outside of map viewer, as we want to eventually announce them publicly. Kelly's issue: https://github.com/Esri/calcite-app-components/issues/595
