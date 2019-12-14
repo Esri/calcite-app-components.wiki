@@ -1,16 +1,34 @@
 # 2019-12-13
-- Harry - Beta components. Thoughts are we could try out a version of a generic sortable list but mark it as beta so we only need to get it working for 1 or 2 known use-cases, which may change in the future. 
+- Harry - Beta components. Thoughts are we could try out a version of a generic sortable list but mark it as beta so we only need to get it working for 1 or 2 known use-cases, which may change in the future.
+
+  **:+1: as long as wording is clear on limitatins (e.g., only works w/ block and value-list)**
+
 - IE11 - the research so far.
   - [github issue #2076](https://github.com/ionic-team/stencil/issues/2076)
+
+  **blocker for IE11 support; need to sync w/ stakeholders about cost of supporting IE11**
+
 - [Matt] Focusing a component. [Sample](https://github.com/kensodemann/test-stencil-app/blob/master/src/components/app-my-button/app-my-button.tsx)
   - Stencil won't add `delegatesFocus` support until more browsers work with it.
+
+  **use the linked workaround 👆 for handling focus**
+
 - [Matt] Should `calcite-flow-item` slots accept `calcite-action`, `calcite-button`, both?
+
+  **Matt will follow up on why action is not being used**
+
 - [Franco] PSA: [all things TSified™!](https://github.com/Esri/calcite-app-components/pull/649)
+
 - [Franco] Future breaking change: [disabled block behavior](https://github.com/Esri/calcite-app-components/pull/652) (https://xkcd.com/1172/)
+
 - [Franco] [Storytime!](https://github.com/Esri/calcite-app-components/pull/631)
+
 - [Matt] Where should `back()` live on `flow/flow-item`? https://github.com/Esri/calcite-app-components/pull/608#discussion_r357859040
 
+  **`back` on parent; `beforeBack` stays on item**
+
 # 2019-12-6
+
 - Katy - Let's talk about our app components outside of map viewer, as we want to eventually announce them publicly. Kelly's issue: https://github.com/Esri/calcite-app-components/issues/595
   - I think we should consider allowing the shell to only have one panel.  Does anyone have any other components that they can think of that is map viewer specific that could be used differently by other app developers?
   - *get on storybook and snippets*
