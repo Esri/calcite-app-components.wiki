@@ -1,6 +1,14 @@
 # 2019-12-20
 - (Alan) Is ActionPad a version of ActionBar?
   - related issue [656](https://github.com/Esri/calcite-app-components/issues/656)
+- Harry - action a11y. It's currently possible to omit text and label, and it's especially easy to overlook if using an icon. This would cause the aria-label to be null. Discuss options.
+* Remove `label` attribute and make `text` required. Main downside is `title` attribute can't be more descriptive than action label.
+* Keep `label` for override, but make `text` required. Dev experience takes a hit since a label prop on an action icon would yield a valid experience, but TS would complain about missing `text`.
+* Remove label and provide a generic fallback for `text`. Downside: the spirit of the rule could easily be broken if generic text is insufficient.
+* Keep or remove label. Add a console.warn if a string is not provided, allowing the dev to choose which to use. But downside here is it could technically still be ignored.
+* Could combine the above 2 for a potentially "poor fallback" with a warning.
+
+
 
 # 2019-12-13
 - Harry - Beta components. Thoughts are we could try out a version of a generic sortable list but mark it as beta so we only need to get it working for 1 or 2 known use-cases, which may change in the future.
