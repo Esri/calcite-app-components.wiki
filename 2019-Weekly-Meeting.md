@@ -1,4 +1,5 @@
 # 2019-12-20
+- (Alan) detached PR: when should we do it?
 - (Alan) Is ActionPad a version of ActionBar?
   - related issue [656](https://github.com/Esri/calcite-app-components/issues/656)
 - Harry - action a11y. It's currently possible to omit text and label, and it's especially easy to overlook if using an icon. This would cause the aria-label to be null. Discuss options.
