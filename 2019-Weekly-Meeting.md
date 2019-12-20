@@ -14,6 +14,8 @@
 ### Action items:
 - [ ] Alan do PR!!!!!!!!!!!!!!!!!!!!
 - Keep action pad and bar separate
+- [ ] Alan talk to Mitch about accessibility/aria label stuff
+- Harry make text required. 
 
 
 
