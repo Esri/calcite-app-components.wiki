@@ -8,6 +8,7 @@
   * Remove `label` and provide a generic fallback for `text`. Downside: the spirit of the rule could easily be broken if generic text is insufficient.
   * Keep or remove `label`. Add a `console.warn` if a string is not provided, allowing the dev to choose which to use. But downside here is it could technically still be ignored.
   * Could combine the above 2 for a potentially "poor fallback" with a warning.
+- Katy - We have failing tests on `master`. Should we set up Travis to check for this?
 
 
 
