@@ -7,6 +7,9 @@
   - Can we add prop for `dismissed`? So a dev can reopen a tip?
   - Can we remove props for image link and image alt text? Seems like a slot would be better for this. Then a user could supply a link on the image or add more attributes to the image.
 
+- [Kumar] Value-list requirement.
+ - UX for series editing in charts requires to place secondary action before the label and after the drag and drop image. 
+ - is this allowed as value list design? 
 
 # 2019-12-27
 
