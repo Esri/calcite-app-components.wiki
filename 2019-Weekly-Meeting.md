@@ -2,8 +2,8 @@
 
 - [Matt] Pick list consistency [questions](https://github.com/Esri/calcite-app-components/pull/700#pullrequestreview-336625806)
 - [Matt] Tip Questions
-  - Should we remove the localStorage from the tip? Kevin has been storing local storage on the app side for things like actionBar expanded state. Maybe we shouldn't do this storage on components?
-  - It's weird that tip has an info slot for the content of a tip, but no default slot. Can we just remove the info slot in favor of default slot?
+  - Should we remove the localStorage functionality from the tip? Kevin has been storing local storage on the app side for things like actionBar expanded state. Maybe we shouldn't do this storage on components?
+  - Tip has an `info` slot for the content of a tip, but no default slot. Can we just remove the `info` slot in favor of default slot?
   - Can we add prop for `dismissed`? So a dev can reopen a tip?
   - Can we remove props for the `image link` and `image alt text` in favor of an image slot? Seems like a slot would be better for this. Then a user could supply a link on the image or add more attributes to the image.
 
