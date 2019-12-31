@@ -1,5 +1,3 @@
-Component checklist
-
 - [ ] Component follows boilerplate structure
   - Interfaces are in `interfaces.ts`
   - Slots documented at top of file
