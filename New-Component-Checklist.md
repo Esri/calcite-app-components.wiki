@@ -7,6 +7,14 @@
   - Events start with `calcite**COMPONENT**`
   - Props without values are marked as required or optional. (`?` or `!`)
   - Name of Props, Methods, Events are consistent with other components.
+  - Internal events are not propagated
+- [ ] Rendering consistency
+  - JSX nodes are semantic and aria roles are present if necessary
+  - `classnames` utility used for multiple classes
+  - `setFocus` method is present if component needs to be focused.
+  - RTL support is present if necessary
+  - Keyboard events are `preventDefault()` as necessary.
+  - `MutationObserver` is used accordingly to re-render.
 - [ ] Resources file with CSS, ICONS and SLOTS constants
 - [ ] Readme.md with description of component
 - [ ] Stories with knobs
