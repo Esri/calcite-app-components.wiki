@@ -6,8 +6,9 @@
 - [Matt] Tip Questions
   - Should we remove the localStorage functionality from the tip? Kevin has been storing local storage on the app side for things like actionBar expanded state. Maybe we shouldn't do this storage on components? Seems like data storage should be up to the app.
   - Tip has an `info` slot for the content of a tip, but no default slot. Can we just remove the `info` slot in favor of default slot?
+  - Tip also has a slot for a link but doesn't seem like we need this slot. Can just be in default slot as well.
   - Can we add prop for `dismissed`? So a developer can reopen a tip?
-  - Can we remove props for the `image link` and `image alt text` in favor of an image slot? Seems like a slot would be better for this. Then a user could supply a link on the image or add more attributes to the image.
+  - Can we remove props for the `image link` and `image alt text` in favor of an image slot? Seems like a slot would be better for this. Then a user could supply a link around the image or add more attributes to the image.
 
 - [Kumar] Value-list requirement.
   - UX for series editing in charts requires to place secondary action before the label and after the drag and drop image. 
