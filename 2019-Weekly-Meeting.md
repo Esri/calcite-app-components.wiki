@@ -1,7 +1,7 @@
 # 2019-01-03
 
 - [Matt] Pick list consistency [questions](https://github.com/Esri/calcite-app-components/pull/700#pullrequestreview-336625806)
-  - slot="secondaryAction" should be `secondary-action` right?
+  - `slot="secondaryAction"` should be `secondary-action` right?
   - should we rename these props from text-label and text-description to just label and description? Seems like the text part is unnecessary. We usually have the text- prefix for props that are used for UI strings that apply to every item but not for unique values.
 - [Matt] Tip Questions
   - Should we remove the localStorage functionality from the tip? Kevin has been storing local storage on the app side for things like actionBar expanded state. Maybe we shouldn't do this storage on components?
