@@ -4,9 +4,9 @@
   - `slot="secondaryAction"` should be `secondary-action` right?
   - should we rename props `text-label` and `text-description` to just `label` and `description`? Seems like the text part is unnecessary. We usually have the `text-` prefix for props that are used for UI strings that apply to every item but not for unique values.
 - [Matt] Tip Questions
-  - Should we remove the localStorage functionality from the tip? Kevin has been storing local storage on the app side for things like actionBar expanded state. Maybe we shouldn't do this storage on components?
+  - Should we remove the localStorage functionality from the tip? Kevin has been storing local storage on the app side for things like actionBar expanded state. Maybe we shouldn't do this storage on components? Seems like data storage should be up to the app.
   - Tip has an `info` slot for the content of a tip, but no default slot. Can we just remove the `info` slot in favor of default slot?
-  - Can we add prop for `dismissed`? So a dev can reopen a tip?
+  - Can we add prop for `dismissed`? So a developer can reopen a tip?
   - Can we remove props for the `image link` and `image alt text` in favor of an image slot? Seems like a slot would be better for this. Then a user could supply a link on the image or add more attributes to the image.
 
 - [Kumar] Value-list requirement.
