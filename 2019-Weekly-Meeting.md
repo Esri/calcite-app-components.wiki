@@ -1,6 +1,6 @@
 # 2019-01-03
 
-- [Matt] Pick list consistency [questions](https://github.com/Esri/calcite-app-components/pull/700#pullrequestreview-336625806)
+- [Matt] Pick list consistency questions. Derived from [docs issue](https://github.com/Esri/calcite-app-components/pull/700#pullrequestreview-336625806)
   - `slot="secondaryAction"` should be `secondary-action` right?
   - should we rename props `text-label` and `text-description` to just `label` and `description`? Seems like the text part is unnecessary. We usually have the `text-` prefix for props that are used for UI strings that apply to every item but not for unique values.
 - [Matt] Tip Questions
