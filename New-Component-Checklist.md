@@ -5,6 +5,7 @@
   - Props are documented
   - UI text props start with `text`
   - Events start with `calcite**COMPONENT**`
+  - Props without values are marked as required or optional. (`?` or `!`)
 - [ ] Resources file with CSS, ICONS and SLOTS constants
 - [ ] Readme.md with description of component
 - [ ] Stories with knobs
