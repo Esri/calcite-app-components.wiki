@@ -1,4 +1,4 @@
-# 2019-01-03
+# 2019-01-10
 
 - [Matt] Pick list consistency questions. Derived from [docs issue](https://github.com/Esri/calcite-app-components/pull/700#pullrequestreview-336625806)
   - `slot="secondaryAction"` should be `secondary-action` right?
@@ -13,6 +13,10 @@
 - [Kumar] Value-list requirement.
   - UX for series editing in charts requires to place secondary action before the label and after the drag and drop image. 
   - is this allowed as per value list design? 
+
+# 2019-01-03
+
+Cancelled.
 
 # 2019-12-27
 
