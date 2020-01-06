@@ -13,6 +13,7 @@
 - [Kumar] Value-list requirement.
   - UX for series editing in charts requires to place secondary action before the label and after the drag and drop image. 
   - is this allowed as per value list design? 
+- [Matt] Need to fix up our global styles. Remove host usage and any unscoped classes
 
 # 2019-01-03
 
