@@ -15,15 +15,11 @@ This page tracks the progress on bug issues this team has opened against Ionic's
 | Summary | Github | ZenDesk | Description | Status
 | --- | ----------- | ----------- | ---- | --- |
 | Toggling Attributes doesn't work in Edge | [issue](https://github.com/ionic-team/stencil/issues/1791) | | Wrapping components sometimes exercise control over their shadowdom or slotted nodes by modifying attributes. The most common case is hide/show via the hidden attribute. This behavior is broken in Edge | Open
-| Unit Tests fail with imported Depdendencies | [issue](https://github.com/ionic-team/stencil/issues/1669) | | If a component .tsx file imports a dependency from node_modules, the unit test fails during pre-compilation. | Open
+| Unit Tests fail with imported Dependencies | [issue](https://github.com/ionic-team/stencil/issues/1669) | | If a component .tsx file imports a dependency from node_modules, the unit test fails during pre-compilation. | Open
 | Overriding default state in the constructor fails | [issue](https://github.com/ionic-team/stencil/issues/1664) | | If an @State() prop is defined with a default value, any attempt to overwrite that property via assignment operator in the constructor function does not change the value. | Open
-| Headed mode erroring | [issue](https://github.com/ionic-team/stencil/issues/1621) | | Fixed - retest
-| getProperty('children') not working in E2E tests | [issue](https://github.com/ionic-team/stencil/issues/1734) | | element.children should contain an elements light dom but is empty/null | Open
-| `KeyboardEvent#key` not normalized in IE & Edge (<76) | [issue](https://github.com/ionic-team/stencil/issues/1752) | | Some key values are different in these browsers (see https://github.com/shvaikalesh/shim-keyboard-event-key) | Open
 | No helpers for testing functional components | [issue](https://github.com/ionic-team/stencil/issues/1600) | |  | Open
 | Custom d.ts files are not included in build | [issue](https://github.com/ionic-team/stencil/issues/1797) | |  | Open
 | Edge is finicky about combined selectors when it does not support one of them. | [issue](https://github.com/ionic-team/stencil/issues/1801) | | thinking maybe it has to do with this: https://medium.com/@jonathanabrams/be-wary-of-the-css-comma-selector-and-pseudo-classes-688c02320e7f | Open
-| Edge sibling slots rendering issues | [issue](https://github.com/ionic-team/stencil/issues/1811) | | Default slot with fallback content not rendered if sibling named slot has content | Open
 | Imported partials without underscore don't get picked up after compilation | [issue](https://github.com/ionic-team/stencil-sass/issues/8) | | This only affects dev workflow; has workaround (see https://github.com/Esri/calcite-app-components/issues/191) | Open
 | Build fails if assetsDirs has a variable | [issue](https://github.com/ionic-team/stencil/issues/2085) | | Applies to all component metadata, workaround is to use actual value | Open
 
@@ -37,3 +33,7 @@ This page tracks the progress on bug issues this team has opened against Ionic's
 | auto-docs don't parse variables | [issue](https://github.com/ionic-team/stencil/issues/1709) | | Default values point to a variable and not to the value | Closed - marked as by design
 | Duplicate TS helpers are generated in bundles | [issue](https://github.com/ionic-team/stencil/issues/253) | |  | Open
 | Allow defining ShadowDOM properties | [#1623](https://github.com/ionic-team/stencil/issues/1623) [#1008](https://github.com/ionic-team/stencil/issues/1008) | [#27259](https://ionic.zendesk.com/hc/en-us/requests/27259) | We need the ability to set `delegatesFocus` on the shadow dom of our components. | Wont fix until more support
+| Headed mode erroring | [issue](https://github.com/ionic-team/stencil/issues/1621) | | Fixed - retest
+| getProperty('children') not working in E2E tests | [issue](https://github.com/ionic-team/stencil/issues/1734) | | element.children should contain an elements light dom but is empty/null | Won't fix
+| `KeyboardEvent#key` not normalized in IE & Edge (<76) | [issue](https://github.com/ionic-team/stencil/issues/1752) | | Some key values are different in these browsers (see https://github.com/shvaikalesh/shim-keyboard-event-key) | Won't fix
+| Edge sibling slots rendering issues | [issue](https://github.com/ionic-team/stencil/issues/1811) | | Default slot with fallback content not rendered if sibling named slot has content | Fixed
