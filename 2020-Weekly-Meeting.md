@@ -5,7 +5,7 @@
 - [Kumar] Value-list requirement.
   - UX for series editing in charts requires to place secondary action before the label and after the drag and drop image. 
   - is this allowed as per value list design? 
-- [Matt] Have PR open to fix up our global styles. Remove host usage and any unscoped classes
+- ~[Matt] Have PR open to fix up our global styles. Remove host usage and any unscoped classes~ [PR #741 (merged)]( https://github.com/Esri/calcite-app-components/pull/741)
 - [Harry] Sample app using components. Let's brainstorm some use cases for integrating our app components onto a demo app.
 
 # 2020-01-03
