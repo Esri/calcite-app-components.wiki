@@ -1,6 +1,6 @@
 ## Quick Links
 
-- [[Weekly Meeting Notes|2019 Weekly Meeting]]
+- [[Weekly Meeting Notes|2020 Weekly Meeting]]
 - [[Areas of Responsibility]]
 - [[Component Design & Dev Process|Component Design and Development Process]]
 
