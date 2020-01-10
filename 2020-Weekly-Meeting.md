@@ -16,7 +16,7 @@
 - Alan will sync w/ Mic on value-list design/requirements changes and follow up.
 - Kumar will talk w/ Harry about out-of-sync value-list item scenario
 - Harry will work on basic example app showcasing JS API + calcite[-app]-components
- - Using calcite-shell + LayerList as a starting point
+  - Using calcite-shell + LayerList as a starting point
 
 # 2020-01-03
 
