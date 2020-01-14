@@ -2,6 +2,7 @@
 
 - [Matt] Pick list consistency questions. Derived from [docs issue](https://github.com/Esri/calcite-app-components/pull/700#pullrequestreview-336625806)
   - should we rename props `text-label` and `text-description` to just `label` and `description`? Seems like the text part is unnecessary. We usually have the `text-` prefix for props that are used for UI strings that apply to every item but not for unique values.
+- Add a breaking changes label? Could be helpful for release notes and keeping everything organized.
 
   # 2020-01-10
 
