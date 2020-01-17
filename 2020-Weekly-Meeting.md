@@ -2,11 +2,21 @@
 
 - [Matt] Pick list consistency questions. Derived from [docs issue](https://github.com/Esri/calcite-app-components/pull/700#pullrequestreview-336625806)
   - should we rename props `text-label` and `text-description` to just `label` and `description`? Seems like the text part is unnecessary. We usually have the `text-` prefix for props that are used for UI strings that apply to every item but not for unique values.
+  
+  `label` and `description` are **content**; `text-attr` is meant for **UI-customization** 
+
 - Add a breaking changes label? Could be helpful for release notes and keeping everything organized.
+
 - [Franco] Breaking changes doc
-  - 🆗 to keep in changelog?
-  - when to manually edit changelog if generated doc is vague?
+  - 🆗 to keep in changelog? - :+1:
+  - when to manually edit changelog if generated doc is vague? post-publish commits are :ok:
   - need to add script to make it easier to generate changelog preview.
+
+## Action Items
+
+- [ ] Harry will review decisions behind `text-attr` usage.
+- [x] Franco will add a breaking label
+- [ ] Franco will update the scripts to generate a changelog preview
 
   # 2020-01-10
 
