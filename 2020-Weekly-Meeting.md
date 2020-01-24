@@ -1,3 +1,7 @@
+# 2020-01-24
+
+Cancelled.
+
 # 2020-01-17
 
 - [Matt] Pick list consistency questions. Derived from [docs issue](https://github.com/Esri/calcite-app-components/pull/700#pullrequestreview-336625806)
