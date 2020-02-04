@@ -1,3 +1,7 @@
+# 2020-02-07
+
+* [Harry] - How long do we plan on continuing support for old Edge (non-Chromium)?
+
 # 2020-01-31
 
 # 2020-01-24
