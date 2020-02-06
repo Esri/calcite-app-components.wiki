@@ -5,6 +5,8 @@
 - [Matt] Should we start designing the mobile experiences for components?
 - [Alan] **value-list-item**: `removable` prop + `removed` key or something to the changed event?
   - See issue [#753](https://github.com/Esri/calcite-app-components/issues/753)
+- [Alan] **value-list-item, pick-list-item**: When an action is in the `secondary-action` slot should we default `scale` to be "s"?
+  - Generally, this lets item heights be dictated more by their strings and less so by the Action
 
 # 2020-01-31
 
