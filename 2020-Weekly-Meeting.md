@@ -2,6 +2,7 @@
 
 - [Harry] - How long do we plan on continuing support for old Edge (non-Chromium)?
 - [Matt] For nested components, should we pass `dir` attribute to them or try to enhance `getElementdir()` to go up the shadow root? https://github.com/Esri/calcite-app-components/issues/806
+- [Matt] Should we start designing the mobile experiences for components?
 
 # 2020-01-31
 
