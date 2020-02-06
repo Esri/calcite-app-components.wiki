@@ -8,6 +8,7 @@
 - [Alan] **value-list-item, pick-list-item**: When an action is in the `secondary-action` slot should we default `scale` to be "s"?
   - Generally, this lets item heights be dictated more by their strings and less so by the Action
   - see issue [#795](https://github.com/Esri/calcite-app-components/issues/795)
+- [Matt] rename `layout` props to `position` and use `start/end` instead of `leading/trailing`? [link](https://github.com/Esri/calcite-components/pull/325#discussion_r376087970)
 
 # 2020-01-31
 
