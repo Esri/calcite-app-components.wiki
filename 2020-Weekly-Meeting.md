@@ -9,6 +9,7 @@
   - Generally, this lets item heights be dictated more by their strings and less so by the Action
   - see issue [#795](https://github.com/Esri/calcite-app-components/issues/795)
 - [Matt] rename `layout` props to `position` and use `start/end` instead of `leading/trailing`? [link](https://github.com/Esri/calcite-components/pull/325#discussion_r376087970)
+- [Harry] Follow up on discussion surrounding `text` prefix.
 
 # 2020-01-31
 
@@ -32,7 +33,7 @@ Cancelled.
 
 ## Action Items
 
-- [ ] Harry will review decisions behind `text-attr` usage.
+- [x] Harry will review decisions behind `text-attr` usage.
 - [x] Franco will add a breaking label
 - [ ] Franco will update the scripts to generate a changelog preview
 
