@@ -1,21 +1,49 @@
 # 2020-02-07
 
 - [Harry] - How long do we plan on continuing support for old Edge (non-Chromium)?
+
+  **Not changing for the time being** :sob:
+
 - [Matt] For nested components, should we pass `dir` attribute to them or try to enhance `getElementdir()` to go up the shadow root? [issue](https://github.com/Esri/calcite-app-components/issues/806) | [example](https://stackoverflow.com/questions/54520554/custom-element-getrootnode-closest-function-crossing-multiple-parent-shadowd)
+
+  **`dir` will be passed down**
+
 - [Matt] When should we start designing the mobile experiences for components? [issue](https://github.com/Esri/calcite-app-components/issues/800)
+
+  **need to determine priority before proceeding**
+
 - [Alan] **value-list-item**: `removable` prop + `removed` key or something to the changed event?
   - See issue [#753](https://github.com/Esri/calcite-app-components/issues/753)
+
+  **Add option to auto-add closing action (off by default)** 
+
 - [Alan] **value-list-item, pick-list-item**: When an action is in the `secondary-action` slot should we default `scale` to be "s"?
   - Generally, this lets item heights be dictated more by their strings and less so by the Action
   - see issue [#795](https://github.com/Esri/calcite-app-components/issues/795)
+
+  **Add doc about setting scale when passing components**
+
 - [Matt] rename `layout` props to `position` and use `start/end` instead of `leading/trailing`? [link](https://github.com/Esri/calcite-components/pull/325#discussion_r376087970)
+
+  **We'll deprecate and remove until next breaking change**
+
 - [Harry] Follow up on discussion surrounding `text` prefix.
 
-# 2020-01-31
+  **Use `ui-<name>` for bundled strings formalize and sync w/ `calcite-components`**
+
+## Action Items
+
+- Katy will reach out to Jeremy to prioritize mobilization
+- Alan will reach out to Julio about `ui-<name>` pattern for calcite-components
+  - :point_up: should be added to guidelines
+ 
+# 2020-01-31 
+
+Canceled.
 
 # 2020-01-24
 
-Cancelled.
+Canceled.
 
 # 2020-01-17
 
@@ -54,4 +82,4 @@ Cancelled.
 
 # 2020-01-03
 
-Cancelled.
+Canceled.
