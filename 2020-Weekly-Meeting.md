@@ -25,7 +25,7 @@
 
 - [Matt] rename `layout` props to `position` and use `start/end` instead of `leading/trailing`? [link](https://github.com/Esri/calcite-components/pull/325#discussion_r376087970)
 
-  **We'll deprecate and remove until next breaking change**
+  **We'll add `position=start|end` and deprecate `layout=leading|trailing`; keep until next breaking change**
 
 - [Harry] Follow up on discussion surrounding `text` prefix.
 
