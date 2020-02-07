@@ -1,7 +1,7 @@
 # 2020-02-07
 
 - [Harry] - How long do we plan on continuing support for old Edge (non-Chromium)?
-- [Matt] For nested components, should we pass `dir` attribute to them or try to enhance `getElementdir()` to go up the shadow root? https://github.com/Esri/calcite-app-components/issues/806
+- [Matt] For nested components, should we pass `dir` attribute to them or try to enhance `getElementdir()` to go up the shadow root? [issue](https://github.com/Esri/calcite-app-components/issues/806) | [example](https://stackoverflow.com/questions/54520554/custom-element-getrootnode-closest-function-crossing-multiple-parent-shadowd)
 - [Matt] Should we start designing the mobile experiences for components?
 - [Alan] **value-list-item**: `removable` prop + `removed` key or something to the changed event?
   - See issue [#753](https://github.com/Esri/calcite-app-components/issues/753)
