@@ -1,5 +1,6 @@
 # 2020-07-14
 - [Alan] FABulous. [#815](https://github.com/Esri/calcite-app-components/issues/815)
+- [Alan] PickList compact mode. Do we still need this? [781](https://github.com/Esri/calcite-app-components/issues/781)
 
 # 2020-02-07
 
