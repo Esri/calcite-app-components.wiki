@@ -1,3 +1,6 @@
+# 2020-07-14
+- [Alan] FABulous. [#815](https://github.com/Esri/calcite-app-components/issues/815)
+
 # 2020-02-07
 
 - [Harry] - How long do we plan on continuing support for old Edge (non-Chromium)?
