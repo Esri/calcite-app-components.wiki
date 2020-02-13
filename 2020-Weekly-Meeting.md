@@ -6,6 +6,7 @@
     - Mitchel will be suggesting an update to the Filter design that falls in line with our "list builder" pattern of using the value-list to show selected items and invoking a floating pick-list to pick items.
   - pick-list-items have a `compact` mode but we're mostly using that internally for value-list-item and it should probz be renamed
   - A tighter pick-list-item can be made by not entering a value for `summary` and by using `scale="s"` on any action(s) added to the `secondary-action` slot.
+- [Harry] John Grayson was looking for a way to get a list of values that were filtered. This was possible by listening to the dependent component calcite-filter event. There anything we can do to improve our docs to show relationships such as this?
 
 # 2020-02-07
 
