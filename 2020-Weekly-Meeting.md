@@ -1,6 +1,11 @@
 # 2020-07-14
 - [Alan] FABulous. [#815](https://github.com/Esri/calcite-app-components/issues/815)
 - [Alan] PickList compact mode. Do we still need this? [781](https://github.com/Esri/calcite-app-components/issues/781)
+  - The request assumes a tiny pick-list in a very small window, e.g. the Filter component as shown in the related issue.
+    - I discussed this design with Mitchel, and the design was created before we had the pick-list design or component.
+    - Mitchel will be suggesting an update to the Filter design that falls in line with our "list builder" pattern of using the value-list to show selected items and invoking a floating pick-list to pick items.
+  - pick-list-items have a `compact` mode but we're mostly using that internally for value-list-item and it should probz be renamed
+  - A tighter pick-list-item can be made by not entering a value for `summary` and by using `scale="s"` on any action(s) added to the `secondary-action` slot.
 
 # 2020-02-07
 
