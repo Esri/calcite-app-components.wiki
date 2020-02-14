@@ -1,4 +1,4 @@
-# 2020-07-14
+# 2020-02-21
 - [Alan] FABulous. [#815](https://github.com/Esri/calcite-app-components/issues/815)
   - see Slack thread
 - [Alan] PickList compact mode. Do we still need this? [781](https://github.com/Esri/calcite-app-components/issues/781)
@@ -7,6 +7,9 @@
     - Mitchel will be suggesting an update to the Filter design that falls in line with our "list builder" pattern of using the value-list to show selected items and invoking a floating pick-list to pick items.
   - pick-list-items have a `compact` mode but we're mostly using that internally for value-list-item and it should probz be renamed
   - A tighter pick-list-item can be made by not entering a value for `summary` and by using `scale="s"` on any action(s) added to the `secondary-action` slot.
+
+# 2020-02-14 :heart::purple_heart::blue_heart::heartpulse::two_hearts::sparkling_heart::cupid::revolving_hearts::yellow_heart::green_heart::heartbeat: 
+
 - [Harry] John Grayson was looking for a way to get a list of values that were filtered. This was possible by listening to the dependent component calcite-filter event. There anything we can do to improve our docs to show relationships such as this?
 
 # 2020-02-07
