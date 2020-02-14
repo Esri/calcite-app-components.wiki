@@ -1,6 +1,5 @@
 # 2020-02-21
-- [Alan] FABulous. [#815](https://github.com/Esri/calcite-app-components/issues/815)
-  - see Slack thread
+
 - [Alan] PickList compact mode. Do we still need this? [781](https://github.com/Esri/calcite-app-components/issues/781)
   - The request assumes a tiny pick-list in a very small window, e.g. the Filter component as shown in the related issue.
     - I discussed this design with Mitchel, and the design was created before we had the pick-list design or component.
@@ -10,7 +9,19 @@
 
 # 2020-02-14 :heart::purple_heart::blue_heart::heartpulse::two_hearts::sparkling_heart::cupid::revolving_hearts::yellow_heart::green_heart::heartbeat: 
 
-- [Harry] John Grayson was looking for a way to get a list of values that were filtered. This was possible by listening to the dependent component calcite-filter event. There anything we can do to improve our docs to show relationships such as this?
+- [Alan] FABulous. [#815](https://github.com/Esri/calcite-app-components/issues/815)
+  - see Slack thread
+
+- [Harry] John Grayson was looking for a way to get a list of values that were filtered.
+ This was possible by listening to the dependent component calcite-filter event.
+ There anything we can do to improve our docs to show relationships such as this?
+
+## Action Items
+
+* Add page to overview section for resources/stuff to know regarding web components
+* Automatically parse notes for dependency components (fix broken relative URLs - separate issue)
+* Adding knobs for any missing dependency components
+
 
 # 2020-02-07
 
