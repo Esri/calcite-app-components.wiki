@@ -13,6 +13,7 @@
 - [Matt] I will be handed off Combobox/chips PRs from Harry & valueList removable
 - [Matt] Close old milestone?
   - <img src="https://media.giphy.com/media/4gkKv8UlVQfHa/giphy.gif" width="200" />
+  - KATY CLOSE MILESTONE AND MOVE ISSUES
 - [Matt] Status update on Scrim & card?
 - [Matt] Update [areas of responsibility](https://github.com/Esri/calcite-app-components/wiki/Areas-of-Responsibility)
 - [Katy] We're not going to focus on mobile styling for Conf. Apps until _maybe_ after UC. 
