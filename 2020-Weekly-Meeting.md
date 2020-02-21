@@ -7,6 +7,9 @@
     - Mitchel will be suggesting an update to the Filter design that falls in line with our "list builder" pattern of using the value-list to show selected items and invoking a floating pick-list to pick items.
   - pick-list-items have a `compact` mode but we're mostly using that internally for value-list-item and it should probz be renamed
   - A tighter pick-list-item can be made by not entering a value for `summary` and by using `scale="s"` on any action(s) added to the `secondary-action` slot.
+- [Matt] I have PRs [needing review](https://github.com/Esri/calcite-app-components/pulls?q=is%3Aopen+is%3Apr+author%3Adriskull+milestone%3A%22Ice+King%22)
+- [Matt] I will be handed off Combobox/chips PRs from Harry
+- [Matt] Close old milestone?
 
 # 2020-02-14 :heart::purple_heart::blue_heart::heartpulse::two_hearts::sparkling_heart::cupid::revolving_hearts::yellow_heart::green_heart::heartbeat: 
 
