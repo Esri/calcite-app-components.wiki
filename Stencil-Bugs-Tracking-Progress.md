@@ -1,17 +1,10 @@
 ## Stencil Bugs
 This page tracks the progress on bug issues this team has opened against Ionic's Stencil.js repository. It also tracks any existing bugs that have an impact on us.
 
-### Major
+### Open
 
-| Summary | Github | ZenDesk | Description | Status
-| --- | ----------- | ----------- | ---- | --- |
-
-
-
-### Minor
-
-| Summary | Github | ZenDesk | Description | Status
-| --- | ----------- | ----------- | ---- | --- |
+| Summary | Github | ZenDesk | Description | Status | Priority
+| --- | ----------- | ----------- | ---- | --- |--- |
 | Toggling Attributes doesn't work in Edge | [issue](https://github.com/ionic-team/stencil/issues/1791) | | Wrapping components sometimes exercise control over their shadowdom or slotted nodes by modifying attributes. The most common case is hide/show via the hidden attribute. This behavior is broken in Edge | Open
 | Unit Tests fail with imported Dependencies | [issue](https://github.com/ionic-team/stencil/issues/1669) | | If a component .tsx file imports a dependency from node_modules, the unit test fails during pre-compilation. | Open
 | Overriding default state in the constructor fails | [issue](https://github.com/ionic-team/stencil/issues/1664) | | If an @State() prop is defined with a default value, any attempt to overwrite that property via assignment operator in the constructor function does not change the value. | Open
@@ -21,10 +14,10 @@ This page tracks the progress on bug issues this team has opened against Ionic's
 | Imported partials without underscore don't get picked up after compilation | [issue](https://github.com/ionic-team/stencil-sass/issues/8) | | This only affects dev workflow; has workaround (see https://github.com/Esri/calcite-app-components/issues/191) | Open
 | Rendered order is incorrect if the DOM and @State arrays are both manipulated. | [Issue](https://github.com/ionic-team/stencil/issues/2187) | | If using sortable to manage dom order, and the state order is updated and a re-render is triggered, the re-render flips the order back to original order instead of re-rendering the order correctly. | Open
 
-### Resolved
+### Closed
 
-| Summary | Github | ZenDesk | Description | Status
-| --- | ----------- | ----------- | ---- | --- |
+| Summary | Github | ZenDesk | Description | Status | Priority
+| --- | ----------- | ----------- | ---- | --- | --- |
 | Interpolated values in siblings affecting render updates | [issue](https://github.com/ionic-team/stencil/issues/1917) | | There is a weird case where siblings with interpolated values will not update the DOM properly | Fixed |
 | Jest Setup Script causing test errors. | [issue](https://github.com/ionic-team/stencil/issues/1634) | | setupTestFrameworkScriptFile, setupFilesAfterEnv | Jest updated - Retest 
 | page.setContent didn't respect second argument | [issue](https://github.com/ionic-team/stencil/issues/1633) | | Stencil custom e2e API different than Puppeteer API | Fixed - retest
