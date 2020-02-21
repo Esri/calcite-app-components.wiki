@@ -13,7 +13,8 @@
   - <img src="https://media.giphy.com/media/4gkKv8UlVQfHa/giphy.gif" width="200" />
 - [Matt] Status update on Scrim & card?
 - [Matt] Update [areas of responsibility](https://github.com/Esri/calcite-app-components/wiki/Areas-of-Responsibility)
-- [Katy] We're not going to focus on mobile styling for Conf. Apps until _maybe_ after UC. (let's have a convo with Kelly)
+- [Katy] We're not going to focus on mobile styling for Conf. Apps until _maybe_ after UC. 
+  - Would CA be able to use our components partially? Like see if they work for mobile, if so, use, if not, they build their own thing? (let's have a convo with Kelly)
 
 # 2020-02-14 :heart::purple_heart::blue_heart::heartpulse::two_hearts::sparkling_heart::cupid::revolving_hearts::yellow_heart::green_heart::heartbeat: 
 
