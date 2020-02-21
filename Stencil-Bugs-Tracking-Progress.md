@@ -19,7 +19,6 @@ This page tracks the progress on bug issues this team has opened against Ionic's
 | Custom d.ts files are not included in build | [issue](https://github.com/ionic-team/stencil/issues/1797) | |  | Open
 | Edge is finicky about combined selectors when it does not support one of them. | [issue](https://github.com/ionic-team/stencil/issues/1801) | | thinking maybe it has to do with this: https://medium.com/@jonathanabrams/be-wary-of-the-css-comma-selector-and-pseudo-classes-688c02320e7f | Open
 | Imported partials without underscore don't get picked up after compilation | [issue](https://github.com/ionic-team/stencil-sass/issues/8) | | This only affects dev workflow; has workaround (see https://github.com/Esri/calcite-app-components/issues/191) | Open
-| Build fails if assetsDirs has a variable | [issue](https://github.com/ionic-team/stencil/issues/2085) | | Applies to all component metadata, workaround is to use actual value | Open
 | Rendered order is incorrect if the DOM and @State arrays are both manipulated. | [Issue](https://github.com/ionic-team/stencil/issues/2187) | | If using sortable to manage dom order, and the state order is updated and a re-render is triggered, the re-render flips the order back to original order instead of re-rendering the order correctly. | Open
 
 ### Resolved
@@ -39,3 +38,4 @@ This page tracks the progress on bug issues this team has opened against Ionic's
 | Edge WC Polyfill not working | [#1686](https://github.com/ionic-team/stencil/issues/1686) | [#27237](https://ionic.zendesk.com/hc/en-us/requests/27237) | In Edge, updates to the light dom via JS doesn't properly trigger a new flattened dom rendering. | Fixed
 | Safari crossorigin attribute | [#1140](https://github.com/ionic-team/stencil/issues/1140) | [#27257](https://ionic.zendesk.com/hc/en-us/requests/27257) | Stencil: Script files not loading in Safari due to crossorigin attribute. | Fixed
 | IE11 - Error when using CSS Variable | [#2076](https://github.com/ionic-team/stencil/issues/2076) | [#27396](https://ionic.zendesk.com/hc/en-us/requests/27396) | Error when using CSS Variable inside the :host pseudo-selector. | Fixed
+| Build fails if assetsDirs has a variable | [issue](https://github.com/ionic-team/stencil/issues/2085) | | Applies to all component metadata, workaround is to use actual value | Wontfix
