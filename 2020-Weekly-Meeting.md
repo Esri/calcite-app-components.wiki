@@ -8,6 +8,7 @@
     - Mitchel will be suggesting an update to the Filter design that falls in line with our "list builder" pattern of using the value-list to show selected items and invoking a floating pick-list to pick items.
   - pick-list-items have a `compact` mode but we're mostly using that internally for value-list-item and it should probz be renamed
   - A tighter pick-list-item can be made by not entering a value for `summary` and by using `scale="s"` on any action(s) added to the `secondary-action` slot.
+    - lets have a prop to disable ui things instead of 'compact'- this isn't sufficient. let's make an issue to get rid of it. Matt make issue. [Still want to have compact abilities but take away prop]
 - [Matt] I have PRs [needing review](https://github.com/Esri/calcite-app-components/pulls?q=is%3Aopen+is%3Apr+author%3Adriskull+milestone%3A%22Ice+King%22)
 - [Matt] I will be handed off Combobox/chips PRs from Harry & valueList removable
 - [Matt] Close old milestone?
