@@ -12,6 +12,7 @@
 - [Matt] Close old milestone?
   - <img src="https://media.giphy.com/media/4gkKv8UlVQfHa/giphy.gif" width="200" />
 - [Matt] Status update on Scrim & card?
+- [Matt] Update [areas of responsibility](https://github.com/Esri/calcite-app-components/wiki/Areas-of-Responsibility)
 
 # 2020-02-14 :heart::purple_heart::blue_heart::heartpulse::two_hearts::sparkling_heart::cupid::revolving_hearts::yellow_heart::green_heart::heartbeat: 
 
