@@ -10,6 +10,7 @@
 - [Matt] I have PRs [needing review](https://github.com/Esri/calcite-app-components/pulls?q=is%3Aopen+is%3Apr+author%3Adriskull+milestone%3A%22Ice+King%22)
 - [Matt] I will be handed off Combobox/chips PRs from Harry & valueList removable
 - [Matt] Close old milestone?
+  - <img src="https://media.giphy.com/media/4gkKv8UlVQfHa/giphy.gif" width="200" />
 - [Matt] Status update on Scrim & card?
 
 # 2020-02-14 :heart::purple_heart::blue_heart::heartpulse::two_hearts::sparkling_heart::cupid::revolving_hearts::yellow_heart::green_heart::heartbeat: 
