@@ -5,9 +5,7 @@ This page tracks the progress on bug issues this team has opened against Ionic's
 
 | Summary | Github | ZenDesk | Description | Status
 | --- | ----------- | ----------- | ---- | --- |
-| Edge WC Polyfill not working | [#1686](https://github.com/ionic-team/stencil/issues/1686) | [#27237](https://ionic.zendesk.com/hc/en-us/requests/27237) | In Edge, updates to the light dom via JS doesn't properly trigger a new flattened dom rendering. | Open
-| Safari crossorigin attribute | [#1140](https://github.com/ionic-team/stencil/issues/1140) | [#27257](https://ionic.zendesk.com/hc/en-us/requests/27257) | Stencil: Script files not loading in Safari due to crossorigin attribute. | Open
-| IE11 - Error when using CSS Variable | [#2076](https://github.com/ionic-team/stencil/issues/2076) | [#27396](https://ionic.zendesk.com/hc/en-us/requests/27396) | Error when using CSS Variable inside the :host pseudo-selector. | Open
+
 
 
 ### Minor
@@ -38,3 +36,6 @@ This page tracks the progress on bug issues this team has opened against Ionic's
 | getProperty('children') not working in E2E tests | [issue](https://github.com/ionic-team/stencil/issues/1734) | | element.children should contain an elements light dom but is empty/null | Won't fix
 | `KeyboardEvent#key` not normalized in IE & Edge (<76) | [issue](https://github.com/ionic-team/stencil/issues/1752) | | Some key values are different in these browsers (see https://github.com/shvaikalesh/shim-keyboard-event-key) | Won't fix
 | Edge sibling slots rendering issues | [issue](https://github.com/ionic-team/stencil/issues/1811) | | Default slot with fallback content not rendered if sibling named slot has content | Fixed
+| Edge WC Polyfill not working | [#1686](https://github.com/ionic-team/stencil/issues/1686) | [#27237](https://ionic.zendesk.com/hc/en-us/requests/27237) | In Edge, updates to the light dom via JS doesn't properly trigger a new flattened dom rendering. | Fixed
+| Safari crossorigin attribute | [#1140](https://github.com/ionic-team/stencil/issues/1140) | [#27257](https://ionic.zendesk.com/hc/en-us/requests/27257) | Stencil: Script files not loading in Safari due to crossorigin attribute. | Fixed
+| IE11 - Error when using CSS Variable | [#2076](https://github.com/ionic-team/stencil/issues/2076) | [#27396](https://ionic.zendesk.com/hc/en-us/requests/27396) | Error when using CSS Variable inside the :host pseudo-selector. | Fixed
