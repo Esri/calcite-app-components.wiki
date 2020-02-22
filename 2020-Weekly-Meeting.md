@@ -13,10 +13,11 @@
 - [Matt] I will be handed off Combobox/chips PRs from Harry & valueList removable
 - [Matt] Close old milestone?
   - <img src="https://media.giphy.com/media/4gkKv8UlVQfHa/giphy.gif" width="200" />
-  - KATY CLOSE MILESTONE AND MOVE ISSUES
+  - KATY CLOSE MILESTONE AND MOVE ISSUES - DUN!
 - [Matt] Status update on Scrim & card?
+  -card dun! scrim in development
 - [Matt] Update [areas of responsibility](https://github.com/Esri/calcite-app-components/wiki/Areas-of-Responsibility)
-  - Katy will fix
+  - Katy will fix - DUN!
 - [Katy] We're not going to focus on mobile styling for Conf. Apps until _maybe_ after UC. 
   - Would CA be able to use our components partially? Like see if they work for mobile, if so, use, if not, they build their own thing? (let's have a convo with Kelly)
     - they can handle this on their app and we can talk about this later.
