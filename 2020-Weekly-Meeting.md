@@ -1,7 +1,7 @@
 # 2020-02-21
 
 - [Alan] Tooltip "utility"
-  - [ ] Alan will make issue.
+  - [x] Alan will make issue.
 - [Alan] PickList compact mode. Do we still need this? [781](https://github.com/Esri/calcite-app-components/issues/781)
   - The request assumes a tiny pick-list in a very small window, e.g. the Filter component as shown in the related issue.
     - I discussed this design with Mitchel, and the design was created before we had the pick-list design or component.
