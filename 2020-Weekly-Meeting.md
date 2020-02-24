@@ -1,7 +1,7 @@
 # 2020-02-21
 
 - [Alan] Tooltip "utility"
-  - Alan will make issue.
+  - [ ] Alan will make issue.
 - [Alan] PickList compact mode. Do we still need this? [781](https://github.com/Esri/calcite-app-components/issues/781)
   - The request assumes a tiny pick-list in a very small window, e.g. the Filter component as shown in the related issue.
     - I discussed this design with Mitchel, and the design was created before we had the pick-list design or component.
@@ -13,18 +13,18 @@
 - [Matt] I will be handed off Combobox/chips PRs from Harry & valueList removable
 - [Matt] Close old milestone?
   - <img src="https://media.giphy.com/media/4gkKv8UlVQfHa/giphy.gif" width="200" />
-  - KATY CLOSE MILESTONE AND MOVE ISSUES - DUN!
+  - [x] KATY CLOSE MILESTONE AND MOVE ISSUES - DUN!
 - [Matt] Status update on Scrim & card?
   -card dun! scrim in development
 - [Matt] Update [areas of responsibility](https://github.com/Esri/calcite-app-components/wiki/Areas-of-Responsibility)
-  - Katy will fix - DUN!
+  - [x] Katy will fix - DUN!
 - [Katy] We're not going to focus on mobile styling for Conf. Apps until _maybe_ after UC. 
   - Would CA be able to use our components partially? Like see if they work for mobile, if so, use, if not, they build their own thing? (let's have a convo with Kelly)
     - they can handle this on their app and we can talk about this later.
 - Katy - Sample app almost in 
 - Alan - svg issue- Matt fixed to take svg and calcite-icon. 
 - Matt has PR open for adding an icon property to action. this will not accept svg path. 
-- Alan add PR to add styles in for panel. we only have styling in for start and end we didn't retain leading and trailing. keep those until theyre gone
+- [x] Alan add issue to add styles in for panel. we only have styling in for start and end we didn't retain leading and trailing. keep those until theyre gone. issue has been maid! 🧹
 
 # 2020-02-14 :heart::purple_heart::blue_heart::heartpulse::two_hearts::sparkling_heart::cupid::revolving_hearts::yellow_heart::green_heart::heartbeat: 
 
