@@ -1,5 +1,5 @@
 # 2020-02-28
-- Sample app done! https://kt.esri.com/sites/calcite-samples/layerlist-in-shell/
+- [Katy] Sample app done! https://kt.esri.com/sites/calcite-samples/layerlist-in-shell/
 
 # 2020-02-21
 
