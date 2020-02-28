@@ -1,5 +1,6 @@
 # 2020-02-28
 - [Katy] Sample app done! https://kt.esri.com/sites/calcite-samples/layerlist-in-shell/
+  - Do we have other ideas for this or was it just for Jeremy//not focusing much since it was kinda for DevSummit?
 
 # 2020-02-21
 
