@@ -3,6 +3,12 @@
   - Do we have other ideas for this or was it just for Jeremy//not focusing much since it was kinda for DevSummit?
 - [Matt] Merging i18n changes: just need to revert bundle file back into resources.
 - [Matt] Started on header slot for flow. https://github.com/Esri/calcite-app-components/pull/860 Someone else could take it if it needs to get in soon.
+
+## Action Items
+
+- Katy will find out where to host sample app.
+- Franco will help out w/ i18n prop PRs
+
 # 2020-02-21
 
 - [Alan] Tooltip "utility"
