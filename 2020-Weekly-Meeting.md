@@ -1,3 +1,8 @@
+# 2020-03-20
+
+- [Franco] Support for block header editing experience. 
+  - OOB support or leave it up to the user via a slot?
+
 # 2020-03-13 🔮💀🕸🌙 
 
 Canceled.
