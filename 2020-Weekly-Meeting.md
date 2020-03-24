@@ -4,6 +4,10 @@
   - OOB support or leave it up to the user via a slot?
 - [Matt] how to test scroll events? https://github.com/Esri/calcite-app-components/issues/859
 
+## Action Items
+
+- Franco will follow-up on block header editing experience for design discussion.
+
 # 2020-03-13 🔮💀🕸🌙 
 
 Canceled.
