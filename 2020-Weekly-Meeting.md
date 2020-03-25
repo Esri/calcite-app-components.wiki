@@ -1,3 +1,7 @@
+# 2020-03-27
+
+- [Franco] Block + menu-actions, what does this mean for the control slot?
+
 # 2020-03-20
 
 - [Franco] Support for block header editing experience. 
