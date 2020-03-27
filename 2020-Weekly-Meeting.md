@@ -1,6 +1,7 @@
 # 2020-03-27
 
 - [Franco] Block + menu-actions, what does this mean for the control slot?
+- [Alan] Block. Remove toggle icon?
 
 # 2020-03-20
 
