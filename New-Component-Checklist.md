@@ -15,7 +15,7 @@
   - RTL support is present if necessary
   - Keyboard events are `preventDefault()` as necessary.
   - `MutationObserver` is used accordingly to re-render.
-- [ ] Resources file with CSS, ICONS and SLOTS constants
+- [ ] Resources file with CSS, ICONS, TEXT and SLOTS constants
 - [ ] Readme.md with description of component
 - [ ] Stories with knobs
 - [ ] Usage md file(s)
