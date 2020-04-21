@@ -3,7 +3,7 @@
   - Slots documented at top of file
   - Props are properly reflected or mutated
   - Props are documented
-  - UI text props start with `text`
+  - UI text props start with `intl`
   - Events start with `calcite**COMPONENT**`
   - Props without values are marked as required or optional. (`?` or `!`)
   - Name of Props, Methods, Events are consistent with other components.
