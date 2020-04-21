@@ -7,6 +7,8 @@
 * [Browser APIs] `KeyboardEvent#key` not normalized: https://github.com/ionic-team/stencil/issues/1752
 * [CSS] `:root` must be used separately to work in Edge https://github.com/ArcGIS/calcite-app-components/pull/144
 * [Component:Decorators] Decorator data must be statically analyzable by the compiler (see https://github.com/ionic-team/stencil/issues/2085).
+- There have been some complications with stencil loading elements polyfills in Edge. So, some APIs that are available in Chrome and Firefox aren't available in Edge.
+- IE11 is _not_ recommended to use with our web components.
 
 ### Questions
 
