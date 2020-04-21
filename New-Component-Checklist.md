@@ -23,3 +23,4 @@
   - Render test
   - Accessibility test(s)
   - hidden attribute test
+- [ ] For consistent naming, look at other components to see if there's an existing property/method/event name to follow.
