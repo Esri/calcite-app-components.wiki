@@ -1,6 +1,11 @@
 # 2020-04-24
 
 - [Matt] Shell slot for table [#935](https://github.com/Esri/calcite-app-components/issues/935)
+  - 😱 (alan)
+- [ALAN] pick-list-item add prop that would switch description font-family and size?
+  - For an attributes list, monospace works nicely and conveys the thing
+  - For something like a list of things where the description doesn't convey a reference in a data table, Avenir might be better.
+  - I think maybes the property shouldn't say anything about font-family...?
 
 # 2020-04-17
 
