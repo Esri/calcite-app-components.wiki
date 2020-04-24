@@ -6,6 +6,7 @@
   - For an attributes list, monospace works nicely and conveys the thing
   - For something like a list of things where the description doesn't convey a reference in a data table, Avenir might be better.
   - I think maybes the property shouldn't say anything about font-family...?
+- [Franco] FYI: meeting is changing to once every two weeks
 
 # 2020-04-17
 
