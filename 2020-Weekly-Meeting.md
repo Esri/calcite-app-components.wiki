@@ -8,6 +8,10 @@
   - I think maybes the property shouldn't say anything about font-family...?
 - [Franco] FYI: meeting is changing to once every two weeks
 
+## TODO
+[ ] - come up withe name for new bottom slot to replace tip manager. 
+[ ] - more discussion around design for the table (maybe include Mike)
+
 # 2020-04-17
 
 Canceled.
