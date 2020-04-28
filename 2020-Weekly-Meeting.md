@@ -10,7 +10,7 @@
 
 ## TODO
 - [ ] Come up withe name for new bottom slot to replace tip manager. 
-- [ ] More discussion around design for the table (maybe include Mike)
+- [ ] Make a meeting for more discussion around design for the table (maybe include Mike)
 
 # 2020-04-17
 
