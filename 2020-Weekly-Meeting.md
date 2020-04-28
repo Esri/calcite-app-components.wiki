@@ -1,4 +1,5 @@
 # 2020-04-24
+### Updated 2020-04-28
 
 - [Matt] Shell slot for table [#935](https://github.com/Esri/calcite-app-components/issues/935)
   - 😱 (alan)
