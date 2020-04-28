@@ -11,6 +11,7 @@
 ## TODO
 - [ ] Come up withe name for new bottom slot to replace tip manager. 
 - [ ] Make a meeting for more discussion around design for the table (maybe include Mike)
+  - Focus on table experience in new Map Viewer
 
 # 2020-04-17
 
