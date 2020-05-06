@@ -1,3 +1,12 @@
+# 2020-05-06
+
+- [Alern] FlowItem
+  - allow header-leading-content to be overloaded (currently FlowItem owns this slot for the back button)
+  - or don't use header-leading-content for the back button
+  - or...?
+  - Driving force: MVB and LayerSwitcher. There will likely be other cases.
+
+
 # 2020-04-24
 ### Updated 2020-04-28
 
