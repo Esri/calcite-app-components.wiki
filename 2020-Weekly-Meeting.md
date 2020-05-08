@@ -5,7 +5,7 @@
   - or don't use header-leading-content for the back button
   - or...?
   - Driving force: MVB and LayerSwitcher. There will likely be other cases.
-
+- [Franco] Any new components coming down the pipeline? 
 
 # 2020-04-24
 ### Updated 2020-04-28
