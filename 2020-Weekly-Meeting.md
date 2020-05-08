@@ -6,6 +6,9 @@
   - or...?
   - Driving force: MVB and LayerSwitcher. There will likely be other cases.
 - [Franco] Any new components coming down the pipeline? 
+- [Matt] ActionPad layout breaking changes
+- [Matt] a11y tab in storybook
+- [Matt] Scrim waiting on release to be used.
 
 # 2020-04-24
 ### Updated 2020-04-28
