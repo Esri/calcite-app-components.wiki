@@ -1,7 +1,5 @@
 # 2020-05-08
 
-# 2020-05-08
-
 - [Alern] FlowItem
   - allow header-leading-content to be overloaded (currently FlowItem owns this slot for the back button)
   - or don't use header-leading-content for the back button
