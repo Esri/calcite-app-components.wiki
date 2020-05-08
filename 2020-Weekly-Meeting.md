@@ -1,14 +1,22 @@
 # 2020-05-08
 
+# 2020-05-08
+
 - [Alern] FlowItem
   - allow header-leading-content to be overloaded (currently FlowItem owns this slot for the back button)
   - or don't use header-leading-content for the back button
   - or...?
   - Driving force: MVB and LayerSwitcher. There will likely be other cases.
-- [Franco] Any new components coming down the pipeline? 
+- [Franco] Any new components coming down the pipeline?
 - [Matt] ActionPad layout breaking changes
 - [Matt] a11y tab in storybook
 - [Matt] Scrim waiting on release to be used.
+
+## Action Items
+
+- Alan will reuse header-leading-slot for leading content
+- Incoming breaking change release to remove deprecations
+- Will add a11y tab to make it easy to catch stuff missed in e2e tests
 
 # 2020-04-24
 ### Updated 2020-04-28
