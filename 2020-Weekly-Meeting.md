@@ -5,6 +5,7 @@
   - Would also want to turn off the left icon and/or define an icon for what is now a radio or check
   - The radio or check icon is not currently in a slot...not sure that that matters
   - Also, the intended UX does not include a selected state
+  - MAY ALSO ADDRESS: [LayerList needs](https://github.com/Esri/calcite-app-components/issues/980)
 - [Katy] - [value-list issue](https://github.com/Esri/calcite-app-components/issues/986) should we rework (Alan please chime in)
 
 # 2020-05-08
