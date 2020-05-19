@@ -1,6 +1,6 @@
 # 2020-05-22
 
-- [Alan] PickList for drill ins.
+- [Alan] PickList. Should we rework/refactor it?
   - I've added an appearance prop and a value of clear gets us part way there
   - Would also want to turn off the left icon and/or define an icon for what is now a radio or check
   - The radio or check icon is not currently in a slot...not sure that that matters
