@@ -7,6 +7,7 @@
   - Also, the intended UX does not include a selected state
   - MAY ALSO ADDRESS: [LayerList needs](https://github.com/Esri/calcite-app-components/issues/980)
 - [Katy] - [value-list issue](https://github.com/Esri/calcite-app-components/issues/986) should we rework (Alan please chime in)
+- [Alan] Scrim theme=dark. I'm not worried about this rn.
 
 # 2020-05-08
 
