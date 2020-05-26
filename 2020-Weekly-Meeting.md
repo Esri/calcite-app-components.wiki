@@ -10,6 +10,10 @@
 - [Alan] Scrim theme=dark. I'm not worried about this rn.
 - [Franco] Quick auto `@next` deployment rundown
 
+## Action Items
+
+- Generic list component will be extracted from pick-list
+
 # 2020-05-08
 
 - [Alern] FlowItem
