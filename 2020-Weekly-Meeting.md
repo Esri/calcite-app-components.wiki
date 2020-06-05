@@ -1,3 +1,8 @@
+# 2020-06-05
+
+- [Alan] Action Bar slot for center-row
+  - Maybe we update the shell-panel? It's complicated.
+
 # 2020-05-22
 
 - [Alan] PickList. Should we rework/refactor it? See [wiki](https://github.com/Esri/calcite-app-components/wiki/General-ListItem).
