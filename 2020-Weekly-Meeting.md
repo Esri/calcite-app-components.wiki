@@ -2,6 +2,12 @@
 
 - [Alan] Action Bar slot for center-row
   - Maybe we update the shell-panel? It's complicated.
+- [Alan] Adding utility for managing focus between components as they appear (e.g., navigation between panels or popover content).
+
+## Action Items
+
+- Alan will enhance the center-row component and add appropriate slots
+- Alan will do research on existing utilities and use cases for managing focus.
 
 # 2020-05-22
 
