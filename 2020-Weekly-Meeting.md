@@ -1,6 +1,6 @@
 # 2020-07-31
 
-- [Franco] FYI, we're moving over to `calcite-components` (https://github.com/Esri/calcite-components/issues/687, https://github.com/Esri/calcite-components/issues/688)
+- [Franco] FYI, we're moving over to `calcite-components` (https://github.com/Esri/calcite-components/issues/687, https://github.com/Esri/calcite-components/issues/688, https://github.com/Esri/calcite-components/issues/689)
 
 # 2020-07-17
 
