@@ -1,3 +1,7 @@
+# 2020-08-14
+
+- [Alan] With the `calcite-components` move there is overlap in some components, so when do we have different components like Action v Button, PickList v ValueList?
+
 # 2020-07-31
 
 - [Franco] FYI, we're moving over to `calcite-components` (see https://github.com/Esri/calcite-components/issues/687, https://github.com/Esri/calcite-components/issues/688, https://github.com/Esri/calcite-components/issues/689 for more info)
