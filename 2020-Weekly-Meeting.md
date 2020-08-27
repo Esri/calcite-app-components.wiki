@@ -1,3 +1,7 @@
+# 2020-08-27
+
+- [Franco] CAC -> CC port status
+
 # 2020-08-14
 
 - [Alan] With the `calcite-components` move there is overlap in some components, so when do we have different components like Action v Button, PickList v ValueList?
