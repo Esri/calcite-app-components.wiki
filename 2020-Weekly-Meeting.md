@@ -1,7 +1,7 @@
 # 2020-08-27
 
 - [Franco] CAC -> CC port status
-  - everything ready to go, just need to decide when to start including CAC components in the CC dist
+  - Everything ready to go (need to double check styles), just need to decide when to start including CAC components in the CC dist
   - Katy will help us move issues/wikis over 🙇‍♂️ 
   - Can keep standup channel to sync-up on NMV changes
   - Discuss next week w/ CC team on shipping/v1.0.0!
