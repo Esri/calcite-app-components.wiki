@@ -72,4 +72,4 @@ FlowItem has been replaced by Panel. Panel now has all the capabilities that Flo
 </flow>
 ```
 
-Panel's `header-content` amd `footer` slots still work and will override 
+Panel's `header-content` amd `footer` slots still work and will override any of the newer slots.
