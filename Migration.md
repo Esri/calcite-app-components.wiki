@@ -1,9 +1,9 @@
 ![status: draft](https://img.shields.io/badge/status-draft-c4c4c4)
 
 # Migration
-* [From calcite-app-components](#From-calcite-app-components)
+* [To calcite-components 1.0.0](#To-calcite-components-1.0.0)
 
-## From calcite-app-components
+## To calcite-components 1.0.0
 ### FlowItem and Panel
 FlowItem has been replaced by Panel. Panel now has all the capabilities that FlowItem but the slot names have changed. There are few additional options too. Here is a before and after:
 
