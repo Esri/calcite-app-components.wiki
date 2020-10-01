@@ -1,7 +1,7 @@
 ![status: draft](https://img.shields.io/badge/status-draft-c4c4c4)
 
 # Migration
-* [To calcite-components 1.0.0](#To-calcite-components-1.0.0)
+* [To calcite-components 1.0.0](#to-calcite-components-100)
 
 ## To calcite-components 1.0.0
 ### FlowItem and Panel
