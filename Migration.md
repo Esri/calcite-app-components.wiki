@@ -13,7 +13,7 @@ FlowItem has been replaced by Panel. Panel now has all the capabilities that Flo
   <calcite-flow-item ...>
     <!-- content -->
   </calcite-flow-item>
-  <!-- If there is more than one FlowItem, Flow turns on show-back-button -->
+  <!-- If there is more than one FlowItem, Flow turns on show-back-button in the current FlowItem. -->
 
   <calcite-flow-item heading="Cool heading" summary="Neat summary">
 
@@ -44,7 +44,7 @@ FlowItem has been replaced by Panel. Panel now has all the capabilities that Flo
   <calcite-panel ...>
     <!-- content -->
   </calcite-panel>
-  <!-- If there is more than one Panel, Flow turns on show-back-button -->
+  <!-- If there is more than one Panel, Flow turns on show-back-button in the current Panel. -->
 
   <calcite-panel heading="Cool heading" summary="Neat summary">
 
