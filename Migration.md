@@ -1,9 +1,92 @@
 ![status: draft](https://img.shields.io/badge/status-draft-c4c4c4)
 
 # Migration
-* [To calcite-components 1.0.0](#to-calcite-components-100)
 
-## To calcite-components 1.0.0
+All `calcite-app-components` will now be shipping as part of `calcite-components`. There were a few changes that went into some calcite-app-components when moved, so this guide is meant to help existing users move to the latest `calcite-components` version and avoid any conflicts. 
+
+## Steps
+
+1. Update your `calcite-components` dependency and/or scripts to version `1.0.0-beta.41` (or greater). 
+2. Remove all `calcite-app-components` dependency and/or scripts.
+
+## Changes in `calcite-components`
+
+### General
+
+For consistency, styling adjustments were made. Some of these adjustments include:
+
+* alignment
+* color
+* font sizing 
+* spacing
+
+### `calcite-block`
+
+Alignment changes were made.
+
+### `calcite-flow`
+
+Changes were made to allow it to work with `calcite-panel` instead of `calcite-flow-item`s.
+
+**BREAKING CHANGES**:
+
+`calcite-flow-item` was removed – `calcite-panel` should be used as a replacement.
+
+### `calcite-panel`
+
+* Height adjustments were made.
+* This component replaces `calcite-flow-item`. The following methods/props/events/slots were added for this purpose:
+
+  **Methods**
+  
+  * `beforeBack()`
+  
+  **Props**
+  
+  * `heading`
+  * `heightScale`
+  * `intlBack`
+  * `intlOpen`
+  * `menuOpen`
+  * `showBackButton`
+  * `summary`
+  * `widthScale`
+  
+  **Events**
+  
+  * `calcitePanelBackClick`
+  
+  **Slots**
+  
+  * `footer-actions`
+  * `header-actions-start`
+  * `header-actions-end`
+  * `header-menu-actions`
+
+**BREAKING CHANGES**:
+
+* `header-leading-content` slot was renamed to `header-actions-start`
+* `header-trailing-content` slot was renamed to `header-actions-end`
+* `detachedScale` was removed in favor of `heightScale` and `width-scale` – existing usages of `detachedScale` need to be renamed to `heightScale`
+
+### `calcite-pick-list`
+
+Alignment changes were made.
+
+### `calcite-shell-panel`
+
+Alignment changes were made for un-detached use cases.
+
+### `calcite-tip`, `calcite-tip-group`, `calcite-tip-manager`
+
+Alignment changes were made.
+
+### `calcite-value-list`
+
+Alignment changes were made.
+
+## Examples
+
 ### FlowItem and Panel
 FlowItem has been replaced by Panel. Panel now has all the capabilities that FlowItem but the slot names have changed. There are few additional options too. Here is a before and after:
 
