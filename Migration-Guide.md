@@ -72,6 +72,23 @@ Changes were made to allow it to work with `calcite-panel` instead of `calcite-f
 
 Alignment changes were made.
 
+**BREAKING CHANGES**:
+
+`textFilterPlaceholder` was removed - use `filterPlaceholder` instead.
+
+### `calcite-pick-list-group`
+
+**BREAKING CHANGES**:
+
+`textGroupTitle` was removed - use `groupTitle` instead.
+
+### `calcite-pick-list-item`
+
+**BREAKING CHANGES**:
+
+* `textDescription` was removed - use `description` instead.
+* `textLabel` was removed - use `label` instead.
+
 ### `calcite-shell-panel`
 
 Alignment changes were made for un-detached use cases.
@@ -80,9 +97,24 @@ Alignment changes were made for un-detached use cases.
 
 Alignment changes were made.
 
+**BREAKING CHANGES**:
+
+`textGroupTitle` (`calcite-tip-group`) was removed - use `groupTitle` instead.
+
 ### `calcite-value-list`
 
 Alignment changes were made.
+
+**BREAKING CHANGES**:
+
+`textFilterPlaceholder` was removed - use `filterPlaceholder` instead.
+
+### `calcite-value-list-item`
+
+**BREAKING CHANGES**:
+
+* `textDescription` was removed - use `description` instead.
+* `textLabel` was removed - use `label` instead.
 
 ## Examples
 
