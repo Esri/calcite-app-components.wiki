@@ -6,6 +6,7 @@ All `calcite-app-components` will now be shipping as part of `calcite-components
 
 1. Update your `calcite-components` dependency and/or scripts to version `1.0.0-beta.41` (or greater). 
 2. Remove all `calcite-app-components` dependency and/or scripts.
+3. Make any necessary adjustments based on the change section below.
 
 ## Changes in `calcite-components`
 
