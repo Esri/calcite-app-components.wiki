@@ -19,10 +19,6 @@ For consistency, styling adjustments were made. Some of these adjustments includ
 * font sizing 
 * spacing
 
-### `calcite-block`
-
-Alignment changes were made.
-
 ### `calcite-flow`
 
 Changes were made to allow it to work with `calcite-panel` instead of `calcite-flow-item`s.
@@ -33,7 +29,6 @@ Changes were made to allow it to work with `calcite-panel` instead of `calcite-f
 
 ### `calcite-panel`
 
-* Height adjustments were made.
 * This component replaces `calcite-flow-item`. The following methods/props/events/slots were added for this purpose:
 
   **Methods**
@@ -70,8 +65,6 @@ Changes were made to allow it to work with `calcite-panel` instead of `calcite-f
 
 ### `calcite-pick-list`
 
-Alignment changes were made.
-
 **BREAKING CHANGES**:
 
 `textFilterPlaceholder` was removed - use `filterPlaceholder` instead.
@@ -89,21 +82,13 @@ Alignment changes were made.
 * `textDescription` was removed - use `description` instead.
 * `textLabel` was removed - use `label` instead.
 
-### `calcite-shell-panel`
-
-Alignment changes were made for un-detached use cases.
-
-### `calcite-tip`, `calcite-tip-group`, `calcite-tip-manager`
-
-Alignment changes were made.
+### `calcite-tip-group`
 
 **BREAKING CHANGES**:
 
-`textGroupTitle` (`calcite-tip-group`) was removed - use `groupTitle` instead.
+`textGroupTitle` was removed - use `groupTitle` instead.
 
 ### `calcite-value-list`
-
-Alignment changes were made.
 
 **BREAKING CHANGES**:
 
