@@ -81,6 +81,7 @@ Changes were made to allow it to work with `calcite-panel` instead of `calcite-f
 
 * `textDescription` was removed - use `description` instead.
 * `textLabel` was removed - use `label` instead.
+* `textRemove` was removed - use `intlRemove` instead.
 
 ### `calcite-tip-group`
 
