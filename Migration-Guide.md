@@ -79,6 +79,7 @@ Changes were made to allow it to work with `calcite-panel` instead of `calcite-f
 
 **BREAKING CHANGES**:
 
+* `secondaryAction` was renamed to `actionsEnd`.
 * `textDescription` was removed - use `description` instead.
 * `textLabel` was removed - use `label` instead.
 * `textRemove` was removed - use `intlRemove` instead.
@@ -99,6 +100,7 @@ Changes were made to allow it to work with `calcite-panel` instead of `calcite-f
 
 **BREAKING CHANGES**:
 
+* `secondaryAction` was renamed to `actionsEnd`.
 * `textDescription` was removed - use `description` instead.
 * `textLabel` was removed - use `label` instead.
 
