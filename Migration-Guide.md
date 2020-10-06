@@ -110,7 +110,8 @@ Changes were made to allow it to work with `calcite-panel` instead of `calcite-f
 FlowItem has been replaced by Panel. Panel now has all the capabilities that FlowItem but the slot names have changed. There are few additional options too. Here is a before and after:
 
 #### Before
-```
+
+```html
 <calcite-flow>
   <calcite-flow-item ...>
     <!-- content -->
@@ -141,7 +142,8 @@ FlowItem has been replaced by Panel. Panel now has all the capabilities that Flo
 ```
 
 #### After
-```
+
+```html
 <flow>
   <calcite-panel ...>
     <!-- content -->
