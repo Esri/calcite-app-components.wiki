@@ -1,4 +1,3 @@
-![status: draft](https://img.shields.io/badge/status-draft-c4c4c4)
 
 All `calcite-app-components` will now be shipping as part of `calcite-components`. There were a few changes that went into some calcite-app-components when moved, so this guide is meant to help existing users move to the latest `calcite-components` version and avoid any conflicts. 
 
