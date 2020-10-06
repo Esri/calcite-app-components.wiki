@@ -29,7 +29,6 @@ Changes were made to allow it to work with `calcite-panel` instead of `calcite-f
 
 ### `calcite-panel`
 
-* Common usage of `header-content` can now be accomplished using the newly added `heading` and `summary` properties.
 * This component replaces `calcite-flow-item` ([see below for an example](./#flowitem-and-panel)). The following methods/props/events/slots were added for this purpose:
 
   **Methods**
@@ -57,6 +56,8 @@ Changes were made to allow it to work with `calcite-panel` instead of `calcite-f
   * `header-actions-start`
   * `header-actions-end`
   * `header-menu-actions`
+
+* Common usage of `header-content` can now be accomplished using the newly added `heading` and `summary` properties.
 
 **BREAKING CHANGES**:
 
@@ -178,5 +179,3 @@ FlowItem has been replaced by Panel. Panel now has all the capabilities that Flo
   </calcite-panel>
 </flow>
 ```
-
-Panel's `header-content` amd `footer` slots still work and will override any of the newer slots.
